@@ -1,0 +1,2271 @@
+{
+  "repository": "https://github.com/Dear-Modding-FO4/Addictol",
+  "commit": "184cca4bbc2c5d33dff55970878b826c1549f5be",
+  "scope": "Reference-only textual scan of pinned source/header files, config and changelog; no upstream implementation copied into Coyote. No textual match does not prove hook or behavior disjointness; indirect relocations/calls and runtime modifications remain to inspect.",
+  "files": [
+    {
+      "path": "Addictol/Include/Core/AdAssert.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdAssert.h",
+      "sha256": "64adb97fe507d1ca78cce831f94ee46235f80a3cd7fd05daef963bb672eb3dc8",
+      "bytes": 464,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/AdClock.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdClock.h",
+      "sha256": "90edbca4b7236537fae95106172fb4dfcc8e05b1775ddff3a54e6a0140442a8f",
+      "bytes": 247,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/AdConfigValidation.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdConfigValidation.h",
+      "sha256": "c9dd05a51940d12c8b1948382382bee3a916423afe17bf6868f53477e259ebc6",
+      "bytes": 303,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/AdDependentRegistry.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdDependentRegistry.h",
+      "sha256": "c204cfb6711fb3ca44d8869ab38e2fa8bd8d5dcb2f4f2eb79dae2ced02368ea6",
+      "bytes": 1761,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/AdDetourBatch.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdDetourBatch.h",
+      "sha256": "d521b79d1855c6fea8ea2d1d790f4056f365dbd49043d8fe0204035d0b256df3",
+      "bytes": 393,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/AdGameUtils.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdGameUtils.h",
+      "sha256": "ad87e1f2f109222855feb044e5889346905bb6f26b5b5ec0a92d837fd956b56f",
+      "bytes": 593,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/AdIAT.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdIAT.h",
+      "sha256": "4167b7dcf2b919014da2ead4180e0d56f6637a0ab481a8110ce87c1546f69323",
+      "bytes": 876,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/AdLogControl.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdLogControl.h",
+      "sha256": "98b247b5f1313b249885be75d9559f0a05ea50a19d892300cca17110c1f213bd",
+      "bytes": 699,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/AdModule.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdModule.h",
+      "sha256": "76fdf129cbe54f0a05637b14036317793d9e45d7230c3ba1048b35cdc2c157c1",
+      "bytes": 2220,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/AdModuleDefender.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdModuleDefender.h",
+      "sha256": "5cbb87f145e7af5433569bf1a942b5869002eaedf3444fa6d30009ed34f2059d",
+      "bytes": 744,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/AdModuleManager.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdModuleManager.h",
+      "sha256": "2b7f34f4070e6b23989e7f4276a2e7706933b235856f2c3f8883c06dd947e8a0",
+      "bytes": 3617,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/AdModuleOutcome.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdModuleOutcome.h",
+      "sha256": "21561b341ba1ee731534732f7cc39a33df11c36fdeb9b13cfb76fba8318d30e3",
+      "bytes": 1752,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/AdPCH.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdPCH.h",
+      "sha256": "7a99c012a15044e61d1ca28a9c2181e504610ab4dfa8c760028fec131cb4a787",
+      "bytes": 153,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/AdPlugin.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdPlugin.h",
+      "sha256": "efce37bcebaf5d2d8c8ab144a69e9b057e9076e8d3705312fc79cfbbea0d4943",
+      "bytes": 1021,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/AdRegistration.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdRegistration.h",
+      "sha256": "c5d404298db150bb58207c21859b8270c663e195d5b91e0a0edf67dbdfffe465",
+      "bytes": 1252,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/AdSignature.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdSignature.h",
+      "sha256": "b59da2fcb757a12a1c41aae4ad2814930d379d83f92b4ed45103c19d5a525d86",
+      "bytes": 868,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/AdUtils.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/AdUtils.h",
+      "sha256": "e95fee3dc3689109dc7762999243273c9e3da1f52e26559ddd3c6fa665d899c5",
+      "bytes": 11706,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/Settings/AdSetting.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/Settings/AdSetting.h",
+      "sha256": "163491f704c29915c0efda48884e2de796054470d78a886ecb83c3f27eca5ed7",
+      "bytes": 6823,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/Settings/AdSettingPersistence.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/Settings/AdSettingPersistence.h",
+      "sha256": "f9266a5b46f0eb1e5ca42abc3cbeff8d73063b70575875f6453903b9038f716d",
+      "bytes": 2198,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/Settings/AdSettings.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/Settings/AdSettings.h",
+      "sha256": "7f8701a46a8e2eb3988af9d6c19c349622b490e7b05b9817826e22e9e42b65c5",
+      "bytes": 5389,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Core/Settings/AdSettingsModel.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Core/Settings/AdSettingsModel.h",
+      "sha256": "32c530923495c9716ccb2c60f1fd2bdf85808430dde69074898190a98ff51207",
+      "bytes": 2698,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Memory/AdAllocator.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Memory/AdAllocator.h",
+      "sha256": "1933684ffc49ec574a6f02e6b6f433c00206421c876ac971cfb340a8fae4acdc",
+      "bytes": 7456,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Memory/AdMemoryTracer.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Memory/AdMemoryTracer.h",
+      "sha256": "9341d5dee38935c5d75ccc063eda0f70b91e43c10ddc8014c12a662047fab661",
+      "bytes": 671,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Memory/AdProfiledHeap.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Memory/AdProfiledHeap.h",
+      "sha256": "e2dec068805471b3b3d3d84283e04aa473787c2f3cbc5a38223a126fb407370e",
+      "bytes": 10379,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Memory/AdVisperMemoryAllocator.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Memory/AdVisperMemoryAllocator.h",
+      "sha256": "4ddaf747e963b19e4b6a395ee567cdc84a5c469172f58e51e4f2b4aa2e26df32",
+      "bytes": 6924,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Memory/Heaps/AdHeapBackend.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Memory/Heaps/AdHeapBackend.h",
+      "sha256": "8de57c2e0156465736310565763db981cdb0698f50c5806c1a2823caf3d4ff7f",
+      "bytes": 2214,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Memory/Heaps/AdMimallocHeap.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Memory/Heaps/AdMimallocHeap.h",
+      "sha256": "402015732343b1c2894212d2267c2ca1cf445987b10e19975d09f3d637c64b14",
+      "bytes": 839,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Memory/Heaps/AdRpmallocHeap.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Memory/Heaps/AdRpmallocHeap.h",
+      "sha256": "5ef9df840894ce1850249ac26f590819750c72c6fbf8a88a227dad448a1ea95a",
+      "bytes": 839,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Memory/Heaps/AdVoltekHeap.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Memory/Heaps/AdVoltekHeap.h",
+      "sha256": "273e8e22e23f09fe7328f8c12efadf1afc339fc19c397ba84ca05c478e5aadcf",
+      "bytes": 1144,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Menu/AdMenu.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Menu/AdMenu.h",
+      "sha256": "fac068847a9bb2ef1c7478cac94b338553a04283ee9bd67c16e329903f6d5ca0",
+      "bytes": 4050,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Menu/AdMenuChangelog.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Menu/AdMenuChangelog.h",
+      "sha256": "64c46cc99c819c7304666fd2813f2760780a7326c6a30fe8b07d6c13cb5286e3",
+      "bytes": 2290,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Menu/AdMenuFacegenExceptions.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Menu/AdMenuFacegenExceptions.h",
+      "sha256": "cdbd862e8c02e28ae9455cf02b1ad8bb2a8fa132c2a1542ae84badd461b0c3b7",
+      "bytes": 154,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Menu/AdMenuFormatting.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Menu/AdMenuFormatting.h",
+      "sha256": "f82032369f53d47d8b08035a535ec08e063c968991d835b702c9e82755b4c06a",
+      "bytes": 1349,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Menu/AdMenuHome.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Menu/AdMenuHome.h",
+      "sha256": "5cc34d1a18ad6de7637f31d6803ef1d1dd1d7cd29dcde486fc34a64635c3b988",
+      "bytes": 989,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Menu/AdMenuLogControl.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Menu/AdMenuLogControl.h",
+      "sha256": "04fe1c9c2f1244e40f6c3d4b67fad350a0bf7bd707719289366a05d3a1cf0a64",
+      "bytes": 84,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Menu/AdMenuModules.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Menu/AdMenuModules.h",
+      "sha256": "2693d6dfb43999af099503fdf79802484021023aaa2bf3d64c4d523bb1190a6c",
+      "bytes": 3884,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Menu/AdMenuSettings.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Menu/AdMenuSettings.h",
+      "sha256": "82ec6293234a734af5c09419972fab066ffbd57dad707b7343315810f7f0e12c",
+      "bytes": 964,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Menu/AdMenuTargets.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Menu/AdMenuTargets.h",
+      "sha256": "dfec7616e601c002bc25a5474239e93612b989a41b945028ed5f5b05faf599eb",
+      "bytes": 1644,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Menu/AdMenuTelemetry.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Menu/AdMenuTelemetry.h",
+      "sha256": "ca854373eb557ba974aebb2fb6d6d505c0cd39d1be2b97ed687418549ec1e8b5",
+      "bytes": 6556,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdControlSamplerCache.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdControlSamplerCache.h",
+      "sha256": "7b33473d9bcd26ee81eeffba84955708b45bbd83c1d55881865cfc9ac2dd7d84",
+      "bytes": 2589,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdFacegenExceptions.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdFacegenExceptions.h",
+      "sha256": "d41e41dcff7725bfdc88c2781022f62685760a16ee3b766eef360ea6801facfe",
+      "bytes": 9399,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleAIProcess3DUpdateFlag.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleAIProcess3DUpdateFlag.h",
+      "sha256": "adf9a761a47c66f5eae81c0dc7236c2e187c0b05c9b9f14fd214530546c0534b",
+      "bytes": 346,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleAchievements.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleAchievements.h",
+      "sha256": "0bc2aabd2e48f5b16387fe3f3e9af3865df67be54ffb747e06cac561444bb3fe",
+      "bytes": 319,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleActorCauseSaveBloat.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleActorCauseSaveBloat.h",
+      "sha256": "371e12fcba5d2b306e37bfe46d9a3cc92f4d1bab7e8aabe6e4e819ac5403b2f9",
+      "bytes": 468,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleActorIsHostileToActor.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleActorIsHostileToActor.h",
+      "sha256": "dff7e48b1a622450f47d9248e74b9b28e304fd2c4f80ee2d82323d3071ef5716",
+      "bytes": 346,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleAltTabFullscreen.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleAltTabFullscreen.h",
+      "sha256": "756862de8c88c8aa9b586b3dd4cd36bd5abfe43a4ad10d5d1ef953fb42c2e32c",
+      "bytes": 332,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleAnimSignedCrash.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleAnimSignedCrash.h",
+      "sha256": "c3d32c1ebaa6ba65c3c818b74c4a1f3d8156dc4cbc878751933204416754bb4b",
+      "bytes": 329,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleArchiveLimits.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleArchiveLimits.h",
+      "sha256": "8c9c7f06bdde91228d0dbfbc086bbf264ee85cd1f9123da32797afaf4475b121",
+      "bytes": 391,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleArmorPenetration.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleArmorPenetration.h",
+      "sha256": "be666eb3d71025803824696372c9628eb6454526d7e6a4d5bac89f5a6efb45f4",
+      "bytes": 395,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleAttachLightCrash.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleAttachLightCrash.h",
+      "sha256": "dea1985df5735d271dc5dd755d78b6e954b3123df712da431af9bac4cb523efa",
+      "bytes": 332,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleAudioSwitch.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleAudioSwitch.h",
+      "sha256": "a9529a657a199b71d306b6ee77f46735558b2a56a710077b66b268b52ca611ac",
+      "bytes": 524,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleBGSAIWorldLocationRefRadius.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleBGSAIWorldLocationRefRadius.h",
+      "sha256": "dc814282b7f3593cdfe6a742f7121ede6f32562c14cdcebb12fa4285e16c308a",
+      "bytes": 364,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleBSMTAManager.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleBSMTAManager.h",
+      "sha256": "5e5eb35cf5f5d98a7a5c386bc3ed2ac8ec0dbf6d3de27b635f829d2441d7270b",
+      "bytes": 319,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleBSPreCulledObjects.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleBSPreCulledObjects.h",
+      "sha256": "44c95c1489f925138cbf27ed83816d194f2745b8e8fa9375e8a796c2ee99ad5d",
+      "bytes": 337,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleBethesdaNetCrash.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleBethesdaNetCrash.h",
+      "sha256": "7a363adb3aabe4bc660f3236eefdbff24dee0683cfb09337e6ea1c6f4fbc9f5c",
+      "bytes": 332,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleCOMInit.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleCOMInit.h",
+      "sha256": "422fba0d41823b2739fc8d5b46084b85fe1cdb25c9c4749928bcd8e1a362612f",
+      "bytes": 304,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleCellInit.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleCellInit.h",
+      "sha256": "4179812b1e93b4ec0177dbf7d99a476b1772fed0a5091d54f416ffee453e1697",
+      "bytes": 307,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleCheckInternetAccess.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleCheckInternetAccess.h",
+      "sha256": "7b57991dca17488424f74a927c222cf3ab554732408675961f4c1bc6ac0b5941",
+      "bytes": 340,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleClimateLoad.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleClimateLoad.h",
+      "sha256": "4e8bc4fb4b505d4c1249adffa8d7f9fdea0513165ea21ec7a3e270cd89c2aa0f",
+      "bytes": 326,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleCombatMusic.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleCombatMusic.h",
+      "sha256": "a173377cc4d3983f5ef03cf7036b8cf950b5346ffa75791b6fc5bf607d98d758",
+      "bytes": 445,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleCompanionStrayBullet.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleCompanionStrayBullet.h",
+      "sha256": "1745162e09d1b0770d0e39b7043dcab8ecd5454bbc0db8abcad72fdf86279754",
+      "bytes": 408,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleControlSamplers.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleControlSamplers.h",
+      "sha256": "b62eab68fc536a50d74a9cb19a713e6c3d91f9b72dfd3e21a47562bdb46dc46e",
+      "bytes": 576,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleCosaveIO.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleCosaveIO.h",
+      "sha256": "d5c532dac55145d637ee03559fd11b12b41c7920e9982f70fed54a990ce7d72a",
+      "bytes": 372,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleCraftingMenuFix.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleCraftingMenuFix.h",
+      "sha256": "e6734b1b2e59f6fb20be09159676adafdee32266d4f4a62ed646a1a01c546456",
+      "bytes": 393,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleCrashRemoveRef.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleCrashRemoveRef.h",
+      "sha256": "f0047e120256628e22aba7a4a7f99093108f349d2550e0f077ad8e4ff06340b3",
+      "bytes": 326,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleCreateD3DAndSwapchain.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleCreateD3DAndSwapchain.h",
+      "sha256": "eeab3c1ac33e16b0fc8dcf04ad3267eefc8e3900c629ff6e82621f02db26ef3d",
+      "bytes": 346,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleDofFix.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleDofFix.h",
+      "sha256": "0d55fd709a5b78cb963df8f6e92e232f2735e661de9a198fbceaaf38251b452c",
+      "bytes": 302,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleDownwardAiming.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleDownwardAiming.h",
+      "sha256": "352e6f91a6aee7cfc52cd25ff85a211c220655fd573d8d6274777673905d9461",
+      "bytes": 325,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleDpiScaling.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleDpiScaling.h",
+      "sha256": "d9767ca1cc7626ddd63c1ce78901739bf247b13ee49f151e9fc5292259edd1ec",
+      "bytes": 314,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleDuplicateAddonNodeIndex.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleDuplicateAddonNodeIndex.h",
+      "sha256": "b7b559b6e2f60d913e40417ef30f4910f1e31310120558cd77fdca861d425c19",
+      "bytes": 382,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleEncounterZoneReset.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleEncounterZoneReset.h",
+      "sha256": "180816a9ee737cf597d6d29cb4d657c43f9f7f53544a9c315eea4daebb708937",
+      "bytes": 337,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleEscapeFreeze.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleEscapeFreeze.h",
+      "sha256": "734f3f921f1e11c37eea9bba42499e2688598f06548a1086ced6ae4b3c63c4e3",
+      "bytes": 320,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleFacegen.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleFacegen.h",
+      "sha256": "7f4c512048b718a334d1d009a2b48de309dc1f4d07804b575ccb7f129ddb2cd4",
+      "bytes": 414,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleFasterWorkshop.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleFasterWorkshop.h",
+      "sha256": "eec780d4f228654123ace68ebed564d3591da735b5d4491e5501327238359d16",
+      "bytes": 389,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleFormLoadTiming.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleFormLoadTiming.h",
+      "sha256": "7c41f033fbc90c78737692d825f78f79d52cc327422dd98b45ad999eb8f6bfe2",
+      "bytes": 1170,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleFullPrecisionDecals.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleFullPrecisionDecals.h",
+      "sha256": "0137e1e4890aecc3a2b31d313dbbadd7091fe3b3e6449e6d307dc1c7027d2a6c",
+      "bytes": 403,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleGreyMovie.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleGreyMovie.h",
+      "sha256": "127d6725f5da5fac5d43111038de25b3c976c17aca58c394d4d6f6a3d95f0e19",
+      "bytes": 310,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleHUDMessageQueue.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleHUDMessageQueue.h",
+      "sha256": "cd4cf1c18bc675402a6600a5aab5f3756f2f714a79aacf675776e74a1f6f8f77",
+      "bytes": 392,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleHighResBloom.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleHighResBloom.h",
+      "sha256": "e257b9ae13b043d46faa01fd1312d3aba71918948190974ade7ad142338c08c5",
+      "bytes": 320,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleHighResLocalMaps.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleHighResLocalMaps.h",
+      "sha256": "cbb86122d367599b598208c22b31d72798b0be889e685d7ac4365d6f01d35295",
+      "bytes": 400,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleINISettingCollection.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleINISettingCollection.h",
+      "sha256": "80a2daa9e661e6a34a81b4411f858a7fbe354c992b313dcac50473d2490db396",
+      "bytes": 343,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleIOCacher.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleIOCacher.h",
+      "sha256": "fec6848b35913b55674ca94601fe6cbdcd11c4654a67c5feebc525270c89adfa",
+      "bytes": 371,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleImageMemory.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleImageMemory.h",
+      "sha256": "dbfb076d9215f27d2139aacc19e2289972bda6bb4939d17ec1ef5adef692ab4e",
+      "bytes": 304,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleImageSampling.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleImageSampling.h",
+      "sha256": "4448a4ef85f48a8cb972a52d991200575b01b27633b0057e3aae2d38a66906c7",
+      "bytes": 312,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleImageSpaceAdapterWarning.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleImageSpaceAdapterWarning.h",
+      "sha256": "80b1cf5c4f88347ec2d58c69a01e22dcad7e188550949fbd1442e7cb56d7cecd",
+      "bytes": 355,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleInitTints.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleInitTints.h",
+      "sha256": "b35e5cf0a3073f49b80a757a653eb489691292f12aa8cf962a761e77424622e0",
+      "bytes": 310,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleInputSwitch.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleInputSwitch.h",
+      "sha256": "1e343ec69465f84c54c29b71cbe0a4d83ad7aa5292c89a36b7c9cfdbf3cf8641",
+      "bytes": 597,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleInteriorNavCut.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleInteriorNavCut.h",
+      "sha256": "74ed29692249108f63d39072f40b4c650180937e84dd9ebdfb8350d5d1f0fcc9",
+      "bytes": 517,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleLODDistance.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleLODDistance.h",
+      "sha256": "a4504f8516c8398656630343951f4835acee7642f4104b3f8347a38a12c8c20a",
+      "bytes": 316,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleLeveledListCrash.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleLeveledListCrash.h",
+      "sha256": "89e91176b7a09bb3955aa7b2f6f0ba29828b7eccc94252f532094e890c1e44f8",
+      "bytes": 395,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleLibDeflate.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleLibDeflate.h",
+      "sha256": "71b51853010d9aacacdf4fa5065f2e3eb6308850d59795700b3e1f9bccf9f758",
+      "bytes": 1830,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleLightOrder.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleLightOrder.h",
+      "sha256": "001396a43ee7a47e891cb9b9a1515966b2e41dc4d2e7ee6ec30855dddf1095c8",
+      "bytes": 378,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleLightPriority.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleLightPriority.h",
+      "sha256": "6ce035f6d7b5761ec14a815bb51dbdf7fa30dab2be89ac14ca6eff9bb6ebbb0b",
+      "bytes": 387,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleLoadOrder.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleLoadOrder.h",
+      "sha256": "12e9072c5dfdf40c55b6b5381977cb94d0ed07465e6596f669027e1ca3cab208",
+      "bytes": 374,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleLoadScreen.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleLoadScreen.h",
+      "sha256": "95f1d486cbf0437d7a5d2bd2bc47c97792aae77fe592771a140c2d46d6e5d0ae",
+      "bytes": 313,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleLocalMapRotation.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleLocalMapRotation.h",
+      "sha256": "cf710de2565633f83369a6d9cb53277f33d16ce1eda5d544e68716ea2fcc7979",
+      "bytes": 331,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleMagicEffectApplyEvent.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleMagicEffectApplyEvent.h",
+      "sha256": "cde4650143cc15f51c02982cfefc65247d1a0f4b64bc82f8a027945c313f492e",
+      "bytes": 346,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleMagicEffectConditions.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleMagicEffectConditions.h",
+      "sha256": "21987e9169d6b825c994747b080eb2bab9e19ac62464f0701552bb5c864b8e79",
+      "bytes": 411,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleMagicKeywordCrash.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleMagicKeywordCrash.h",
+      "sha256": "9927b35dc1f73ef280a0ec5d64da057d81f859196c522a173df644af9e6a1643",
+      "bytes": 335,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleManyItemsFix.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleManyItemsFix.h",
+      "sha256": "f315ea1bc82f59d7697a33e7f82ce4f10c14a02e8e7d7a0ab7a20c1120680621",
+      "bytes": 383,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleMaxPapyrusOps.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleMaxPapyrusOps.h",
+      "sha256": "df48d0942a07d75059ab7dbbf9e2b5bb35e9587438b6c5e79d080a803881e7ee",
+      "bytes": 386,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleMaxStdIO.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleMaxStdIO.h",
+      "sha256": "4cc8d463333a721885fb23db27ed5f25be736f8d597b980b6d5b7705f300f611",
+      "bytes": 307,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleMemoryManager.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleMemoryManager.h",
+      "sha256": "39ac1e98b0f89ec1606a4e5c241a95e9c8e87948722682e82d255f48e99b3c77",
+      "bytes": 1185,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleMenu.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleMenu.h",
+      "sha256": "28f75e5f1afdf69f35ea41e15e2426774637dab73abedfc91d97f54e37fc4553",
+      "bytes": 296,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleMoonRotation.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleMoonRotation.h",
+      "sha256": "8501c1c5d50ab834534f02dff84b12e05b5c1cbd1c7366670848099dd840375e",
+      "bytes": 384,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleMovementPlanner.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleMovementPlanner.h",
+      "sha256": "59fc4153b2e5e6eebba26d74c01ef39a2c1371692e9b98aae3c06d2de345ed9d",
+      "bytes": 328,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleMusicOverlap.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleMusicOverlap.h",
+      "sha256": "a7d25cc6c78d0f5d2f0fd7a2b0d5b0d8a960533aaebdebf24e547cfd630f9630",
+      "bytes": 320,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleMuzzleFlashLight.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleMuzzleFlashLight.h",
+      "sha256": "892d8d5df265aa8ae16f890f3fc1313f1df4b2f2d0eb5ea685a09039a022f03f",
+      "bytes": 332,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleNPCHealthOverflowFix.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleNPCHealthOverflowFix.h",
+      "sha256": "a1b548a79e73122dde4d4a7ed5de8899469b3ea0368708a7bdeb766dfcc35ab0",
+      "bytes": 408,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleNeverFadesSpotlight.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleNeverFadesSpotlight.h",
+      "sha256": "e3559c9dc50763f8fe0b8f8a6ddfa9967accb9d62721f231be550d1cb0e5a3a7",
+      "bytes": 405,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModulePackageAllocateLocation.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModulePackageAllocateLocation.h",
+      "sha256": "ebadfedc2c5496cc660dd5a63171aa09d0cff62ce9035df4cb3365428668017d",
+      "bytes": 352,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModulePapyrusGC.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModulePapyrusGC.h",
+      "sha256": "b6dff708cf0bd00e53e9b501d6a994c3d9381365b2e698947d3653aa36b7ebce",
+      "bytes": 375,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModulePipBoyCursorConstraints.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModulePipBoyCursorConstraints.h",
+      "sha256": "3975cd2a21292330584c7ac0ae259ee49f84c06e640741f245cea70166ea7a92",
+      "bytes": 352,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModulePipBoyLightInv.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModulePipBoyLightInv.h",
+      "sha256": "6fc48740a5f5c5562e0e009adda53fdbac9cb588c8e772d77c93a365c3cbfcf8",
+      "bytes": 325,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModulePluginTiming.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModulePluginTiming.h",
+      "sha256": "7f87920c508b9e5319fc741011bcc8ba9977cdf2bbae86c856611bca23e0cc01",
+      "bytes": 2250,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModulePowerGridScrap.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModulePowerGridScrap.h",
+      "sha256": "52b15d0c0107ee2dbbc25f390bbb41a8d6e0e643ff5e264c1e5df66f0bf9acd7",
+      "bytes": 326,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleProcessIcon.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleProcessIcon.h",
+      "sha256": "619dfb60b1d03b7fde93b0825d68d484834c9ba772c3c81fd7f2242c0d0bc23b",
+      "bytes": 380,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleProfile.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleProfile.h",
+      "sha256": "4579a139fae2d902fb5de1b8860b7f2c50fc026005f146d7139d917a528b0d34",
+      "bytes": 304,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModulePuddleCubemaps.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModulePuddleCubemaps.h",
+      "sha256": "bab32b730aff4a6a0f776fda4b0ed1fee66fa7f3a065801d90e270928cbc6841",
+      "bytes": 326,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleQuestLogBloat.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleQuestLogBloat.h",
+      "sha256": "44648a4530e8e7a7f1e5164efc41fa015e1034ac34af0c4232f9cbe1afb1fb02",
+      "bytes": 323,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleRadioSilence.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleRadioSilence.h",
+      "sha256": "6bf1e1f2ca5aaec1d8fa8814cd9c4aeec178e8c125e9040148cd9e29af9f1c02",
+      "bytes": 319,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleReferenceHandleLimitWarning.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleReferenceHandleLimitWarning.h",
+      "sha256": "d1e954315a0c6d7530827e9d5d1d643580540ab0ea9347f009857280c9113bad",
+      "bytes": 565,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleSafeExit.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleSafeExit.h",
+      "sha256": "09f2805d182d03bd04ab218da7bfa2979b06a6a0bc9d77b916ac020b17a2b312",
+      "bytes": 307,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleSaveAddedSoundCategories.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleSaveAddedSoundCategories.h",
+      "sha256": "863ee74d1546f95f07330e066c25bfbaab95733a727bb1b0d717e200bb376dba",
+      "bytes": 355,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleSaveCompression.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleSaveCompression.h",
+      "sha256": "6559eae8d68d8c4a23931bda55656f98a2cc23474cbd4091f2a2a7c75c33d3c4",
+      "bytes": 393,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleScaleformAllocator.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleScaleformAllocator.h",
+      "sha256": "16b56ee17b794a29314877a3b558b64202d3766a5b7e12d800e298ebf48c6146",
+      "bytes": 337,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleShaderReferenceEffectLifetime.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleShaderReferenceEffectLifetime.h",
+      "sha256": "10d8bba4c2edc4c9af73206e60887f32565cd2a99dea484cfdb1caa5da551708",
+      "bytes": 371,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleSmallblockAllocator.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleSmallblockAllocator.h",
+      "sha256": "9a1172d0bb7355988b47957830c3ddf378555b3a8b592606e314f6fd77101bff",
+      "bytes": 340,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleSprintStutter.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleSprintStutter.h",
+      "sha256": "6d9589ff274d6353f869853b0c2646b7e874d27c645325d7efa06ab9732a6b6e",
+      "bytes": 387,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleStolenPowerArmorOwnership.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleStolenPowerArmorOwnership.h",
+      "sha256": "df778a4deea57e4b78b0344ad5d5d7ad4d4ba21b7c39a0755db2b2f45d475831",
+      "bytes": 486,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleStringPoolRelease.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleStringPoolRelease.h",
+      "sha256": "67f15062b29d0e116e095837702967b584df3c933dc91225448187cb674ca7f4",
+      "bytes": 334,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleTESObjectREFRGetEncounterZone.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleTESObjectREFRGetEncounterZone.h",
+      "sha256": "a8c2e3777e180bb50cde5467ba9c22fef2010987397dffff8cf568e973fbf204",
+      "bytes": 370,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleTextureLoadCrash.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleTextureLoadCrash.h",
+      "sha256": "0b8ced5e8eea196982e376dbeb56d4cb0ff245fd89d9018bee68b53b9f55633c",
+      "bytes": 331,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleThirdPersonSpeedMult.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleThirdPersonSpeedMult.h",
+      "sha256": "740c81caa90d508e0193493ad19b9c388e9f52b8ca8802e424a490394580ab70",
+      "bytes": 408,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleThreads.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleThreads.h",
+      "sha256": "d21740dbb6487ae0c6473156714160b725a08753a4a980817e79abd639def5dd",
+      "bytes": 304,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleToggleGrassCommand.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleToggleGrassCommand.h",
+      "sha256": "e77793213b76904a1c6a07ce5b9d029f79d2738b3e3f5eb99e3cfea820f8fe0a",
+      "bytes": 401,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleUnalignedLoad.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleUnalignedLoad.h",
+      "sha256": "81b0f6fe962ec98a76705442869d68e9a46fed20f718d722e1b505dffa355870",
+      "bytes": 322,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleUtilityShader.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleUtilityShader.h",
+      "sha256": "0b59eba33becb737e6abd0471a50461431700c39a551ade9eb2f3c0d15abdbc5",
+      "bytes": 322,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleViewmodelShading.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleViewmodelShading.h",
+      "sha256": "f1e43bd5c0bda8909a452028a58c331ef5ba67c4d3565dda9fd5f40fca8dc7ee",
+      "bytes": 332,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleWaterJetpackFix.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleWaterJetpackFix.h",
+      "sha256": "7be9a5bec9f0180790703376585d78926e0d03daee6f868e7c8faed20725e167",
+      "bytes": 520,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleWorkbenchSound.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleWorkbenchSound.h",
+      "sha256": "064d6041740278eb670c308508f7605d9b1475b18f294f4352f9b82043f5eb8d",
+      "bytes": 454,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Modules/AdModuleWorkbenchSwap.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Modules/AdModuleWorkbenchSwap.h",
+      "sha256": "80bd1d4123df2d046899a2d613bf4a609640735f9ac745c612f751b425581258",
+      "bytes": 322,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Telemetry/AdAllocatorPoolTelemetry.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Telemetry/AdAllocatorPoolTelemetry.h",
+      "sha256": "312d279e9790c2666d60e5196ddcc0b0f8846dce842caeb7c617d148a6050321",
+      "bytes": 2807,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Telemetry/AdImageMemory.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Telemetry/AdImageMemory.h",
+      "sha256": "be96c5b94228662a2ab55ea9f1f80e7325f4c6926f0fb1cb8cc2bb1d1bd06c76",
+      "bytes": 2210,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Telemetry/AdImageRegistry.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Telemetry/AdImageRegistry.h",
+      "sha256": "d37a629e3f4c8cfe6302b693a2b2e45e0219f59a67530fb45e433174f0b136e4",
+      "bytes": 2576,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Telemetry/AdImageSampling.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Telemetry/AdImageSampling.h",
+      "sha256": "13d4ddc2562dd77d642f4f3cb37419b75bc84d58e825368951f4b4d0584d6d33",
+      "bytes": 1673,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Telemetry/AdImageSeries.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Telemetry/AdImageSeries.h",
+      "sha256": "0b5b3e33b70a5aade2d47198867f99061e93f059cfbb81d5cc11178a98d67e45",
+      "bytes": 4649,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Telemetry/AdLoadTiming.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Telemetry/AdLoadTiming.h",
+      "sha256": "18f25de77fb49d98ac751ca5e6696c13e5b4aa2c4ba63e5acbf957e368b0a2c3",
+      "bytes": 4205,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Telemetry/AdOperationProfile.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Telemetry/AdOperationProfile.h",
+      "sha256": "e0d4e3be6749f1a90d3364a9f0015c6854443bb3d50174801ba4c553ce6f0bb0",
+      "bytes": 14253,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Telemetry/AdOperationProfileTable.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Telemetry/AdOperationProfileTable.h",
+      "sha256": "b06ef4da7de2801d13a7eaa4fb2a7d0243c901d7a902fffb4f6bf78e0eabd0e3",
+      "bytes": 1506,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Telemetry/AdPluginCallbacks.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Telemetry/AdPluginCallbacks.h",
+      "sha256": "98302dea37efbe1d237c5ca0edad32b3a488c8d5582310395267388b9e7f297f",
+      "bytes": 2547,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Telemetry/AdTelemetry.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Telemetry/AdTelemetry.h",
+      "sha256": "e95b2691489f1341f19a77e001ec96cfe1fc2732d1b4a0fa572b84a9065e4dcf",
+      "bytes": 16930,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Telemetry/AdTelemetryHub.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Telemetry/AdTelemetryHub.h",
+      "sha256": "ac8eb886b462364e6b34606e595c31b0844fb0fee3127d752251ae9b8dbaf961",
+      "bytes": 8520,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Zlib/AdOwnedInflate.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Zlib/AdOwnedInflate.h",
+      "sha256": "5f20ce44c3bbbb3f4abbb25977192774ea1193eaf0be6bbb539561d60f99cbb2",
+      "bytes": 12880,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Zlib/AdZlibBackend.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Zlib/AdZlibBackend.h",
+      "sha256": "cc4c2550fab1f827b6857a846155cccafc586723d8b5cdacbb1fda86dbeb402b",
+      "bytes": 3873,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Zlib/AdZlibBackendRegistry.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Zlib/AdZlibBackendRegistry.h",
+      "sha256": "410ae2b23d5c7a0ab806cb9fe9a023496698f6983e4deb5af6c64bb8857631c1",
+      "bytes": 900,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Zlib/AdZlibHooks.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Zlib/AdZlibHooks.h",
+      "sha256": "5d264c4a324f975181ba5dc72be38c83248d4374c6426e449d9cbb63a26eadce",
+      "bytes": 3757,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Zlib/AdZlibInflate.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Zlib/AdZlibInflate.h",
+      "sha256": "6c57e88480c9744a83a0b390bb8bcf81650508cbc145bfa9a375fda762670795",
+      "bytes": 3738,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Zlib/AdZlibInstallation.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Zlib/AdZlibInstallation.h",
+      "sha256": "c1e25f50402c297c261475a0ddaf64a33d20f40cbf1e79934797e7ba90469724",
+      "bytes": 4302,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Zlib/AdZlibOperationProfile.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Zlib/AdZlibOperationProfile.h",
+      "sha256": "3c5075f3e499dea69b5c65b9be4d2a418df09cb5a77a48830545898befecede9",
+      "bytes": 3728,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Zlib/AdZlibTelemetry.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Zlib/AdZlibTelemetry.h",
+      "sha256": "e4b378c7d634b81e6d8b0d7dad6311b7f434117cc399b59859cf2ee9e732855e",
+      "bytes": 1193,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Zlib/Decoders/AdInflateDecoder.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Zlib/Decoders/AdInflateDecoder.h",
+      "sha256": "5bb26b15f411ec86edcb8686722dfa0ea3f474621c6e38bc6c71fd8543e20b1d",
+      "bytes": 2965,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Zlib/Decoders/AdInflateStreamMirror.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Zlib/Decoders/AdInflateStreamMirror.h",
+      "sha256": "b2eadbdf7bc54427d85168ff57dd3ff361db7dad97967edf6086c847bf43347b",
+      "bytes": 3398,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Zlib/Decoders/AdIsalDecoder.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Zlib/Decoders/AdIsalDecoder.h",
+      "sha256": "9a63915ff8f4aeeadbd49ba1218da4c730777d999f6a7d074be3866055241ff6",
+      "bytes": 658,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Include/Zlib/Decoders/AdNativeZlibDecoder.h",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Include/Zlib/Decoders/AdNativeZlibDecoder.h",
+      "sha256": "5f9e07924249f6cc92972dca66b16a7259478fbc9604bc1abeb8437bf8011582",
+      "bytes": 1245,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/AdAssert.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/AdAssert.cpp",
+      "sha256": "3afe4c125a497a3b9f16f0cc5752c4acaccabe0ca4485d954ff30528755fcff6",
+      "bytes": 1613,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/AdClock.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/AdClock.cpp",
+      "sha256": "56b0cc5f200db699921427102e1976510df5ad2cca9837897db4bbcfe1fb3b49",
+      "bytes": 672,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/AdConfigValidation.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/AdConfigValidation.cpp",
+      "sha256": "c74ffc82488c737918e2ff1ca2ebd556a75eb34df96f09209a82ae0fe3657e48",
+      "bytes": 1206,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/AdDetourBatch.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/AdDetourBatch.cpp",
+      "sha256": "22840711b461491dfc57534e586c810202c7c2dc99abd144e61f5e7609c00281",
+      "bytes": 2974,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/AdGameUtils.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/AdGameUtils.cpp",
+      "sha256": "84f8a3296323a729897e5b1d2f34b39b5d13f34c8c294dada4101d56d28f0b33",
+      "bytes": 2005,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/AdIAT.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/AdIAT.cpp",
+      "sha256": "6796f029f9ae9be557b150f2071712642bdd2205f4318d1b9ad7c0f2235aa256",
+      "bytes": 4975,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/AdLogControl.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/AdLogControl.cpp",
+      "sha256": "62c31f933b56063d5aa546daa84c958bf937500aaf7bfd868e1e30ca9c78e2a7",
+      "bytes": 6412,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/AdMain.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/AdMain.cpp",
+      "sha256": "3459478b5b7f8eacbddf87e6787f5b50d9f472c4dd45e60b48d987fde2a738d4",
+      "bytes": 2450,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/AdModule.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/AdModule.cpp",
+      "sha256": "a7e7f28a312c64b663ba92955710dff15a61cab97b3c8217890f2d860e89a44b",
+      "bytes": 1030,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/AdModuleDefender.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/AdModuleDefender.cpp",
+      "sha256": "e2294701f054af61579bfcd120946c2f7d35ac07fd9dd0220d9d8c5915d70873",
+      "bytes": 2619,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/AdModuleManager.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/AdModuleManager.cpp",
+      "sha256": "6b612895c29fe6db080c1d21dd87ce7b27e9c7e768143d0eba58bc44ae4040bb",
+      "bytes": 15752,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/AdPCH.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/AdPCH.cpp",
+      "sha256": "08e4a582946c5d36dd19dd1d6f7a95c57efc5eb996f6b3daec207e677d90b124",
+      "bytes": 24,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/AdPlugin.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/AdPlugin.cpp",
+      "sha256": "891d3ecbfb3c62d9d58cc0b568de445fe78df283a3bf708cc27a351a62e1c065",
+      "bytes": 7671,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/AdRegisterModules.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/AdRegisterModules.cpp",
+      "sha256": "da59685581562de74932a2cfae6808acff6c91e8cfe4ad49d414dc3b97740e2b",
+      "bytes": 20067,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/AdUtils.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/AdUtils.cpp",
+      "sha256": "2bac2a525dee8c1ad4a6b44e8a97f0651f4bbc570dda5bf9e58dfe397acde8ca",
+      "bytes": 14768,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/Settings/AdAdditionalSettings.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/Settings/AdAdditionalSettings.cpp",
+      "sha256": "af905d3bafee7a1fbeb2cecac62a4695ab2516e7777eb54519ef4fc7d4d2f2dc",
+      "bytes": 4722,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/Settings/AdFixSettings.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/Settings/AdFixSettings.cpp",
+      "sha256": "634e78539de4f9522b667314bd80733b9ebd3eb2a092358a4fa1553965a410db",
+      "bytes": 18594,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/Settings/AdPatchSettings.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/Settings/AdPatchSettings.cpp",
+      "sha256": "75b1dd7c5353c6529ff47d9846c16959d4acd3c295a8a52e405768a7f3b0c09c",
+      "bytes": 5840,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/Settings/AdSetting.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/Settings/AdSetting.cpp",
+      "sha256": "2bba25ca5d2040d3a1a030d50bf2c1e6c7c937ce44e7c9ad81e8a3d6298cef2e",
+      "bytes": 4549,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/Settings/AdSettingPersistence.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/Settings/AdSettingPersistence.cpp",
+      "sha256": "179dd30f1a4fbbe808db51c62652adb8fc71ec76e1ae5f0f8f89f3a33a180a32",
+      "bytes": 24183,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/Settings/AdSettingsModel.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/Settings/AdSettingsModel.cpp",
+      "sha256": "b9876b1c5274d24706c6ff882941731a47dc089289dfdcf6b039f93eb4a89dd2",
+      "bytes": 8021,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/Settings/AdTelemetrySettings.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/Settings/AdTelemetrySettings.cpp",
+      "sha256": "3cba8869bbd59b89f9d92cdad472e52a41244e941a25ececdec7592e14acd119",
+      "bytes": 2539,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Core/Settings/AdWarningSettings.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Core/Settings/AdWarningSettings.cpp",
+      "sha256": "8042734da7528e29ef0a93efd1ddc28f572b699e79dc0c38584df73aec3fa969",
+      "bytes": 979,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Memory/AdAllocator.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Memory/AdAllocator.cpp",
+      "sha256": "79238b3ff5235eb9afae0ddbec45177a94521c0711fe17466bcda5cac4c61b57",
+      "bytes": 2989,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Memory/AdMemoryTracer.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Memory/AdMemoryTracer.cpp",
+      "sha256": "516fd5b52909665221b0ecdfdc74ff6fa59c82f66a987a2c328337db87bca134",
+      "bytes": 1107,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Memory/AdProfiledHeap.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Memory/AdProfiledHeap.cpp",
+      "sha256": "3434b78fb09fd36e46bdab233afdc66ff81b7a0c0071096f7a28d59c27e7c45e",
+      "bytes": 1831,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Memory/AdProxyVisperHeap.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Memory/AdProxyVisperHeap.cpp",
+      "sha256": "09be53c682c02bb801925fe7a5fb4d825d7b71ff0d66101d48d3768ccc8c8641",
+      "bytes": 4337,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Memory/AdVisperMemoryAllocator.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Memory/AdVisperMemoryAllocator.cpp",
+      "sha256": "2c36188744f1a0819c4b2c2ae1b8d6484a631aa49b29e6315861e89dc0a97047",
+      "bytes": 18405,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Memory/Heaps/AdMimallocHeap.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Memory/Heaps/AdMimallocHeap.cpp",
+      "sha256": "766287b0e56cdaab8a7d88daa3af483064cfd2f42d5cbf112b3bb8fcf92334cb",
+      "bytes": 1759,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Memory/Heaps/AdRpmallocHeap.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Memory/Heaps/AdRpmallocHeap.cpp",
+      "sha256": "2b50e5147cc7fd867ad5592fedd845b80ad6ed514e6f182f877e572602ea9cfa",
+      "bytes": 5250,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Memory/Heaps/AdVoltekHeap.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Memory/Heaps/AdVoltekHeap.cpp",
+      "sha256": "9655e4f686ab3c2b744eaec7502ef8a69268bcca30671f376d6e84c8e4192a9b",
+      "bytes": 3277,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Menu/AdMenu.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Menu/AdMenu.cpp",
+      "sha256": "2bc4eb9bceb45c45fd542e419a4205af60a672b7a93ed766587117508043494e",
+      "bytes": 7516,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Menu/AdMenuChangelog.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Menu/AdMenuChangelog.cpp",
+      "sha256": "2d9516b7dc6aadc8a705ebdb361beffc17f80901e765e422f853479bbea92c60",
+      "bytes": 2788,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Menu/AdMenuFacegenExceptions.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Menu/AdMenuFacegenExceptions.cpp",
+      "sha256": "c8be2329c1f9125f11eb389798b9bda6d82a64d43fe0bcb07f51119ca33be738",
+      "bytes": 21245,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Menu/AdMenuFormatting.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Menu/AdMenuFormatting.cpp",
+      "sha256": "b60160372ab936488249fe693ebeffcfc1fa754a9ea83cae3ad29f3571be381f",
+      "bytes": 2604,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Menu/AdMenuHome.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Menu/AdMenuHome.cpp",
+      "sha256": "0052bd1dfae6c396ee5ffd0252aa247bab6619861742c492a4d369a3f3fd0262",
+      "bytes": 7751,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Menu/AdMenuLogControl.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Menu/AdMenuLogControl.cpp",
+      "sha256": "b36ba0c338b996a01ad9e715c0730a371f001c6be3e975a4bb39cc09033696b5",
+      "bytes": 3909,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Menu/AdMenuModules.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Menu/AdMenuModules.cpp",
+      "sha256": "dffdf645fd3f606bd2e187795e6a5d61e37cb5d5312f1672f7f9352a8bd72234",
+      "bytes": 6346,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Menu/AdMenuSettings.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Menu/AdMenuSettings.cpp",
+      "sha256": "6508c71b9023651ac39b89d1a6adc4064a4871e67f7fbe8b26aa64808d3aa9c4",
+      "bytes": 9942,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Menu/AdMenuTelemetry.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Menu/AdMenuTelemetry.cpp",
+      "sha256": "c4086abb9bcf4f9bd610b8dac283aa146a765ccbde3163da9c6e36d248424e41",
+      "bytes": 14899,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleAIProcess3DUpdateFlag.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleAIProcess3DUpdateFlag.cpp",
+      "sha256": "3919b39fbaf9c54fd00259d562b3905a89ab95c421487702450efd70e17717d6",
+      "bytes": 2675,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleAchievements.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleAchievements.cpp",
+      "sha256": "f4b1c7bcee62c61d75c01a58174c7b0b9fba78645274f619c77972c639cd5fb8",
+      "bytes": 958,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleActorCauseSaveBloat.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleActorCauseSaveBloat.cpp",
+      "sha256": "cbb5a408f146dbebabdc4e945e9dbaabf4cf94e328fcedc87e85b5a56d4f6859",
+      "bytes": 3561,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleActorIsHostileToActor.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleActorIsHostileToActor.cpp",
+      "sha256": "9e514e3c6038519a58898db31fdfc546754d918888b73c09bceff9151c936ee5",
+      "bytes": 1373,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleAltTabFullscreen.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleAltTabFullscreen.cpp",
+      "sha256": "88d81b346f17675f12c0d6e34198139b7f651c4164a49b6647d485d0eb34e478",
+      "bytes": 2859,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleAnimSignedCrash.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleAnimSignedCrash.cpp",
+      "sha256": "a6bbec539ced99054c86c5b695bf730be41d2f3e0fccfcc8b9833f02dbed4f5e",
+      "bytes": 684,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleArchiveLimits.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleArchiveLimits.cpp",
+      "sha256": "bc9659b3e72d4102edc3d5e719909d24016555b4c59bcc8b603c047464b4e3cb",
+      "bytes": 39357,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleArmorPenetration.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleArmorPenetration.cpp",
+      "sha256": "d1c319c1c3eff9d1413197b0bbf74c9b0ecbe206f568bd7bf6be88e44780d5b5",
+      "bytes": 2259,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleAttachLightCrash.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleAttachLightCrash.cpp",
+      "sha256": "4fe314771c93d4174ef52d6a3e2b827fa4829ad2e3de77db4dc1f4a0551253cb",
+      "bytes": 1543,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleAudioSwitch.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleAudioSwitch.cpp",
+      "sha256": "5c83e26c77ea8d544997f1a22c6578dabfce684ee22627a3c119ac1bd387b8ce",
+      "bytes": 77985,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleBGSAIWorldLocationRefRadius.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleBGSAIWorldLocationRefRadius.cpp",
+      "sha256": "cd2182896d7f3e9ffb10b37c27f4066d81c6d27b27b7ac624c5b9d9502b39841",
+      "bytes": 1431,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleBSMTAManager.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleBSMTAManager.cpp",
+      "sha256": "b4a93a2756a62ae0b62183de50bc249384e69dfc773c1846a193ab3738aa008f",
+      "bytes": 4921,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleBSPreCulledObjects.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleBSPreCulledObjects.cpp",
+      "sha256": "d035e0f49d04c2d18e498e529ce9095a1ffe1e0ae946696547077c2a77982e09",
+      "bytes": 15685,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleBethesdaNetCrash.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleBethesdaNetCrash.cpp",
+      "sha256": "37720705300da0c4386c94a027a5934f07ecc837e19158720a6f43b56b867a40",
+      "bytes": 2592,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleCOMInit.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleCOMInit.cpp",
+      "sha256": "4c1a878b3caff256a46cf41cf45260e6d635d8989a8d6979e94f731fbb554002",
+      "bytes": 1235,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleCellInit.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleCellInit.cpp",
+      "sha256": "e95e1c07f66700100cdf667abb97a503896b2bde0aea43465ec01096681d323c",
+      "bytes": 1473,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleCheckInternetAccess.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleCheckInternetAccess.cpp",
+      "sha256": "ce710e62e13165c1bc4eadfe6d95b6d588197aa4a4921158d9066c9859ba11e1",
+      "bytes": 2895,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleClimateLoad.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleClimateLoad.cpp",
+      "sha256": "008776f747912a079543717cf28342d99883efb1046db3ba4b8672e480c21ab7",
+      "bytes": 1308,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleCombatMusic.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleCombatMusic.cpp",
+      "sha256": "493f242b4faeaf4084c69207969b6a23aeb9ea4f4aa71d4a1912006a828089b9",
+      "bytes": 3119,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleCompanionStrayBullet.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleCompanionStrayBullet.cpp",
+      "sha256": "fa12d5fcf70800bf8f0284e5fcc66837eb91eb2ba1c2790e37260d4e8cd6d32a",
+      "bytes": 8772,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleControlSamplers.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleControlSamplers.cpp",
+      "sha256": "98d10b84342ce3ab4538fd41913f125a11ae120107bd305ce21eed645339c71f",
+      "bytes": 9626,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleCosaveIO.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleCosaveIO.cpp",
+      "sha256": "b74d612351a107a5473e7df02698df83619f66a11612161d1278a197f7e12f55",
+      "bytes": 13666,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleCraftingMenuFix.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleCraftingMenuFix.cpp",
+      "sha256": "edf8e626651d6bc8c7be7311ff41e525e74e61689a9e8b78abb05e4bdd4534bd",
+      "bytes": 9873,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleCrashRemoveRef.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleCrashRemoveRef.cpp",
+      "sha256": "92f84b5723b48a1d127a213f47ea1722f9fae85ef51dbc1aa38c896a8d3d02cd",
+      "bytes": 1048,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleCreateD3DAndSwapchain.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleCreateD3DAndSwapchain.cpp",
+      "sha256": "16da8b607c3a0b283010d625b61329176b887c6f714dbccee2f7b7939e8f5176",
+      "bytes": 1701,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleDofFix.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleDofFix.cpp",
+      "sha256": "387e79495e424e34c27c958515fbe79aa4ace8d05ec357d81b7aa5ffaea2db47",
+      "bytes": 3204,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleDownwardAiming.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleDownwardAiming.cpp",
+      "sha256": "be7f80d4a66d80436435b3392db2a911c19ebff56797388a35c75dceccd41900",
+      "bytes": 1459,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleDpiScaling.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleDpiScaling.cpp",
+      "sha256": "8f25bb22a7b2c5ffdea5a25ea8b021a997ea533f695698edfba892e87480fbbf",
+      "bytes": 2514,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleDuplicateAddonNodeIndex.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleDuplicateAddonNodeIndex.cpp",
+      "sha256": "d11eb34a43efc184522c9de6d62fca47d619c1a911f483426300f0ed1cafb4ce",
+      "bytes": 2089,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleEncounterZoneReset.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleEncounterZoneReset.cpp",
+      "sha256": "fa9be6c989a32b7c8bb17bc0b746db98cd457918fb1813627dd5fc3e19c586c3",
+      "bytes": 1719,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleEscapeFreeze.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleEscapeFreeze.cpp",
+      "sha256": "163a9bc1d17e0127448a94759d7af81968a6471971644d99f6670e2f4a95257f",
+      "bytes": 3688,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleFacegen.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleFacegen.cpp",
+      "sha256": "1ad1f9de9cafd61d64f71dc061a0f825879033aa7035db242bae5e602121307e",
+      "bytes": 24343,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleFasterWorkshop.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleFasterWorkshop.cpp",
+      "sha256": "932dd892d0688d4f3d2f0720b62b177663fe5c7272413336fb57e7420406bc3d",
+      "bytes": 11023,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleFormLoadTiming.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleFormLoadTiming.cpp",
+      "sha256": "bb9dba5f148e493ff629b0519cda3cb47f468324bf07584ef0b83fde45b0e5c6",
+      "bytes": 5594,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleFullPrecisionDecals.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleFullPrecisionDecals.cpp",
+      "sha256": "6bdf3881688e0f1f2da3f362a01cd5ba9aeb9290d38be62c41717004c4804a05",
+      "bytes": 29863,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleGreyMovie.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleGreyMovie.cpp",
+      "sha256": "972ac6a1f23a1fdaa03576934f6b8bb8979bc5fa57669ad34a72085d136f72fb",
+      "bytes": 1763,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleHUDMessageQueue.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleHUDMessageQueue.cpp",
+      "sha256": "73fad367922d7ac5d18f4c47dbf39f22a7b0b156af3e85736fe4716d223e229f",
+      "bytes": 3133,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleHighResBloom.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleHighResBloom.cpp",
+      "sha256": "f3b08956bcd9fb083e6945c6577ba5143aa542066cf1b67ec8ab48cacf1e936b",
+      "bytes": 1821,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleHighResLocalMaps.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleHighResLocalMaps.cpp",
+      "sha256": "8724481860a91447b179586aa6bbc41941dde4c94103ba2ba580d7713ff391db",
+      "bytes": 6490,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleINISettingCollection.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleINISettingCollection.cpp",
+      "sha256": "94935d7b3a405b57e1a3cddfea3f8d2ab0b50bd8f468615499794c18397910a1",
+      "bytes": 855,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleIOCacher.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleIOCacher.cpp",
+      "sha256": "bbbe5af26bc087df98d4bb586e6ffdb26316760016a5aa4c0528943ac174ebfa",
+      "bytes": 798,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleImageMemory.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleImageMemory.cpp",
+      "sha256": "c9a4f61a62e189541059585d958892a0e79dfefaa005a6b355943c6e734ddd18",
+      "bytes": 326,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleImageSampling.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleImageSampling.cpp",
+      "sha256": "4d58e7f86eac04b7dcd59cdd44143295e92e4fa71d7e8fe5bc606004b3ece3b8",
+      "bytes": 487,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleImageSpaceAdapterWarning.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleImageSpaceAdapterWarning.cpp",
+      "sha256": "ef972686108da043e8f28944a03a358f29af888013e1eb3addad95f8be43d5a9",
+      "bytes": 1949,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleInitTints.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleInitTints.cpp",
+      "sha256": "39c09d1ffa9f58f8442ceb9924437179c2a4c8bf90e1635e21c3ed3466fd6d5f",
+      "bytes": 1764,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleInputSwitch.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleInputSwitch.cpp",
+      "sha256": "92ffdf5d06adae385502ed8366543d7c04909c512082cce9bb34307842060211",
+      "bytes": 13598,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleInteriorNavCut.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleInteriorNavCut.cpp",
+      "sha256": "c687e80b33fb115b134ed9878f11229b2ad469fcc570a14d27ea04fe1a9f881b",
+      "bytes": 3485,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleLODDistance.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleLODDistance.cpp",
+      "sha256": "5c554dc0d2f841a7e30e960ecdb894ca1790e8380a3a4957c0034ec4f52c3379",
+      "bytes": 2323,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleLeveledListCrash.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleLeveledListCrash.cpp",
+      "sha256": "deeec3e6c69519da879978f29502bdb4e10e8f383d3d4bdfd65ab76a1b029f3e",
+      "bytes": 1962,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleLibDeflate.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleLibDeflate.cpp",
+      "sha256": "a9d9c2998386ccd3cf4947ca475c16307ed67770345aff1e1ba730d044225c4f",
+      "bytes": 5828,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleLightOrder.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleLightOrder.cpp",
+      "sha256": "3cca00f698bd8c859851472e77147a06fafe72cc063fe8b57382414acad0cf1e",
+      "bytes": 9335,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleLightPriority.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleLightPriority.cpp",
+      "sha256": "8cd5ba869ca5bfef70bea4469da6f2d7336a09fcd5618656c2bf5a3018199218",
+      "bytes": 5608,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleLoadOrder.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleLoadOrder.cpp",
+      "sha256": "feb2878d320aaca5a3a3e32f26b9fe88ee1b27d198ac0f1cde9f08dea4c2c507",
+      "bytes": 3850,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleLoadScreen.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleLoadScreen.cpp",
+      "sha256": "93c000cbe927c02f44bb2680e84f8176832149fffd1ea884db6cb6adc9ac1f77",
+      "bytes": 3595,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleLocalMapRotation.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleLocalMapRotation.cpp",
+      "sha256": "53807f860056244ca67544edb23ae93594c93cb1bc0a771b02f04630d155013b",
+      "bytes": 2591,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleMagicEffectApplyEvent.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleMagicEffectApplyEvent.cpp",
+      "sha256": "2db100bce18f8a890b9be7c29ea34f0d75556fa81747d6bef2f022935b48fad6",
+      "bytes": 1068,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleMagicEffectConditions.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleMagicEffectConditions.cpp",
+      "sha256": "4d920c20168e6f5aa131bb761a64964f209833dc355b9073b57d49134d14d62d",
+      "bytes": 3734,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleMagicKeywordCrash.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleMagicKeywordCrash.cpp",
+      "sha256": "890c86172153e52c53c66dd558e2fdd8a1b786d3b44920e2b47884d0f44d8679",
+      "bytes": 1402,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleManyItemsFix.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleManyItemsFix.cpp",
+      "sha256": "2db3d14ca5e2ea0f750966dd288e8a93ba0d1cd6d7ff572ce2a466d264542e34",
+      "bytes": 3196,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleMaxPapyrusOps.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleMaxPapyrusOps.cpp",
+      "sha256": "68f78492577fc156ebc0c0063f85abb5706bbda253285f3a2ec8fa58ed0efd79",
+      "bytes": 7336,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleMaxStdIO.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleMaxStdIO.cpp",
+      "sha256": "28417ffdc85332fb85b9d4ef395f8611d524b6a316ec276651dc5955ee33086a",
+      "bytes": 1942,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleMemoryManager.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleMemoryManager.cpp",
+      "sha256": "95932d0367c2a872b266e2b8be3ac26d90c441186dad4019487fcae3b74c2ca5",
+      "bytes": 24165,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleMenu.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleMenu.cpp",
+      "sha256": "5342c616bc0e91f0d7929712211a7591040cbf9ef73188697e9d9230062023db",
+      "bytes": 287,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleMoonRotation.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleMoonRotation.cpp",
+      "sha256": "758cae9a34d21f134924764cac3373ace7adf29968ac96c1f8ce0076ecec8baa",
+      "bytes": 9384,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleMovementPlanner.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleMovementPlanner.cpp",
+      "sha256": "5a9693426540bca06e06f75e13e5befe3ced23950b0ace9ebaf1e58b2cff2327",
+      "bytes": 790,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleMusicOverlap.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleMusicOverlap.cpp",
+      "sha256": "a504d8a5d0d8ccb57c1383e8120dc96099b9f6c171147c9fb99d82fcb814d47b",
+      "bytes": 1146,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleMuzzleFlashLight.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleMuzzleFlashLight.cpp",
+      "sha256": "790136ee62a46b8b40f6822e229dce4e2f121a7a6b514d4786d968c50428b85d",
+      "bytes": 1154,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleNPCHealthOverflowFix.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleNPCHealthOverflowFix.cpp",
+      "sha256": "cbfa21659a46964e9e1e14f717ad8a82a6e03c93ae2c675b877bd1c38b72ffb5",
+      "bytes": 4872,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleNeverFadesSpotlight.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleNeverFadesSpotlight.cpp",
+      "sha256": "a13cc2e111d9ded782b85bc788ae794bf5148d17018f15590b75d0a12d3c0922",
+      "bytes": 3079,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModulePackageAllocateLocation.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModulePackageAllocateLocation.cpp",
+      "sha256": "d69ab6dd19362c9ec4f13f93900ad269645dbcc7df302bd7e379a81a2a3c6a39",
+      "bytes": 975,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModulePapyrusGC.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModulePapyrusGC.cpp",
+      "sha256": "36425fa7bc7a1d5ee0cf1d6603b278456d1580e073acada16b2a710811610c7c",
+      "bytes": 6470,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModulePipBoyCursorConstraints.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModulePipBoyCursorConstraints.cpp",
+      "sha256": "032937a8106852e32959ee91b73ab1a4083bba40f59af81337f796af9bc414aa",
+      "bytes": 5824,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModulePipBoyLightInv.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModulePipBoyLightInv.cpp",
+      "sha256": "9e606c1b818429353a51ae8abe243fb016ba38f7df3281b052b96ddaeb2639d4",
+      "bytes": 1546,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModulePluginTiming.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModulePluginTiming.cpp",
+      "sha256": "e023476276ecae08cde0e55c4a0a7444330616f34a28aadf6ffe96efd9a6bef4",
+      "bytes": 7559,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModulePowerGridScrap.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModulePowerGridScrap.cpp",
+      "sha256": "f649da85aed393446c728103795180f2608441f3b6a5881df771439ad327a06d",
+      "bytes": 3571,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleProcessIcon.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleProcessIcon.cpp",
+      "sha256": "dc6b86039f2ce2c0f9d68115d636c38b67fd5cb41b6fd69a443253730f32ce91",
+      "bytes": 957,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleProfile.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleProfile.cpp",
+      "sha256": "39ef6696767acd02517ad9effd7249d7e901006b4c9992625722f1e0e285fd2b",
+      "bytes": 880,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModulePuddleCubemaps.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModulePuddleCubemaps.cpp",
+      "sha256": "ed31aec8d559aa06f87c80fcb926f1ea9e8cbdfbbcaee0a9913492e627d5d54f",
+      "bytes": 1196,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleQuestLogBloat.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleQuestLogBloat.cpp",
+      "sha256": "8d99d2d73da974a31110fae7eda45a764d3b9368ac2c977f616a652dd531ece9",
+      "bytes": 3520,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleRadioSilence.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleRadioSilence.cpp",
+      "sha256": "f8f9e46b9fa9cd36ad46a11f4fa806e6eb0f5eb11fa833cf345ea82a8c2aa027",
+      "bytes": 440,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleReferenceHandleLimitWarning.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleReferenceHandleLimitWarning.cpp",
+      "sha256": "0ff6235c1fd7b27a5da7a7accc33faf2ab5af82932aa38702674064d1c10f633",
+      "bytes": 5127,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleSafeExit.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleSafeExit.cpp",
+      "sha256": "ec4236a651afe7cb39407a681819e0b8a467fbcf436acd720c5fa015959aaaa5",
+      "bytes": 1042,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleSaveAddedSoundCategories.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleSaveAddedSoundCategories.cpp",
+      "sha256": "00afa5653bdab16e8dd0a0c39767484209ae691665e777ae46b900d35c9f0b96",
+      "bytes": 4215,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleSaveCompression.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleSaveCompression.cpp",
+      "sha256": "80e57db4731726225e3da0bb6975ae5bd43cf59fd48b5f8e12c82a68b9a56051",
+      "bytes": 2370,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleScaleformAllocator.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleScaleformAllocator.cpp",
+      "sha256": "50f260856bc9373497bf5c11e686954db4ee0305c39d9c174d9b44baeb34934e",
+      "bytes": 3932,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleShaderReferenceEffectLifetime.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleShaderReferenceEffectLifetime.cpp",
+      "sha256": "6e9ccd85fe83177bef957d9e602ec7aba70058663283fe3d401f2f25ac2f4df5",
+      "bytes": 7757,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleSmallblockAllocator.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleSmallblockAllocator.cpp",
+      "sha256": "ab0dfd074a766a2d23c9e0f8da1ff11377d2b1f533303e7cc7760964f9c13406",
+      "bytes": 4705,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleSprintStutter.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleSprintStutter.cpp",
+      "sha256": "6561cd9959dcc3ccc850ecd88923ff84c55c4e7ecc8bfa839b31d330084f1f74",
+      "bytes": 884,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleStolenPowerArmorOwnership.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleStolenPowerArmorOwnership.cpp",
+      "sha256": "cb632ceada434962a74ea9cf80e0b6d74ab86656479bdc66e46daf0f19a60c6e",
+      "bytes": 2666,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleStringPoolRelease.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleStringPoolRelease.cpp",
+      "sha256": "a9306ea0d0c865718386eb2e28220d694b84a2d506318ca977c3b5187e20bbc0",
+      "bytes": 1113,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleTESObjectREFRGetEncounterZone.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleTESObjectREFRGetEncounterZone.cpp",
+      "sha256": "21bef5ffac33f2c5d32d4c5a76cebc31996280d5cdac9234024fbd5b2a549ce4",
+      "bytes": 2155,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleTextureLoadCrash.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleTextureLoadCrash.cpp",
+      "sha256": "99f588fcec0080cffe5e087f8827934e5cb9c8697c4c1a06cb812211ff15d54a",
+      "bytes": 4142,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleThirdPersonSpeedMult.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleThirdPersonSpeedMult.cpp",
+      "sha256": "5e9f43c9b188e570ec4e0e5987d4edbfb66f6be3ef0bc86b002ae4de8196dacd",
+      "bytes": 10060,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleThreads.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleThreads.cpp",
+      "sha256": "16d74394363aed5e328de81b4b2e7ff11fd66094667bce798a00fb5ef7bb928d",
+      "bytes": 4008,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleToggleGrassCommand.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleToggleGrassCommand.cpp",
+      "sha256": "66882ab21cac21996dcb92ef0e6a745f1aae6df4e960333f9e2c2c7ba531190f",
+      "bytes": 810,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleUnalignedLoad.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleUnalignedLoad.cpp",
+      "sha256": "23e5b988a4912f290ed56ccc901099e0c680512453451aec0e8de16ce7be5130",
+      "bytes": 960,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleUtilityShader.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleUtilityShader.cpp",
+      "sha256": "abcf5a694dbb41252d8fbf7c012a96f0511d16d23b6117d9779230a5e05502cd",
+      "bytes": 4553,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleViewmodelShading.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleViewmodelShading.cpp",
+      "sha256": "c5373e841d611f78aaf93e61351faba30d6033a4690efe883bf6bc8a2becc84c",
+      "bytes": 2255,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleWaterJetpackFix.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleWaterJetpackFix.cpp",
+      "sha256": "d98cf0dc8803a24ab40a63ad24f6b1a978eaf32908a8e16716445dea10c0cec5",
+      "bytes": 3488,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleWorkbenchSound.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleWorkbenchSound.cpp",
+      "sha256": "2964a447a115ff67ac10892e61e52967bbb5f7b66cf41c9f1df5e51e4d805c4c",
+      "bytes": 5412,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Modules/AdModuleWorkbenchSwap.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Modules/AdModuleWorkbenchSwap.cpp",
+      "sha256": "884e824e376ab22e5970cf308f11144464fe2cb6654b6f084b59270341bf83ac",
+      "bytes": 940,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Telemetry/AdImageMemory.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Telemetry/AdImageMemory.cpp",
+      "sha256": "92ebd74d30b4846ddf41c60956cc996532983e272017e87609b6fbebb27c8e7a",
+      "bytes": 15789,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Telemetry/AdImageRegistry.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Telemetry/AdImageRegistry.cpp",
+      "sha256": "bdca8145d2495c0384cbe03b9396c3ccc86e8a15c7b3c633c381923aaa941298",
+      "bytes": 11701,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Telemetry/AdImageSampling.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Telemetry/AdImageSampling.cpp",
+      "sha256": "361cb1dc84d29170baf325cc8ed1060ff0a12c2ede636140066129f3a34d5238",
+      "bytes": 11707,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Telemetry/AdOperationProfile.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Telemetry/AdOperationProfile.cpp",
+      "sha256": "a547952ddc31ef937b9276c73235c69826642658440fc35d1bb957f29820f36b",
+      "bytes": 25095,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Telemetry/AdPluginCallbacks.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Telemetry/AdPluginCallbacks.cpp",
+      "sha256": "cad8b7b95c7bbfdbf22c78e31ee0f21c56175f30b77eb4ad9842b428fcc41f14",
+      "bytes": 9375,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Telemetry/AdTelemetryHub.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Telemetry/AdTelemetryHub.cpp",
+      "sha256": "b28608912703c5633de1418df7871268cda06ee4d77bd07892e44175a9311329",
+      "bytes": 44890,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Telemetry/AdTelemetryRuntime.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Telemetry/AdTelemetryRuntime.cpp",
+      "sha256": "5e47ea66c6bd6df0a337ef8a50ac8aad9e4ab4e58996c00e7570bf2eacdacc0a",
+      "bytes": 4950,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Zlib/AdOwnedInflate.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Zlib/AdOwnedInflate.cpp",
+      "sha256": "54fa13083b785d18654bb9f7a5855d1943a7c57883b807b3127c577570a6cbbf",
+      "bytes": 709,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Zlib/AdZlibBackend.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Zlib/AdZlibBackend.cpp",
+      "sha256": "74237c7a9b706f61f32e1dd5343e82b2992a6e504febc466a89e0632cef1f601",
+      "bytes": 1849,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Zlib/AdZlibInstallation.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Zlib/AdZlibInstallation.cpp",
+      "sha256": "10cf42c97573d45601264ab9955703a08f86e669caec472a5267d7546a882141",
+      "bytes": 336,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Zlib/AdZlibOperationProfile.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Zlib/AdZlibOperationProfile.cpp",
+      "sha256": "a5e6f9c969429751298142379b373b7b9fac5c723a1dd8701e1767c365ebf95c",
+      "bytes": 1189,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Zlib/Decoders/AdInflateStreamMirror.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Zlib/Decoders/AdInflateStreamMirror.cpp",
+      "sha256": "124b735ecd66b82fb0722c4f58eb7952fe25ab09e2078c4fc83045d6ca6cbbad",
+      "bytes": 997,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Zlib/Decoders/AdIsalDecoder.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Zlib/Decoders/AdIsalDecoder.cpp",
+      "sha256": "ba95cdabcad88b03a59d3c05170f2c062ef324635d51905cb53a76f5001ec9a7",
+      "bytes": 7763,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Zlib/Decoders/AdZlibDecoder.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Zlib/Decoders/AdZlibDecoder.cpp",
+      "sha256": "a65a90e2347d861b98ceadf4a53f5cfc2d0ba6f3fdc90d364f877d0967535367",
+      "bytes": 1203,
+      "matches": []
+    },
+    {
+      "path": "Addictol/Source/Zlib/Decoders/AdZlibNgDecoder.cpp",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/Addictol/Source/Zlib/Decoders/AdZlibNgDecoder.cpp",
+      "sha256": "e0c911feecd88645707281abebe7822e6f402b065e3b352b22ce0b6556765962",
+      "bytes": 1348,
+      "matches": []
+    },
+    {
+      "path": "data/F4SE/Plugins/Addictol.toml",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/data/F4SE/Plugins/Addictol.toml",
+      "sha256": "8503045c636541bfd2a527b289113f51e942e3766f672b07033c0d7ea5a19e51",
+      "bytes": 88,
+      "matches": []
+    },
+    {
+      "path": "CHANGELOG.md",
+      "url": "https://raw.githubusercontent.com/Dear-Modding-FO4/Addictol/184cca4bbc2c5d33dff55970878b826c1549f5be/CHANGELOG.md",
+      "sha256": "db975381a0ac4163977180c76e396643c2d98f6885f318789b5cf1c5db364e06",
+      "bytes": 10200,
+      "matches": []
+    }
+  ],
+  "errors": 0,
+  "hits": [],
+  "native_compatibility_proven": false
+}

@@ -1,0 +1,11 @@
+{
+  "model": "Opaque sparse token allocation with persistent logical filename/local-ID mapping",
+  "synthetic_plugins": 600,
+  "logical_forms": 1800,
+  "checks_passed": 11,
+  "preserves_removed_identity_tombstones": true,
+  "unchanged_prior_tokens_after_reorder_remove_add": true,
+  "critical_limitation": "Vanilla/F4SE high-byte ownership decoding does not understand these opaque tokens. This model has no engine hooks and cannot load extra ESPs. Persistence tests are JSON roundtrips only, not Fallout saves.",
+  "production_implemented": false,
+  "game_tested": false
+}

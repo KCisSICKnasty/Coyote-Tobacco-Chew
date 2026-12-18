@@ -1,0 +1,106 @@
+Read 2026-11-01 from each Nexus description page (built-in browser). mod = Modification permission, asset = Asset use, dp = asset use in DP-earning files. OPEN+credit = allowed with credit; ASK = must get permission; NO = not allowed; ? = not stated; "-" = page fields not readable (hidden/adult/removed; recheck manually).
+83215 | Allied with Ironsides | - | - | -
+10647 | A Mod That Makes the Forty-Four Sound Like It Did When It Shot Your Spouse | OPEN+credit | OPEN+credit | ASK
+99202 | Assault Rifle Mesh Fixes | OPEN+credit | OPEN+credit | ?
+97094 | Assaultron Melee Flesh Impact Fix | OPEN+credit | OPEN+credit | NO
+93964 | Automatron Sentry Bot Reactor Glow Fix | OPEN+credit | OPEN+credit | ?
+95760 | RobCo - Automatrons Attack Hostile Robots and Turrets | OPEN+credit | OPEN+credit | NO
+13370 | Bashing killmoves enabled | OPEN+credit | OPEN+credit | NO
+61566 | Billboards Transparent and Fade Fix | OPEN+credit | OPEN+credit | ?
+68541 | Billboards Normal Map Fix | OPEN | OPEN | NO
+103012 | Buoyancy Fixes | OPEN+credit | OPEN+credit | ?
+92888 | Bug Fix - Bradlee | OPEN | OPEN | NO
+97821 | Bug Fix - Bunker Hill Bed | OPEN | OPEN | NO
+87816 | Bug Fix - Caravan Guard Under Armor | OPEN | OPEN | NO
+91771 | Bug Fix - Hired Gun | OPEN | OPEN | NO
+96635 | Bug Fix - Kye | OPEN | OPEN | NO
+92219 | Bug Fix - Trapper Under Armor | OPEN | OPEN | NO
+92500 | Bug Swarm Crash Fix | OPEN+credit | OPEN+credit | ?
+15733 | Build The Other Power Armor Station | OPEN+credit | OPEN+credit | ASK
+9987 | Bunker Hill Utility Basement Fix | - | - | -
+68536 | Bunker Hill Vendors Fix - Kay and Joe Savoldi Actually Sell Things | OPEN+credit | OPEN+credit | ?
+65225 | Vilance's Library Plugin | OPEN+credit | OPEN+credit | ?
+61040 | Defective Synths | OPEN+credit | OPEN+credit | ?
+43451 | Carlisle Typewriter mesh fix | OPEN | OPEN | ?
+98723 | CC Solar Cannon Cell Fix | OPEN+credit | OPEN+credit | ?
+42880 | Chameleon and Power Armor Stealth Field Fixes | - | - | -
+66764 | Clean And Simple Nuka World Bottle Fix | OPEN+credit | OPEN+credit | ?
+70200 | Cooking stove normal fix | OPEN+credit | OPEN+credit | ?
+84770 | Creature Cowardly AI Fix | OPEN+credit | OPEN+credit | ?
+45407 | Critical Effects On Death | OPEN+credit | OPEN+credit | ?
+44145 | Custom Combat Music Fix - No Looping | OPEN+credit | OPEN+credit | ASK
+75460 | Cut Cat Colors - Black Cats and Brown Tabbies | OPEN+credit | OPEN+credit | ?
+74225 | Cut Content - Red and Green Batting Helmets | OPEN+credit | OPEN+credit | ?
+89598 | Cutting Room Floor - Eyebot Radio Broadcast | OPEN+credit | OPEN+credit | ?
+73584 | Cutting Room Floor - Nuka World Hair Dyes | OPEN+credit | OPEN+credit | ?
+71011 | Desk-Lamp 02 Fixed | OPEN+credit | OPEN+credit | ?
+71990 | Diamond City Billboards | OPEN+credit | OPEN+credit | ?
+79543 | Dogmeat Follow Behind | - | - | -
+37779 | Durable Relay Synths | OPEN+credit | OPEN+credit | ?
+73530 | Dust Storms High FOV Fix | OPEN+credit | OPEN+credit | ?
+88969 | Drink Up - Prewar Coffee Fix | OPEN+credit | OPEN+credit | ?
+74716 | Electrical Hobbyist's Club Fast Travel Fix | OPEN+credit | OPEN+credit | ?
+43852 | Extended Ripper Blade Blood fix | - | - | -
+16274 | Far Harbor Doctor Dialogue Fix | - | - | -
+86354 | Fast Travel Map Markers Fix | OPEN | OPEN+credit | ?
+8602 | Fat Man Radiation Hazard | OPEN+credit | OPEN+credit | ?
+94300 | Feral Ghoul Bloody Hand Fix | OPEN+credit | OPEN+credit | ?
+70063 | Fixed Plasma And Pulse Explosives Damage Scaling | OPEN | OPEN | NO
+79394 | REPUTATION | OPEN+credit | OPEN+credit | ?
+72788 | Fixed Vault Sink | OPEN+credit | OPEN+credit | ?
+90301 | Fixed World Map and Globes | - | - | -
+75789 | Flare Gun Animation Fix | OPEN+credit | OPEN+credit | ?
+74991 | Flicker Fixer eXofied | OPEN | OPEN+credit | ?
+79853 | Flutter Flicker Fixer For Foliage | - | - | -
+2354 | Gas Mask Hat Fix | - | - | -
+55695 | General McGann is a Skeleton | - | - | -
+80502 | Ghoul Hand UV fixes | - | - | -
+78158 | Glowing Mouths - The Fix | - | - | -
+17865 | No More Glowing Mouths | - | - | -
+35661 | Hair Specular Map Removal Thingy | OPEN | OPEN | NO
+67988 | Handmade Rifle Animation Fix | OPEN+credit | OPEN+credit | ?
+65929 | HighTech Audio Distortion and Crackle Fix | OPEN+credit | OPEN+credit | NO
+74459 | Illusive Fixes and Merges | - | - | -
+90414 | Immersion Fix - Settler Underarmor | OPEN | OPEN | NO
+94436 | Knight Varham Is Not a Vault Dweller | OPEN+credit | OPEN+credit | ?
+43975 | Landing Animation Consistency Fix | OPEN+credit | OPEN+credit | ?
+63929 | Legendary Mutation Messages Fix - Cut Content Restored | OPEN+credit | OPEN+credit | ?
+31220 | Lens Flare Visible Rectangle Fix | OPEN+credit | OPEN+credit | ASK
+49115 | Magazine Issue Numbers | OPEN+credit | OPEN+credit | ASK
+94574 | Medford Memorial Tutorial Stimpak Fix | OPEN+credit | OPEN+credit | ?
+81727 | Melee Sneak Locomotion Animation Blending Fix | OPEN+credit | OPEN+credit | ?
+85746 | Midnight Cult Fix | OPEN+credit | OPEN+credit | ?
+95491 | Military fatigues Specular Map fix | OPEN | OPEN | ?
+45737 | Minutemen Ending Dialogue Fix | OPEN | OPEN | NO
+45786 | Nick Valentine Far Harbor voice pitch changer | OPEN+credit | OPEN | NO
+94721 | No Brotherhood of Steel Loot From the Forged | OPEN+credit | OPEN+credit | ?
+78486 | No Fast Travel From Red Death Island | OPEN+credit | OPEN+credit | ?
+33080 | No PA Battery Pathing | OPEN+credit | OPEN+credit | ?
+70237 | Northern Foothills Rocks Fix | OPEN | OPEN | NO
+49331 | NPCs use Junk Jet Fix | OPEN+credit | OPEN+credit | ASK
+31168 | Power Armor Frame Core Socket Hole Fix | OPEN+credit | OPEN+credit | ASK
+22879 | Power Armor Frame Material Fix | OPEN+credit | OPEN+credit | ASK
+81420 | Pip-Boy Glow Fix | OPEN+credit | OPEN+credit | ?
+78511 | Protectron Head Actuated Frame With Light | OPEN+credit | OPEN+credit | ?
+96275 | Reflex Sight Magnification FOV Fix | - | - | -
+46032 | Removed or Reduced Interior Wind and Rumble Ambience | OPEN | OPEN | ?
+89805 | RobCo Patcher - Cats Give Happiness | OPEN | OPEN | NO
+89265 | RobCo Patcher - Weaves - No Railroad | OPEN | OPEN | NO
+49112 | Robes of Atom's Devoted Hidden Perk Fix | OPEN+credit | OPEN+credit | ASK
+88737 | Robot Behavior Animation Tweaks | OPEN+credit | OPEN+credit | ?
+72421 | Sentry Bot Face Light Fix | OPEN+credit | OPEN+credit | ?
+95089 | Sentry walk through door | OPEN+credit | OPEN+credit | ?
+61015 | Settlement Ambush Snap Kit | OPEN+credit | OPEN+credit | NO
+35536 | Submariner Uniform Alpha Fix | OPEN+credit | OPEN+credit | ?
+95616 | Submariner Uniform Specular Map fix | OPEN | OPEN | ?
+75707 | Technical Documents available from the beginning | OPEN+credit | OPEN+credit | NO
+62443 | Total Snapgasm | OPEN+credit | OPEN+credit | ?
+94080 | Vault- and Wetsuit clipping Tweak Debulk | OPEN | OPEN | NO
+11096 | Un-Randomized Workshop Turrets | - | - | -
+28492 | Vault 88 - Enemies Spawn only at Front Door | OPEN+credit | OPEN | NO
+77411 | Vault 88 Settler Sandbox Fix | OPEN+credit | OPEN+credit | ?
+37404 | WBGF - Wire Barrel Gobo Fix | OPEN+credit | OPEN+credit | NO
+85053 | Weapon Behavior Ironsights movement direction lock fixes (3rd person) | OPEN+credit | OPEN+credit | ?
+82508 | Wet Body Fix (Specular - Glossiness fix) | OPEN+credit | OPEN+credit | ?
+91952 | White Car Greyscale Fix | OPEN+credit | OPEN+credit | NO
+83706 | Workshop Highlight Fix | OPEN+credit | OPEN+credit | ?

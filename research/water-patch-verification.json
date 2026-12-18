@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checks": [
+    "C++ expected bytes equal installed AE240 PE evidence",
+    "exact 24-byte signature",
+    "only four branch displacement bytes changed",
+    "patched conditional branch converges on fallthrough",
+    "original branch target 0xC81115",
+    "experimental module defaults off"
+  ],
+  "limitations": "Read-only static verification, not compilation, live-memory safety validation or gameplay testing",
+  "source_credit": "psydel; F4SE Team; Nukem9",
+  "target_runtime": "1.11.240.0"
+}

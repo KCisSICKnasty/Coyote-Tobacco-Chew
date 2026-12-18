@@ -1,0 +1,606 @@
+{
+  "scope": "Candidate source records only; source mod also changes progression, not proof of vanilla CC bugs or a native fix. Compare exact installed CC masters and UFO4P/Addictol/CCCCC before admission.",
+  "permission": "darthvince22 permits modification/assets with credit; no sale, DP allowed; retain original CC credits.",
+  "primary_source": "https://www.nexusmods.com/fallout4/mods/80116",
+  "compiled_new_modules": 0,
+  "sources": [
+    {
+      "source": "/mnt/f/Claude/Sources/Settlement & Workshop/Magazine Unlocks 80116 2.2.1 2026-06-28T08-15Z VZ2gWd7Tc/ccMagsUnlocks/modular_installation/ccMagGaussRiflePrototype.esp",
+      "masters": [
+        "Fallout4.esm",
+        "ccbgsfo4018-gaussrifleprototype.esl",
+        "ccMagUnlocks.esp"
+      ],
+      "records": [
+        {
+          "type": "WEAP",
+          "form_id": "01000FA0",
+          "edid": "ccBGSFO4018_GaussRiflePrototype",
+          "subrecords": {
+            "EDID": 1,
+            "OBND": 1,
+            "PTRN": 1,
+            "STCP": 1,
+            "FULL": 4,
+            "MODL": 1,
+            "MODT": 1,
+            "ETYP": 1,
+            "BIDS": 1,
+            "YNAM": 1,
+            "ZNAM": 1,
+            "KSIZ": 1,
+            "KWDA": 1,
+            "DESC": 1,
+            "INRD": 1,
+            "APPR": 1,
+            "OBTE": 1,
+            "OBTF": 3,
+            "OBTS": 3,
+            "STOP": 1,
+            "MOD4": 1,
+            "MO4T": 1,
+            "DNAM": 1,
+            "FNAM": 1,
+            "CRDT": 1,
+            "INAM": 1,
+            "LNAM": 1,
+            "WAMD": 1,
+            "WZMD": 1
+          }
+        },
+        {
+          "type": "OMOD",
+          "form_id": "0200097C",
+          "edid": "ccMag_mod_GaussRiflePrototype_OptimizedCapacitor",
+          "subrecords": {
+            "EDID": 1,
+            "FULL": 1,
+            "DESC": 1,
+            "DATA": 1,
+            "MNAM": 1,
+            "LNAM": 1
+          }
+        },
+        {
+          "type": "OMOD",
+          "form_id": "0200097D",
+          "edid": "ccMag_mod_GaussRiflePrototype_BasicCapacitor",
+          "subrecords": {
+            "EDID": 1,
+            "FULL": 1,
+            "DESC": 1,
+            "DATA": 1,
+            "MNAM": 1
+          }
+        }
+      ]
+    },
+    {
+      "source": "/mnt/f/Claude/Sources/Settlement & Workshop/Magazine Unlocks 80116 2.2.1 2026-06-28T08-15Z VZ2gWd7Tc/ccMagsUnlocks/modular_installation/ccMagCosmos.esp",
+      "masters": [
+        "Fallout4.esm",
+        "ccswkfo4001-astronautpowerarmor.esm",
+        "ccMagUnlocks.esp",
+        "ccOTMFO4001-Remnants.esl"
+      ],
+      "records": [
+        {
+          "type": "COBJ",
+          "form_id": "01000BA3",
+          "edid": "ccSWKFO4001_co_PA_CC1_Material_REPCONN",
+          "subrecords": {
+            "EDID": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 1,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "01000BDD",
+          "edid": "ccSWKFO4001_co_PA_CC1_Material_ArcJet",
+          "subrecords": {
+            "EDID": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 1,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "01001B04",
+          "edid": "ccSWKFO4001_co_mod_CC1EnergyGun_Material_Repconn",
+          "subrecords": {
+            "EDID": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 1,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "01001B0B",
+          "edid": "ccSWKFO4001_co_mod_CC1EnergyGun_Material_Enclave",
+          "subrecords": {
+            "EDID": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 1,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "01001B0E",
+          "edid": "ccSWKFO4001_co_mod_CC1EnergyGun_Material_Arcjet",
+          "subrecords": {
+            "EDID": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 1,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        }
+      ]
+    },
+    {
+      "source": "/mnt/f/Claude/Sources/Settlement & Workshop/Magazine Unlocks 80116 2.2.1 2026-06-28T08-15Z VZ2gWd7Tc/ccMagsUnlocks/modular_installation/ccMagCR74L.esp",
+      "masters": [
+        "Fallout4.esm",
+        "ccfrsfo4003-cr75l.esl",
+        "ccMagUnlocks.esp",
+        "DLCNukaWorld.esm",
+        "ccBGSFO4046-TesCan.esl"
+      ],
+      "records": [
+        {
+          "type": "COBJ",
+          "form_id": "01000807",
+          "edid": "ccFRSFO4003_co_mod_CR74L_Barrel_Enc_Long",
+          "subrecords": {
+            "EDID": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 2,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "0100080D",
+          "edid": "ccFRSFO4003_co_mod_CR74L_Mat_GNR",
+          "subrecords": {
+            "EDID": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 15,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "0100081A",
+          "edid": "ccFRSFO4003_co_mod_CR74L_Barrel_Enc_Short",
+          "subrecords": {
+            "EDID": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 2,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "0100081B",
+          "edid": "ccFRSFO4003_co_mod_CR74L_Barrel_Enc_Medium",
+          "subrecords": {
+            "EDID": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 2,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        }
+      ]
+    },
+    {
+      "source": "/mnt/f/Claude/Sources/Settlement & Workshop/Magazine Unlocks 80116 2.2.1 2026-06-28T08-15Z VZ2gWd7Tc/ccMagsUnlocks/modular_installation/ccMagSolar.esp",
+      "masters": [
+        "Fallout4.esm",
+        "DLCNukaWorld.esm",
+        "ccsbjfo4001-solarflare.esl",
+        "ccBGSFO4046-TesCan.esl",
+        "ccotmfo4001-remnants.esl",
+        "ccMagUnlocks.esp"
+      ],
+      "records": [
+        {
+          "type": "COBJ",
+          "form_id": "02000803",
+          "edid": "ccSBJFO4001_co_mod_SolarFlare_Material_StickerRailroad",
+          "subrecords": {
+            "EDID": 1,
+            "DESC": 1,
+            "CTDA": 2,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "02000861",
+          "edid": "ccSBJFO4001_co_mod_SolarFlare_Material_PaintedWoodland",
+          "subrecords": {
+            "EDID": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 1,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "02000869",
+          "edid": "ccSBJFO4001_co_mod_SolarFlare_Material_PaintedDesert",
+          "subrecords": {
+            "EDID": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 2,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "02000875",
+          "edid": "ccSBJFO4001_co_mod_SolarFlare_Material_StickerAtomCats",
+          "subrecords": {
+            "EDID": 1,
+            "DESC": 1,
+            "CTDA": 2,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "02000876",
+          "edid": "ccSBJFO4001_co_mod_SolarFlare_Material_StickerBoS",
+          "subrecords": {
+            "EDID": 1,
+            "DESC": 1,
+            "CTDA": 2,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "02000877",
+          "edid": "ccSBJFO4001_co_mod_SolarFlare_Material_StickerGunner",
+          "subrecords": {
+            "EDID": 1,
+            "DESC": 1,
+            "CTDA": 17,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "02000878",
+          "edid": "ccSBJFO4001_co_mod_SolarFlare_Material_StickerInstitute",
+          "subrecords": {
+            "EDID": 1,
+            "DESC": 1,
+            "CTDA": 2,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "02000879",
+          "edid": "ccSBJFO4001_co_mod_SolarFlare_Material_StickerMinutemen",
+          "subrecords": {
+            "EDID": 1,
+            "DESC": 1,
+            "CTDA": 2,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "02000886",
+          "edid": "ccSBJFO4001_co_mod_SolarFlare_Material_StickerEnclave",
+          "subrecords": {
+            "EDID": 1,
+            "DESC": 1,
+            "CTDA": 2,
+            "CNAM": 1,
+            "INTV": 1
+          }
+        }
+      ]
+    },
+    {
+      "source": "/mnt/f/Claude/Sources/Settlement & Workshop/Magazine Unlocks 80116 2.2.1 2026-06-28T08-15Z VZ2gWd7Tc/ccMagsUnlocks/modular_installation/ccMagArcade.esp",
+      "masters": [
+        "Fallout4.esm",
+        "DLCRobot.esm",
+        "ccbgsfo4045-advarccab.esl",
+        "ccMagUnlocks.esp"
+      ],
+      "records": [
+        {
+          "type": "COBJ",
+          "form_id": "02000805",
+          "edid": "ccBGSFO4045workshop_co_TerminalArcadeCabAtomicCommand",
+          "subrecords": {
+            "EDID": 1,
+            "YNAM": 1,
+            "ZNAM": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 2,
+            "CNAM": 1,
+            "BNAM": 1,
+            "FNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "02000806",
+          "edid": "ccBGSFO4045workshop_co_TerminalArcadeCabZetaInvaders",
+          "subrecords": {
+            "EDID": 1,
+            "YNAM": 1,
+            "ZNAM": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 2,
+            "CNAM": 1,
+            "BNAM": 1,
+            "FNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "02000811",
+          "edid": "ccBGSFO4045_workshop_co_ArcadeStools",
+          "subrecords": {
+            "EDID": 1,
+            "YNAM": 1,
+            "ZNAM": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 1,
+            "CNAM": 1,
+            "BNAM": 1,
+            "FNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "02000819",
+          "edid": "ccBGSFO4045_workshop_co_Foundation01Carpeted",
+          "subrecords": {
+            "EDID": 1,
+            "YNAM": 1,
+            "ZNAM": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 1,
+            "CNAM": 1,
+            "BNAM": 1,
+            "FNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "0200081B",
+          "edid": "ccBGSFO4045_workshop_co_WoodMidFloor01Carpeted",
+          "subrecords": {
+            "EDID": 1,
+            "YNAM": 1,
+            "ZNAM": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 1,
+            "CNAM": 1,
+            "BNAM": 1,
+            "FNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "0200085C",
+          "edid": "ccBGSFO4045workshop_co_TerminalArcadeCabAutomatron",
+          "subrecords": {
+            "EDID": 1,
+            "YNAM": 1,
+            "ZNAM": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 2,
+            "CNAM": 1,
+            "BNAM": 1,
+            "FNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "0200085F",
+          "edid": "ccBGSFO4045workshop_co_TerminalArcadeCabGrognak",
+          "subrecords": {
+            "EDID": 1,
+            "YNAM": 1,
+            "ZNAM": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 2,
+            "CNAM": 1,
+            "BNAM": 1,
+            "FNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "02000862",
+          "edid": "ccBGSFO4045workshop_co_TerminalArcadeCabRedMenace",
+          "subrecords": {
+            "EDID": 1,
+            "YNAM": 1,
+            "ZNAM": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 3,
+            "CNAM": 1,
+            "BNAM": 1,
+            "FNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "02000863",
+          "edid": "ccBGSFO4045_workshop_co_WoodMidFloorToRoof01Carpeted",
+          "subrecords": {
+            "EDID": 1,
+            "YNAM": 1,
+            "ZNAM": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 1,
+            "CNAM": 1,
+            "BNAM": 1,
+            "FNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "02000867",
+          "edid": "ccBGSFO4045_workshop_co_Hightech_Arcade_Lights",
+          "subrecords": {
+            "EDID": 1,
+            "YNAM": 1,
+            "ZNAM": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 1,
+            "CNAM": 1,
+            "BNAM": 1,
+            "FNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "0200086C",
+          "edid": "ccBGSFO4045_workshop_co_Arcade_Gobo_PipFall",
+          "subrecords": {
+            "EDID": 1,
+            "YNAM": 1,
+            "ZNAM": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 1,
+            "CNAM": 1,
+            "BNAM": 1,
+            "FNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "0200086F",
+          "edid": "ccBGSFO4045_workshop_co_Arcade_Gobo_RedMenace",
+          "subrecords": {
+            "EDID": 1,
+            "YNAM": 1,
+            "ZNAM": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 1,
+            "CNAM": 1,
+            "BNAM": 1,
+            "FNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "02000870",
+          "edid": "ccBGSFO4045_workshop_co_Arcade_Gobo_ZetaInvaders",
+          "subrecords": {
+            "EDID": 1,
+            "YNAM": 1,
+            "ZNAM": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 1,
+            "CNAM": 1,
+            "BNAM": 1,
+            "FNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "0200087A",
+          "edid": "ccBGSFO4045_workshop_co_PaintingsArcade",
+          "subrecords": {
+            "EDID": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 1,
+            "CNAM": 1,
+            "BNAM": 1,
+            "FNAM": 1,
+            "INTV": 1
+          }
+        },
+        {
+          "type": "COBJ",
+          "form_id": "02000F9A",
+          "edid": "ccBGSFO4045workshop_co_TerminalArcadeCabPipfall",
+          "subrecords": {
+            "EDID": 1,
+            "YNAM": 1,
+            "ZNAM": 1,
+            "FVPA": 1,
+            "DESC": 1,
+            "CTDA": 2,
+            "CNAM": 1,
+            "BNAM": 1,
+            "FNAM": 1,
+            "INTV": 1
+          }
+        }
+      ]
+    }
+  ]
+}

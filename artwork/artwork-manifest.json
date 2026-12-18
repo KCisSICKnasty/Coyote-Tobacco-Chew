@@ -1,0 +1,45 @@
+{
+  "date": "2026-10-19",
+  "author_credit": "kcissicknasty",
+  "method": "AI-generated original artwork; image-generation tool",
+  "selected": "Coyote Tobacco Chew - Title Only Thumbnail.png",
+  "reference": "https://fallout.fandom.com/wiki/Coyote_tobacco_chew",
+  "reference_use": "Conceptual loose-leaf subject; no wiki or other mod image pixels copied",
+  "status": "Created and visually reviewed; not uploaded to Nexus",
+  "files": [
+    {
+      "file": "Coyote Tobacco Chew - Nexus Thumbnail.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 2798646,
+      "sha256": "fc984bccd507b81cfba62f7dba4c3fee5ccf865277aa7c24b3664e9a95e003b9"
+    },
+    {
+      "file": "Coyote Tobacco Chew - Tin Concept.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 3017865,
+      "sha256": "3b275a09da8d9f82c78749dcb852156c435ad3159244de17c44bae7b38f5bc62"
+    },
+    {
+      "file": "Coyote Tobacco Chew - Minimal Nexus Thumbnail.png",
+      "bytes": 1281688,
+      "sha256": "74967ef75c2b927eaccf58acb8852bcc4c9fcb37c0d0a7a17bea800e3c3e32f5"
+    },
+    {
+      "file": "Coyote Tobacco Chew - Minimal Fallout Thumbnail.png",
+      "bytes": 1463298,
+      "sha256": "b7fc45d32fe9d154bc477e563e37ac0c5f59f0be1abf8cbf0efc1a5ec3602343"
+    },
+    {
+      "file": "Coyote Tobacco Chew - Title Only Thumbnail.png",
+      "bytes": 1551103,
+      "sha256": "d2b952348b9eb752395493c7ff2c2e7b8e0ea1b8cec8cb66b5ae87eca48c7a44"
+    }
+  ],
+  "latest_direction": "Only visible words: COYOTE TOBACCO CHEW. Single leaf, dark background, Fallout-style lettering; no author or subtitle."
+}

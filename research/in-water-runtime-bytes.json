@@ -1,0 +1,64 @@
+[
+  {
+    "path": "F4SE-Vibe/game-exe/AE executable/Fallout4_AE.exe",
+    "version": [
+      1,
+      11,
+      221,
+      0
+    ],
+    "sites": [
+      {
+        "rva": "0xd960c2",
+        "section": ".text",
+        "bytes": "c4 50 5e c3 cc cc cc cc cc cc cc cc cc cc 48 85"
+      },
+      {
+        "rva": "0xbfb082",
+        "section": ".text",
+        "bytes": "00 0f 85 68 01 00 00 8b 88 3c 04 00 00 c1 e9 03"
+      },
+      {
+        "rva": "0xc80b32",
+        "section": ".text",
+        "bytes": "24 48 e8 77 3e ae ff 48 8d 54 24 48 48 8b ce e8"
+      },
+      {
+        "rva": "0xc81052",
+        "section": ".text",
+        "bytes": "20 5f 5e 5b e9 35 f6 0e 00 48 83 c4 20 5f 5e 5b"
+      }
+    ]
+  },
+  {
+    "path": "F4SE-Vibe/game-exe/OG executable/Fallout4_OG.exe",
+    "version": [
+      1,
+      10,
+      163,
+      0
+    ],
+    "sites": [
+      {
+        "rva": "0xd960c2",
+        "section": ".text",
+        "bytes": "5f 64 f6 c5 de 5d 5c 67 6f 4e 52 bd 76 e5 a7 0c"
+      },
+      {
+        "rva": "0xbfb082",
+        "section": ".text",
+        "bytes": "d9 87 a5 8b 8e 85 57 f1 81 92 e6 d5 07 a7 73 bf"
+      },
+      {
+        "rva": "0xc80b32",
+        "section": ".text",
+        "bytes": "f7 15 ef d5 0e 97 35 0d f7 5a 6b 51 4f d6 69 48"
+      },
+      {
+        "rva": "0xc81052",
+        "section": ".text",
+        "bytes": "1f 53 d5 ba 8d 8b e6 9c 99 d5 6d 29 bb 66 4b fc"
+      }
+    ]
+  }
+]

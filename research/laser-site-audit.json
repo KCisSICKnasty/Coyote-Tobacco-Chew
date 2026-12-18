@@ -1,0 +1,41 @@
+{
+  "scope": "Read-only source-selected hook-site audit. No plugin changes, executable writes, game launch or proof of gameplay correctness. Runtime labels come from local reference layout; validate PE version resources separately before admitting a runtime. AE221 has no upstream site and is not guessed.",
+  "source": "source-mods/87257/local-source/Main.cpp and InterReloc.cpp",
+  "sites": [
+    {
+      "runtime_label": "OG163",
+      "path": "/mnt/d/Claude/F4SE-Vibe/BethesdaGhidraScripts-git/exes/f4/og/Fallout4.exe",
+      "sha256": "55f57947db9e05575122fae1088f0b0247442f11e566b56036caa0ac93329c36",
+      "hook_rva": "0xdfd9f4",
+      "upstream_overwrite_length": 6,
+      "executable_section": ".text",
+      "signature_32": "f796f7f21fb9da7d9ba124c8014ead8ea5f7e0203182563c835227ebed3d46f1",
+      "signature_occurrences": 1,
+      "overwritten_bytes": "f796f7f21fb9",
+      "disassembly": "\n/mnt/d/Claude/F4SE-Vibe/BethesdaGhidraScripts-git/exes/f4/og/Fallout4.exe:     file format pei-x86-64\n\n\nDisassembly of section .text:\n\n0000000140dfd9f4 <.text+0xdfc9f4>:\n   140dfd9f4:\tf7 96 f7 f2 1f b9    \tnot    DWORD PTR [rsi-0x46e00d09]\n   140dfd9fa:\tda 7d 9b             \tfidivr DWORD PTR [rbp-0x65]\n   140dfd9fd:\ta1 24 c8 01 4e ad 8e \tmovabs eax,ds:0xf7a58ead4e01c824\n   140dfda04:\ta5 f7 \n   140dfda06:\te0 20                \tloopne 0x140dfda28\n   140dfda08:\t31 82 56 3c 83 52    \txor    DWORD PTR [rdx+0x52833c56],eax\n   140dfda0e:\t27                   \t(bad)\n   140dfda0f:\teb ed                \tjmp    0x140dfd9fe\n   140dfda11:\t3d 46 f1 c5 a5       \tcmp    eax,0xa5c5f146\n   140dfda16:\t81 55 7f 46 12 c1 18 \tadc    DWORD PTR [rbp+0x7f],0x18c11246\n   140dfda1d:\tca 24 2e             \tretf   0x2e24\n   140dfda20:\tf0 87 37             \tlock xchg DWORD PTR [rdi],esi\n   140dfda23:\t90                   \tnop\n",
+      "starts_with_thunk_load_diagnostic_only": false
+    },
+    {
+      "runtime_label": "AE240",
+      "path": "/mnt/d/SteamLibrary/steamapps/common/Fallout 4/Fallout4.exe",
+      "sha256": "fdcef37ac1230af6d0b0050eb2142b139ef3a867b37b9211fb6edfcc646072f8",
+      "hook_rva": "0xcce84d",
+      "upstream_overwrite_length": 7,
+      "executable_section": ".text",
+      "signature_32": "33c0448be0eb1d84c07506384424407413448be2b800000000442ba5e8000000",
+      "signature_occurrences": 1,
+      "overwritten_bytes": "33c0448be0eb1d",
+      "disassembly": "\n/mnt/d/SteamLibrary/steamapps/common/Fallout 4/Fallout4.exe:     file format pei-x86-64\n\n\nDisassembly of section .text:\n\n0000000140cce84d <.text+0xccd84d>:\n   140cce84d:\t33 c0                \txor    eax,eax\n   140cce84f:\t44 8b e0             \tmov    r12d,eax\n   140cce852:\teb 1d                \tjmp    0x140cce871\n   140cce854:\t84 c0                \ttest   al,al\n   140cce856:\t75 06                \tjne    0x140cce85e\n   140cce858:\t38 44 24 40          \tcmp    BYTE PTR [rsp+0x40],al\n   140cce85c:\t74 13                \tje     0x140cce871\n   140cce85e:\t44 8b e2             \tmov    r12d,edx\n   140cce861:\tb8 00 00 00 00       \tmov    eax,0x0\n   140cce866:\t44 2b a5 e8 00 00 00 \tsub    r12d,DWORD PTR [rbp+0xe8]\n   140cce86d:\t44 0f 48 e0          \tcmovs  r12d,eax\n   140cce871:\t48 39 4c 24 50       \tcmp    QWORD PTR [rsp+0x50],rcx\n   140cce876:\t74 18                \tje     0x140cce890\n   140cce878:\t49                   \trex.WB\n   140cce879:\t8b                   \t.byte 0x8b\n   140cce87a:\t8f 00                \tpop    QWORD PTR [rax]\n   140cce87c:\t03                   \t.byte 0x3\n",
+      "starts_with_thunk_load_diagnostic_only": false
+    }
+  ],
+  "native_module_implemented": false,
+  "requires": [
+    "Exact instruction-boundary/control-flow review",
+    "Addictol hook overlap assessment",
+    "Verified F4SE trampoline ABI/runtime availability",
+    "Allocation, protection, range and failure-path tests",
+    "Isolated game validation"
+  ],
+  "interpretation": "The replacement thunk intentionally changes behavior; it is not expected to match the original first instruction. OG reference bytes do not provide usable unpacked instruction evidence at this site."
+}

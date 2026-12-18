@@ -1,0 +1,7 @@
+{
+  "user_requested_Necessity_entries": 130,
+  "user_requested_CCCCC_entries": 60,
+  "local_manifest_rows": 170,
+  "method": "AST literal extraction and plugin path inventory; no build scripts executed",
+  "native_admission": "No source automatically admitted by inventory"
+}

@@ -1,0 +1,31 @@
+{
+  "ModName": "coyote tobacco chew",
+  "PluginName": null,
+  "PluginPath": [],
+  "Version": null,
+  "BuildType": "F4SE DLL",
+  "Pipelines": [
+    "f4se"
+  ],
+  "Tools": [
+    "audit-suite",
+    "bsarch",
+    "caprica",
+    "champollion",
+    "fo4edit",
+    "papyruscompiler"
+  ],
+  "AssetCounts": {
+    ".psc": 1,
+    ".xml": 2
+  },
+  "ScriptSourceGlobs": [
+    "src/**/*.psc",
+    "Scripts/Source/User/**/*.psc",
+    "Data/Scripts/Source/User/**/*.psc"
+  ],
+  "LoudnessLUFS": null,
+  "BuildCommand": null,
+  "PackageCommand": null,
+  "Notes": "Generated 2026-12-11 by _Tools/scripts/gen_build_configs.py. PluginPath is the newest copy of the most common plugin name in the folder; set it by hand when the canonical build differs. BuildCommand/PackageCommand stay null until a project build script is named, so just build/package fail loudly instead of guessing."
+}

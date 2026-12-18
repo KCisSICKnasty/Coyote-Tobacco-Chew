@@ -1,0 +1,83 @@
+{
+  "scope": "Actual Windows VirtualQuery and VirtualProtect page tests in isolated Python process; no game execution, no game memory writes, no F4SE allocator or production module integration.",
+  "dll_sha256": "819e34d774e5054db28eef48752f1da46899360f236eaa561fedb89a6a892ca9",
+  "cases": [
+    {
+      "scenario": "committed private RWX pool accepted",
+      "passed": true
+    },
+    {
+      "scenario": "image gate rejects private RWX",
+      "passed": true
+    },
+    {
+      "scenario": "null rejected",
+      "passed": true
+    },
+    {
+      "scenario": "zero size rejected",
+      "passed": true
+    },
+    {
+      "scenario": "overflow rejected",
+      "passed": true
+    },
+    {
+      "scenario": "unknown kind rejected",
+      "passed": true
+    },
+    {
+      "scenario": "missing image owner rejected",
+      "passed": true
+    },
+    {
+      "scenario": "allocation overrun rejected",
+      "passed": true
+    },
+    {
+      "scenario": "readwrite nonexecuting pool rejected",
+      "passed": true
+    },
+    {
+      "scenario": "readonly pool rejected",
+      "passed": true
+    },
+    {
+      "scenario": "noaccess pool rejected",
+      "passed": true
+    },
+    {
+      "scenario": "guard pool rejected without reading",
+      "passed": true
+    },
+    {
+      "scenario": "execute-only pool rejected",
+      "passed": true
+    },
+    {
+      "scenario": "cross-protection-boundary rejected",
+      "passed": true
+    },
+    {
+      "scenario": "exact last-byte region accepted",
+      "passed": true
+    },
+    {
+      "scenario": "owned executable image accepted",
+      "passed": true
+    },
+    {
+      "scenario": "wrong executable image owner rejected",
+      "passed": true
+    },
+    {
+      "scenario": "image memory cannot be trampoline pool",
+      "passed": true
+    },
+    {
+      "scenario": "decommitted pool rejected",
+      "passed": true
+    }
+  ],
+  "passed": 19
+}

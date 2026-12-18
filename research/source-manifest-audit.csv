@@ -1,0 +1,171 @@
+project,source_package,plugin,status,native_implemented
+Necessity,Blood Fixes - NG - Loose Files 97089 1.02 2026-09-06T02-47Z eHN8M0TvR,BloodFixes.esm,record/script/asset and exact permission review required,False
+Necessity,Blood Fixes - GOG - Loose Files 97089 1.02 2026-09-06T02-48Z Gpr9A6gdL,BloodFixes.esm,record/script/asset and exact permission review required,False
+Necessity,F4 Killing the bugs 2 Vanilla plus DLCs 81174 0.7 2026-08-19T09-52Z Ej72GKKop,f4killingthebugs2.esp,record/script/asset and exact permission review required,False
+Necessity,F4 Killing the bugs 2-81174-0-5-1717244367,f4killingthebugs2.esp,record/script/asset and exact permission review required,False
+Necessity,Season Pass Robobrain Height Fix 108667 1 2026-09-03T09-12Z LKSG8HVWd,Robobrain Height Fix.esp,record/script/asset and exact permission review required,False
+Necessity,The Midnight Ride - Glitchfinder AIO - Loose Files-74949-2-02-1771624894,TMR_GlitchfinderAIO.esm,record/script/asset and exact permission review required,False
+Necessity,Ownership Fixes-56885-1-6-1743453948,Ownership Fixes.esp,record/script/asset and exact permission review required,False
+Necessity,Emirals Wire Fixes-89054-1-0-1730869804,Emirals Wire Fixes/Em_ConcordWireFixes.esl,record/script/asset and exact permission review required,False
+Necessity,Legendary Dog Skin Fix-89202-1-0-1731444419,Legendary Dog Skin Fix.esl,record/script/asset and exact permission review required,False
+Necessity,Flutter Flicker Fixer For Foliage-79853-2-0-1776050723,Flutter Flicker Fixer For Foliage.esp,record/script/asset and exact permission review required,False
+Necessity,Remove Fixed Blood From Settlements 97089 1.02 2026-09-06T02-51Z 5sxkgZMyg,BloodFixes_RemoveFixedBlackBloodFromSettlements.esp,record/script/asset and exact permission review required,False
+Necessity,Prydwen Vertibird Door Fix-91145-1-0-1738096744,PrydwenDoorFix.esp,record/script/asset and exact permission review required,False
+Necessity,Elevator Direction Indicator-88294-1-0-1728304821,ElevatorDirectionIndicator.esp,record/script/asset and exact permission review required,False
+Necessity,Cart Turrets Drop Components-95574-1-1754293369,Cart Turrets Drop Components.esp,record/script/asset and exact permission review required,False
+Necessity,Bug Fix - Bradlee-92888-1-1744145362,BugFix-Bradlee.esp,record/script/asset and exact permission review required,False
+Necessity,Bug Fix - Caravan Guard Under Armor-87816-1-1726687656,BugFixCaravanGuardUnderArmor.esp,record/script/asset and exact permission review required,False
+Necessity,Bug Fix - Ellie Perkins-90922-1-1737388257,BugFixEllie.esp,record/script/asset and exact permission review required,False
+Necessity,Bug Fix - Norwegian Ghoul-75996-2-1715341317,NorwegianGhoul.esp,record/script/asset and exact permission review required,False
+Necessity,Bug Fix - Stan Slavin-88938-1-1730729237,BugFixStanSlavinOutfit.esp,record/script/asset and exact permission review required,False
+Necessity,Bug Fix - Virgil-92101-1-1741624607,BugFixVirgil.esp,record/script/asset and exact permission review required,False
+Necessity,Awareness Legendary Mutation Message-64188-1-0-0-1662902029,AwareLegendaryMutationMessage/AwareLegendaryMutationMessage.esp,record/script/asset and exact permission review required,False
+Necessity,Better Spotlights-38843-1-0-1557532335,Larger Spotlight.esp,record/script/asset and exact permission review required,False
+Necessity,Map Marker Fix - Prydwen and Boston Airport Ruins-89943-1-01-1734117430,OCsBoSMapFix.esp,record/script/asset and exact permission review required,False
+Necessity,Vault-88 Sandbox Fix-77411-1-00-1704891426,OCsVault88Fixes.esp,record/script/asset and exact permission review required,False
+Necessity,Settlement Dead Zone Fixes - Max Compatibility-68296-1-03-1676122662,SettlementDeadZoneFixMaxCompat.esp,record/script/asset and exact permission review required,False
+Necessity,Whisper's Suggs' Garage Fixes-87977-1-1727262188,whisperSuggsGarageFixes.esp,record/script/asset and exact permission review required,False
+Necessity,Allied with Ironsides-83215-1-1716285319,AlliedIronsides.esp,record/script/asset and exact permission review required,False
+Necessity,Far harbor perks fix-25462-1-5-1677156361,Far harbor perks fix v1.5/Far harbor perks fix.esp,record/script/asset and exact permission review required,False
+Necessity,Perception Bug Fix ESP-35376-2-0-1774558892,PerceptionBugFix.esp,record/script/asset and exact permission review required,False
+Necessity,Assaultron Melee Impact Fix-97094-1-0-1759776573,Assaultron melee impact fix.esp,record/script/asset and exact permission review required,False
+Necessity,Pickup Sounds Consistency Fix-74560-1-1-1705255117,PickupSoundsConsistencyFix.esp,record/script/asset and exact permission review required,False
+Necessity,Un-Randomized Workshop Turrets-11096-1-0,Un-Randomized Workshop Turrets.esp,record/script/asset and exact permission review required,False
+Necessity,Technical Documents from the beginning-75707-1-0-1698577758,Technical Documents from the beginning.esp,record/script/asset and exact permission review required,False
+Necessity,Sentry Reactor Glow Fix-93964-1-1-1-1760903538,SentryReactorGlowFix 1.1.1/SentryGlow.esp,record/script/asset and exact permission review required,False
+Necessity,CriticalFXOnDeath-45407-1-1590954419,CritFXOnDeath.esp,record/script/asset and exact permission review required,False
+Necessity,Drink Up-88969-1-00-1730749435,DrinkUp_PrewarCoffeeFix.esp,record/script/asset and exact permission review required,False
+Necessity,Midnight Cult Fix 85746 1.03 2026-07-22T00-55Z 86DAb3q9B,MidnightCultFix.esp,record/script/asset and exact permission review required,False
+Necessity,Medford Memorial Tutorial Stimpak Fix-94574-1-00-1750629164,MedfordMemorialTutorialStimpakFix.esp,record/script/asset and exact permission review required,False
+Necessity,Radio Reverb Fix (Subtle)-16563-1,RadioReverbFixSubtle.esp,record/script/asset and exact permission review required,False
+Necessity,I Prefer Jenny-86713-1-0-0-1723759967,IPreferJenny.esp,record/script/asset and exact permission review required,False
+Necessity,MMM Fix-82410-1-1715198429,Vit-MadMulliganFix.esp,record/script/asset and exact permission review required,False
+Necessity,EddieWinterHolotapeTypoFix-20963-,EddieWinterHolotapeTyposFixed.esp,record/script/asset and exact permission review required,False
+Necessity,mbff-53153-1-1625855686,mbff/maleBITCHESfemaleFUCKERS.esp,record/script/asset and exact permission review required,False
+Necessity,Cooke Residence - Collision Fix-96548-1-0-1757503345,DmndStandsCooke01 Collision Fix.esp,record/script/asset and exact permission review required,False
+Necessity,Fire Workaround - Main File-93173-1-0-1745204229,[ETH] Fire Glitch Fix/[ETH]FireFXFix.esp,record/script/asset and exact permission review required,False
+Necessity,Sentry walk through door-95089-1-00-1752596838,data/SentryFreeMove.esp,record/script/asset and exact permission review required,False
+Necessity,ChemistMysteriousSerm-18035-1,ChemistMysteriousSerum.esp,record/script/asset and exact permission review required,False
+Necessity,Mysterious Stranger Note Lore Fix-91453-1-0-1739203974,Mysterious Stranger Note Lore Fix.esp,record/script/asset and exact permission review required,False
+Necessity,Buoyancy Fixes-103012-1-1-1774721245,Leah's Buoyancy Fixes.esp,record/script/asset and exact permission review required,False
+Necessity,Oxy_Institute_Assault_Fix-102964-1-0-1-1780394826,Oxy_Institute_Fix.esp,record/script/asset and exact permission review required,False
+Necessity,Power Armor Water Radiation Resistance Fix-101504-2-3-1771919670,PA_rad_res_fix.esp,record/script/asset and exact permission review required,False
+Necessity,AtomsRobeFix-99534-1-1767043027,atoms_robe_fix.esp,record/script/asset and exact permission review required,False
+Necessity,MapMarkerFixes-1.0-LF-86354-1-0-1722724926,Data/MapMarkerFixes.esp,record/script/asset and exact permission review required,False
+Necessity,CRubino_NG_SmallLandscapeFix v0.07b-81793-0-07b-1714418811,CRubino_NG_SmallLandscapeFix.esp,record/script/asset and exact permission review required,False
+Necessity,Tina De Luca and Dr. Penske Face Gen Data (LOOSE)-86410-v3B-1725813210,Data/Tina De Luca and Doctor Penske Face Gen Data.esp,record/script/asset and exact permission review required,False
+Necessity,Desk Lamp 02 Fixed-71011-1-0-1683157066,Data/Desklamp02Fix.esp,record/script/asset and exact permission review required,False
+Necessity,Park Bench NPC Animation Fix (ESP)-43459-1-0-1581581742,Park Bench NPC Animation Fix.esp,record/script/asset and exact permission review required,False
+Necessity,Railway Rifle Spawn Fix-39186-1-1-1581004803,Railway Rifle Spawn Fix.esp,record/script/asset and exact permission review required,False
+Necessity,NPCs use Junk Jet Fix-49331-1-0esl-1611019744,NPCs use Junk Jet Fix-49331-1-0esl-1611019744/NPCs use Junk Jet Fix.esp,record/script/asset and exact permission review required,False
+Necessity,ZPs Sanctuary Ambience Fix-104354-01-1777642625,Data/ZPs Sanctuary Ambience Fix.esp,record/script/asset and exact permission review required,False
+Necessity,NoVertibirdWeather-100692-1-1-1769370312,NoVertibirdWeather/NoVertibirdWeather.esp,record/script/asset and exact permission review required,False
+Necessity,Salem - Disable Mirelurks - Basic-104582-1-0-1778172846,Salem - Disable Mirelurks - Basic/Salem-DisableMirelurks-Basic.esp,record/script/asset and exact permission review required,False
+Necessity,CDR - Chemist Done Right-70220-1-0-1-1778529921,CDR - Chemist Done Right.esp,record/script/asset and exact permission review required,False
+Necessity,Heavy Bullet Impact Set - Sound Fix-104901-1-1778985424,Heavy Bullet Impact Set - Sound Fix.esp,record/script/asset and exact permission review required,False
+Necessity,AnimatronicAlienBlasterAudioLoopingFix 107095 1 2026-07-18T19-44Z bnEVTO4Un,AnimatronicAlienBlasterAudioLoopingFix.esp,record/script/asset and exact permission review required,False
+Necessity,Tenpines Bluff Junkiard DuffleBag New Position 1.0-98415-1-0-1763665652,Tenpines Bluff - DuffleBag New Position.esp,record/script/asset and exact permission review required,False
+Necessity,This Made My Spline Stiff-98935-1-0-1765039476,Stiff Splines.esp,record/script/asset and exact permission review required,False
+Necessity,TRUE Performance Midnight 102281 1.0 2026-05-20T15-41Z RgPsZWqXB,TRUE - Performance.esp,record/script/asset and exact permission review required,False
+Necessity,LW99 Mutant Hound Howl Fix 107827 1 2026-08-09T05-06Z UkCFsggdz,MutantHoundHowlFix.esp,record/script/asset and exact permission review required,False
+Necessity,Bunker Hill Utility Basement Fix-9987-1-0,Utility Basement Fix.esp,record/script/asset and exact permission review required,False
+Necessity,RVF_RadioVolumeFix-105666-1-1780613334,RVF_NORMAL/Data/RadioVolumFix.esp,record/script/asset and exact permission review required,False
+Necessity,FixGunnerCageCharge50Caps-105785-1-1780712980,FixGunnerCageCharge50Caps.esp,record/script/asset and exact permission review required,False
+Necessity,Piper Interview Restored Fix-74459-1-1-1719269416,Interview.esp,record/script/asset and exact permission review required,False
+Necessity,Fast Travel From Vault 81 - Loose Files-67625-1-04-1767032958,FastTravelFromVault81.esp,record/script/asset and exact permission review required,False
+Necessity,Hole in the Wall Quest Reward-67625-1-04-1767032980,FTFV81_HoleInTheWallReward.esp,record/script/asset and exact permission review required,False
+Necessity,Fast Travel From Quest Hubs - Loose Files-60543-1-04-1767032136,FastTravelFromQuestHubs.esp,record/script/asset and exact permission review required,False
+Necessity,Fens Fast Travel-85967-1-00-1721619440,FensFastTravel.esp,record/script/asset and exact permission review required,False
+Necessity,No Fast Travel From Red Death Island-78486-1-00-1707338075,NoFastTravelFromRedDeathIsland.esp,record/script/asset and exact permission review required,False
+Necessity,Virgil Fast Travel (Loose Files)-86408-1-00-1722810152 (1),VirgilFastTravel.esp,record/script/asset and exact permission review required,False
+Necessity,Brotherhood Post Minutemen Ending Dialogue 107120 1 2026-07-19T14-24Z gXceq1T9M,NoBoSMinutemenChatter.esp,record/script/asset and exact permission review required,False
+Necessity,Random Encounter Cell Reset Fix 107194 1.00 2026-07-21T22-28Z 5sxkgZbBo,RandomEncounterCellResetFix.esp,record/script/asset and exact permission review required,False
+Necessity,Terry-98476-Terry-1763852936,77wanderer_Terry.esp,record/script/asset and exact permission review required,False
+Necessity,Drinkable Pipes Drinking Fix 1.0 107576 1.0 2026-08-02T00-45Z 86DAb333b,DrinkablePipes.esl,record/script/asset and exact permission review required,False
+Necessity,Meat Drop Rate Fixes-60375-3-1661389107,Meat Drop Rate Fixes.esl,record/script/asset and exact permission review required,False
+Necessity,White Car Greyscale Fix 91952 1.2 2026-08-12T11-23Z LKSG8HHSg,WhiteCarGreyScaleFix.esl,record/script/asset and exact permission review required,False
+Necessity,Emirals Warehouse Door Fix-93061-1-0-1744826428,Emirals Warehouse Door Fix/Em_WarehouseDoorFix.esl,record/script/asset and exact permission review required,False
+Necessity,Restore Worldspace Environment Maps-101882-1-01-1771867469,RestoreWorldspaceEnvironmentMaps.esp,record/script/asset and exact permission review required,False
+Necessity,Assault Rifle Mesh Fixes-99202-1-01-1770280915,AssaultRifleFixes.esp,record/script/asset and exact permission review required,False
+Necessity,Explosive Ghost Shells Fix 109609 1 2026-10-01T18-21Z arQOmDN9c,Data/Explosive_Ghost_Shells_Fix.esp,record/script/asset and exact permission review required,False
+Necessity,Impact Stone Decal Fix And Retexture 109523 1.0 2026-09-28T19-22Z cYWNwUpQq,Impact Stone Decal Fix and Retexture/ImpactStoneDecalFix.esp,record/script/asset and exact permission review required,False
+Necessity,Tina De Luca and Doctor Penske Flag Chargen Face 86410 v4A 2026-08-21T04-17Z KAmp6bb9K,Data/PenskeDeLucaFlagChargenFacePreset.esp,record/script/asset and exact permission review required,False
+Necessity,Bunker Hill CTD Fix 107022 v2,BunkerHillsCTDFix.esp,record/script/asset and exact permission review required,False
+CCCCC,.,0x0_CC_BrandedAttire.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ArchitectJacketWithArmor.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,Buzzbites Price & Vendor Patch.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,Captainoob's Improved CR74L.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,CCArmor-Overhaul.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ccbgsfo4018-gaussrifleprototype_MIQS.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ccbgsfo4018-gaussrifleprototype_MIQS_LLScrInjPatch.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ccbgsfo4035-pint_MIQS.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ccbgsfo4042-bfg_MIQS.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ccbgsfo40xx-dgAllInOne_MIQS.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ccccc - eco_ccgraphictshirtsplus.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ccccc.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,cceejfo4002-nuka_MIQS.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,cceejfo4002-nuka_MIQS_LLInjScrPatch.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ccfrsfo4002-antimaterielrifle_MIQS.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ccfrsfo4002-antimaterielrifle_MIQS_LLScrInjPatch.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ccfsvfo4003-slocum_MIQS.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ccrzrfo4001-tunnelsnakes_MIQS.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ccrzrfo4001-tunnelsnakes_MIQS_NoLLInjScr.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ccrzrfo4002-disintegrate_MIQS.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ccsbjfo4001-solarflare_MIQS.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ccswkfo4001-astronautpowerarmor_MIQS.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,CC_SlocumCoffee_Overhaul.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,CC_SlocumCoffee_Overhaul_IAF.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,CharlestownCondoFullSettlement.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ChineseSuitBuffs.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,Classic 10mm Pistol - Unofficial Update.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,CreationClubChineseStealthArmorImproved.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,DonutEdits.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,DonutEditsEvenWeaker.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,DonutEditsWeaker.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,DoomCreationsMerged.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,DoomMarineArmorTweaks.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,Eli_CC Tunnel Snakes Armour Patch.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,FixThatRock.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,Handmade Shotgun Fixes.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,Improved BFG9000.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ImprovedSolarCannon.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,Leg Armor for Branded T-Shirts & Jeans.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,Manwell Rifle - Unofficial Update.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,manwell-rifle-grip-mods.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,NoirPenthouseDialogueBlurrinessFix.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,NoirPenthouseFullSettlement.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,NuCafeOlaFullSettlement.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,OMEGA - Slocum IAF Patch.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ProtectedQuantumRadStag.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,RecruitYukiRedux.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,SAKCameraPassive.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,Settlement Ambush Kit - Pipe Guns and Inventory Reset Fix.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ShroudManorFullSettlement.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,ShroudManorFullSettlementInteriorFastTravels.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,VRWorkshop_DesertIsland_Buildheight_Increase.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,zzzFantasyHeroSetTweaks.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,.,zzzHandmadeShotgunTweaks.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Beast351x's Creation Club Fixes - Captain Cosmos Pack,00Bxm_CreationClubFix_CaptianCosmos_QuestOnly.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Beast351x's Creation Club Fixes - Captain Cosmos Pack,00Bxm_CreationClubFix_CaptianCosmos_SpaceSuitOnly.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Beast351x's Creation Club Fixes - Chinese Stealth Suit,00Bxm_CreationClubFix_ChineseStealthSuit_ArmorOnly.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Beast351x's Creation Club Fixes - Chinese Stealth Suit,00Bxm_CreationClubFix_ChineseStealthSuit_Merged.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Beast351x's Creation Club Fixes - Chinese Stealth Suit,00Bxm_CreationClubFix_ChineseStealthSuit_QuestOnly.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Beast351x's Creation Club Fixes - Prototype Gauss Rifle,00Bxm_CreationClubFix_ImprovedPrototypeGaussRifle.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Beast351x's Creation Club Fixes - Prototype Gauss Rifle,00Bxm_CreationClubFix_PrototypeGaussRifleQuestImproved.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Beast351x's Creation Club Fixes - Prototype Gauss Rifle,CreationClubFixes_PrototypeGaussRifle_Full.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Beast351x's Creation Club Fixes - Solar Cannon,00Bxm_CreationClubFix_SolarCannonMerged.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Beast351x's Creation Club Fixes - Solar Cannon,00Bxm_CreationClubFix_SolarCannonQuest.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Beast351x's Creation Club Fixes - Solar Cannon,00Bxm_CreationClubFix_SolarCannonWeapons.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,ccccc,ccccc.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,CCFixes Modular Military Backpack v1.0 Archive,00Bxm_CKFixes_ModularMilitaryBackpack.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,ccvsuitDoubleLocker,ccvsuitLockerFix.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Data,LWMethodToTheMadnessFix.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Data,NahantJunkyardSettlement.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Data,ZPs CC Paid Weapons AIO.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Data,ZPs Nail gun NG CC 02.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Data,ZPs NG Weapons CC AIO.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Data,ZPs Saw blade launcher NG CC 02.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Data,ZPs Tesla cannon NG CC 02.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Fantasy Hero with Hair and Beard,Dovah Helm Beard and Hair.esp,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,FSH_Fix,ccbgsfo4048-dovah_MIQS.esl,optional installed-Creation only; exact permission + fix vs balance review required,False
+CCCCC,Working Milk Vending Machine v5,FunctionalMilkVendingMachine.esp,optional installed-Creation only; exact permission + fix vs balance review required,False

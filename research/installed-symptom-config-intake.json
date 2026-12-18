@@ -1,0 +1,32 @@
+{
+  "scope": "Read-only installed-folder config intake only; excludes mod metadata/descriptions. Not resolved MO2 winners or proof any module ran. No settings edited.",
+  "configs": [
+    {
+      "mod": "High FPS Physics Fix",
+      "config": "/mnt/d/SICKnasty Suite/mods/High FPS Physics Fix/F4SE/Plugins/HighFPSPhysicsFix.ini",
+      "matches": [
+        {
+          "section": "[Limiter]",
+          "key": "LoadingScreenFPS",
+          "value": "350.0"
+        },
+        {
+          "section": "[Limiter]",
+          "key": "PipBoyFPS",
+          "value": "0.0"
+        },
+        {
+          "section": "[Fixes]",
+          "key": "FixSittingRotationSpeed",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "mod": "Addictol",
+      "config": "/mnt/d/SICKnasty Suite/mods/Addictol/F4SE/Plugins/Addictol.toml",
+      "encoding": "UTF8",
+      "matches": []
+    }
+  ]
+}

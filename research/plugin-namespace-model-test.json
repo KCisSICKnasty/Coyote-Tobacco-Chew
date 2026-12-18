@@ -1,0 +1,16 @@
+{
+  "scope": "Pure integer namespace model only, no engine patch, executable scan, serialization implementation or extra plugin loading",
+  "cases_passed": 795,
+  "verified_model_findings": [
+    "Full slot256 truncated to8bits collides with slot0",
+    "Hypothetical medium FD namespace collides with existing full FD and must reserve it",
+    "Hypothetical medium IDs do not overlap FE light or FF dynamic IDs when FD is reserved"
+  ],
+  "hypothetical_capacity": {
+    "remaining_full_slots": 253,
+    "medium_slots": 256,
+    "local_ids_per_medium": 65536
+  },
+  "production_implemented": false,
+  "game_tested": false
+}

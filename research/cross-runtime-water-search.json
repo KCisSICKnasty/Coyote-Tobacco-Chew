@@ -1,0 +1,20 @@
+[
+  {
+    "path": "F4SE-Vibe/BethesdaGhidraScripts-git/exes/f4/221/Fallout4.exe",
+    "matches": 1,
+    "sites": [
+      {
+        "rva": "0xc80cc2",
+        "section": ".text",
+        "context_sha256": "b5e83a5edcc31777aa80ce0c137b7557481dc0756efb6f1ef8f0ab8212000aa4"
+      }
+    ],
+    "admitted_runtime": "Development build only; exact AE221 allowlist and signature"
+  },
+  {
+    "path": "F4SE-Vibe/game-exe/OG executable/Fallout4_OG.exe",
+    "matches": 0,
+    "sites": [],
+    "admitted_runtime": false
+  }
+]

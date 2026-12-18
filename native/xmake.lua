@@ -1,0 +1,21 @@
+set_xmakever("3.0.0")
+set_project("coyotetobaccochew")
+set_version("0.0.0")
+set_languages("c++23")
+set_warnings("allextra")
+add_rules("mode.debug", "mode.release")
+
+option("commonlib")
+    set_default("D:/Claude/F4SE-Vibe/BethesdaGhidraScripts/extern/CommonLibF4")
+    set_showmenu(true)
+option_end()
+
+includes(path.join(get_config("commonlib"), "xmake.lua"))
+
+target("coyotetobaccochew")
+    set_kind("shared")
+    set_basename("coyotetobaccochew")
+    add_deps("commonlibf4")
+    add_files("src/plugin.cpp")
+    add_defines("COMMONLIB_RUNTIMECOUNT=3")
+    set_pcxxheader(path.join(get_config("commonlib"), "include/F4SE/Impl/PCH.h"))

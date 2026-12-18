@@ -1,0 +1,17 @@
+Quest Marker Limit Fix F4SE*.zip
+Quest Marker Limit Fix F4SE*/
+source-mods/
+build/
+dist/
+__pycache__/
+*.pyc
+*.zip
+*.7z
+*.rar
+*.ba2
+*.exe
+*.dll
+*.pdb
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,57 @@
+[
+  {
+    "path": "/mnt/d/SICKnasty Suite/mods/Addictol/F4SE/Plugins/Addictol.dll",
+    "sha256": "0e3fafca713eee976a6eb43b45f265cdbb898c67dfdddbd58f0c8bc0e5fda79b",
+    "bytes": 5369856,
+    "exports": [
+      "F4SEPlugin_Load",
+      "F4SEPlugin_Preload",
+      "F4SEPlugin_Query",
+      "F4SEPlugin_Version"
+    ],
+    "modern_metadata": {
+      "data_version": 1,
+      "plugin_version_packed": "0x1070010",
+      "plugin_name": "Addictol",
+      "address_independence_flags": 6,
+      "structure_independence_flags": 6,
+      "declared_compatible_runtimes": [],
+      "ae240_explicitly_listed": false
+    },
+    "scope": "Static export metadata only; no DLL loaded, code executed, runtime acceptance or compatibility proof. Empty runtime list may use independence flags; absence of a listed runtime alone does not prove rejection."
+  },
+  {
+    "path": "/mnt/d/SICKnasty Suite/mods/High FPS Physics Fix/F4SE/Plugins/HighFPSPhysicsFix.dll",
+    "sha256": "c7136f0dde9f18200e37bb6245edfbede3d827b268fde5899105c23aaf7363fe",
+    "bytes": 1758720,
+    "exports": [
+      "F4SEPlugin_Load",
+      "F4SEPlugin_Query",
+      "F4SEPlugin_Version"
+    ],
+    "modern_metadata": {
+      "data_version": 1,
+      "plugin_version_packed": "0x80170",
+      "plugin_name": "HighFPSPhysicsFix",
+      "address_independence_flags": 2,
+      "structure_independence_flags": 2,
+      "declared_compatible_runtimes": [
+        "1.10.130.0",
+        "1.10.138.0",
+        "1.10.162.0",
+        "1.10.163.0",
+        "1.10.980.0",
+        "1.10.984.0",
+        "1.11.137.0",
+        "1.11.159.0",
+        "1.11.169.0",
+        "1.11.191.0",
+        "1.11.221.0",
+        "1.11.240.0",
+        "1.11.240.0"
+      ],
+      "ae240_explicitly_listed": true
+    },
+    "scope": "Static export metadata only; no DLL loaded, code executed, runtime acceptance or compatibility proof. Empty runtime list may use independence flags; absence of a listed runtime alone does not prove rejection."
+  }
+]

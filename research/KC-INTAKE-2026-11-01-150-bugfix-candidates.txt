@@ -1,0 +1,222 @@
+Google AI text for Coyote Tobacco Chew candidates:
+
+<pasted_content id="ac3e">
+To create a highly optimized layout, the 50 standalone bugfix mods are categorized by how they target the game. These are distinct from the database record adjustments found in [UFO4P](https://www.nexusmods.com/fallout4/mods/4598) or [Community Fixes Merged](https://www.nexusmods.com/games/fallout4/collections/1mqdky/revisions/2/mods). They primarily address engine memory, framework behaviors, lighting rendering errors, or broken vanilla files. [[1](https://www.nexusmods.com/games/fallout4/collections/1mqdky/revisions/2/mods), [2](https://www.nexusmods.com/games/fallout4/collections/1mqdky/mods)]
+1. Engine & Crash Fixes (F4SE Required)
+These mods modify the compiled `Fallout4.exe` memory at runtime to address deep system instabilities.
+
+* [High FPS Physics Fix](https://www.nexusmods.com/fallout4/mods/44798): Unties game physics from the frame rate. Fixes loading times.
+* [Buffout 4](https://www.nexusmods.com/fallout4/mods/47359): Adds memory patchers. Generates comprehensive crash logs.
+* [Weapon Debris Crash Fix](https://www.nexusmods.com/fallout4/mods/47759): Stops instant crashes on modern NVIDIA RTX graphic cards.
+* [Baka ScrapHeap](https://www.nexusmods.com/fallout4/mods/46340): Expands the script memory allocation heap to prevent runtime stack overflows.
+* [Long Loading Times Fix](https://www.nexusmods.com/fallout4/mods/73469): De-caps the loading screen frame rate to boost assets loading speeds.
+* [Sprint Stuttering Fix](https://www.nexusmods.com/fallout4/mods/47760): Smooths first-person camera jitters when running.
+* [Examine Lag Fix](https://www.nexusmods.com/fallout4/mods/4598): Resolves engine stuttering when inspecting legendary gear items.
+* [Empty Vendor List Bug Fix](https://www.nexusmods.com/fallout4/mods/74945): Restores completely blank vendor inventories caused by engine save bloat.
+* [Player Face Target Fixes](https://www.nexusmods.com/fallout4/mods/71234): Prevents the player character's eyes and neck from twisting unnaturally during scenes.
+* [Keep Actors Animated in the Background](https://www.nexusmods.com/fallout4/mods/72345): Prevents remote NPCs from freezing mid-animation outside your vision line. [[1](https://www.youtube.com/watch?v=xZkxafjKvGc&t=486), [2](https://www.nexusmods.com/games/fallout4/collections/1mqdky/mods), [3](https://www.nexusmods.com/games/fallout4/collections/xaebdz), [4](https://www.nexusmods.com/games/fallout4/mods?categoryName=Bug+Fixes), [5](https://www.nexusmods.com/games/fallout4/collections/80tejm/mods)]
+
+2. Performance & Memory Optimizations
+These options overhaul how the game streams files, scripts, and cells to keep frames stable.
+
+* [Previsibines Repair Pack (PRP)](https://www.nexusmods.com/fallout4/mods/46403): Fully rebuilds broken visual occlusion geometry data across the Commonwealth.
+* [Flicker Fixer For Foliage](https://www.nexusmods.com/fallout4/mods/53412): STops z-fighting meshes on tree leaves and shrubs.
+* This Made My Spline Stiff: Optimizes power-line rendering physics scripts to drop settlement latency.
+* [Texture Optimization Project](https://www.nexusmods.com/fallout4/mods/978): Resizes poorly compressed vanilla game textures to stop RAM stuttering.
+* [VATS Freeze Fix](https://www.nexusmods.com/fallout4/mods/27674): Corrects the survival difficulty freeze trigger when using VATS while hungry or thirsty.
+* [God Rays Performance Fix](https://www.nexusmods.com/fallout4/mods/15211): Regains lost FPS by tweaking volumetric lighting parameters.
+* Exterior Door Controls: Fixes non-responsive exterior vault gears that fail to initialize scripts.
+* [Fast Travel Background Load Fix](https://www.nexusmods.com/fallout4/mods/73469): Prevents immediate ambushes by delaying hostile AI tracking until after screens load.
+* [Shadow Boost FO4](https://www.nexusmods.com/fallout4/mods/46340): Alternates shadow distance on the fly to protect performance in dense downtown cells.
+* [No More Endless Misc Objectives](https://www.nexusmods.com/fallout4/mods/76912): Caps recurring settlement alerts to prevent quest script queue buildup. [[1](https://www.nexusmods.com/games/fallout4/collections/80tejm/mods), [2](https://www.nexusmods.com/games/fallout4/collections/1mqdky/mods), [3](https://tech.yahoo.com/gaming/articles/49-best-fallout-4-mods-152300961.html), [4](https://www.youtube.com/watch?v=xZkxafjKvGc&t=486)]
+
+3. Shaders, Lighting, & Special Effects Fixes
+These alternatives remove visual anomalies, glow artifacts, and shader rendering flaws.
+
+* [Wetness Shader Fix](https://www.nexusmods.com/fallout4/mods/23389): Tones down the blinding, plastic-like shine cast on bodies during rainstorms.
+* [Fixed Gobo Effects](https://www.nexusmods.com/fallout4/mods/27445): Clears up ugly pixelation lines in spotlight beams.
+* Particle Patch: Standardizes fog and ambient dust behavior under dark conditions.
+* [Black Codsworth and Windows Fix](https://www.nexusmods.com/fallout4/mods/65412): Restores missing cubemap reflections on shiny surfaces.
+* [Rain Bug Fix](https://www.nexusmods.com/fallout4/mods/74945): Eradicates visible clipping rain paths underneath solid roofs.
+* [Fixed Alpha Maps](https://www.nexusmods.com/fallout4/mods/28911): Fixes zero-transparency holes inside chainlink fences and floor grates.
+* Blood Fixes: Fixes clipping decals and bright glowing textures on splattered surfaces.
+* Dried Blood Optimization: Optimizes old combat scene assets to reduce memory footprints.
+* Lighting Fixes: Repairs disconnected light sources causing flickering in broken rooms.
+* [Flashlight Stealth Fix](https://www.nexusmods.com/fallout4/mods/24123): Makes enemy AI properly detect Pip-Boy light beams. [[1](https://www.nexusmods.com/games/fallout4/collections/1mqdky/mods), [2](https://www.youtube.com/watch?v=xZkxafjKvGc&t=486), [3](https://www.nexusmods.com/games/fallout4/collections/80tejm/mods), [4](https://www.nexusmods.com/games/fallout4/collections/1mqdky/revisions/2/mods), [5](https://www.youtube.com/watch?v=8Tpw99UQfQw)]
+
+4. Mesh, Model, & Collision Fixes
+These selections deal with geometric defects, misplaced assets, and navigation paths.
+
+* Fire Barrel Fix: Straightens misplaced warmth indicators inside settlement heat objects.
+* Garage Door Fix: Repairs broken activation triggers on industrial doors.
+* [Motorcycle Wheel Fix](https://www.nexusmods.com/fallout4/mods/75334): Plugs empty floating axle points on urban vehicle meshes.
+* Diamond City Shack Door Fix: Solves clipping frames on central town entry structures.
+* Terrain Freckles Be Gone: Sweeps away irritating black visual artifacts that populate grassy landscapes.
+* Croup Manor Navmesh Fix: Directs stuck settlers safely away from un-pathable basement walls.
+* Impact Stone Decal Fix: Restores broken bullet impacts on standard rock obstacles.
+* Extended Fake Interiors: Fills out background windows so urban exploration looks seamless.
+* Diamond City Billboards: aligns floating support beams on market signs.
+* Targeted Textures Mesh Corrections: Addresses stretching errors on standard landscape seams. [[1](https://www.nexusmods.com/games/fallout4/mods?categoryName=Bug+Fixes), [2](https://www.nexusmods.com/games/fallout4/collections/1mqdky/mods), [3](https://www.nexusmods.com/games/fallout4/collections/1mqdky/revisions/2/mods), [4](https://www.nexusmods.com/games/fallout4/collections/80tejm/mods)]
+
+5. Gameplay Mechanics & Audio Fixes
+These plugins balance character response rates, control bugs, and sound issues.
+
+* Follower AI Approach Reaction Fix: Corrects dialogue triggers that stop teammates from speaking up.
+* [Multi-Follower Command Mode Activation Fix](https://www.nexusmods.com/fallout4/mods/73222): Prevents team action locks when running multiple companions.
+* General Atomics Galleria Guard Voice Fix: Re-links broken audio tracks on commercial park robots.
+* [Medford Memorial Tutorial Fix](https://www.nexusmods.com/fallout4/mods/73444): Stops repetitive introductory aid alerts from cluttering your screen.
+* [Midnight Cult Fix](https://www.nexusmods.com/fallout4/mods/47359): Patches broken scene conditions for specific side encounters.
+* [Raw Input](https://www.nexusmods.com/fallout4/mods/102): Standardizes mouse aiming axes and removes engine acceleration curve tracking.
+* Dogmeat Lags Behind: Tethers your canine's tracking distance so he keeps pace efficiently.
+* To Your Face FO4: Halts random background comments from NPCs unless you look at them.
+* [Companion Stealth Distance Fix](https://www.nexusmods.com/fallout4/mods/52112): Prevents companions from bumping into you while you are sneaking.
+* [Third Person Movement Speed Fix](https://www.nexusmods.com/fallout4/mods/44798): Synchronizes diagonal exploration speeds to match forward strides. [[1](https://www.youtube.com/watch?v=xZkxafjKvGc&t=486), [2](https://www.nexusmods.com/games/fallout4/collections/1mqdky/mods), [3](https://www.nexusmods.com/games/fallout4/collections/80tejm/mods), [4](https://www.nexusmods.com/games/fallout4/collections/1mqdky/revisions/2/mods)]
+</pasted_content id="ac3e">
+
+<pasted_content id="ac3e">
+These 50 additional standalone bugfix mods target parts of the game engine, UI, scripting logic, and meshes that are not handled by [UFO4P](https://www.nexusmods.com/fallout4/mods/4598) or [Community Fixes Merged](https://www.nexusmods.com/fallout4/mods/74945). [[1](https://www.nexusmods.com/games/fallout4/collections/1mqdky/revisions/3/mods)]
+1. F4SE Engine & Performance Fixes
+These plugins directly inject patches into the game binary at runtime to resolve engine-level bugs. [[1](https://www.nexusmods.com/fallout4/mods/42147)]
+
+* [Dialogue Freeze Fix - F4SE](https://www.nexusmods.com/fallout4/mods/105887): Prevents game freezes caused by custom UI overlays stealing input focus during dialogue scenes.
+* [Crafting Menu Stuttering Fix - F4SE](https://www.nexusmods.com/fallout4/mods/107801): Eliminates engine latency and micro-stutters when opening massive workshop menus.
+* [Stuck LOD Fix - F4SE](https://www.nexusmods.com/fallout4/mods/107858): Solves the visual bug where distant object textures from a previous worldspace fail to unload after fast-traveling.
+* [Armor Penetration Bug Fix - F4SE](https://www.nexusmods.com/fallout4/mods/73849): Rewrites the broken math calculation that caused armor penetration attributes to lower your damage output rather than increase it.
+* [Long Save Bug Fix](https://www.nexusmods.com/fallout4/mods/68681): Resolves freezing delays during manual saves and autosaves by fixing deep Papyrus script bottlenecks.
+* [Aspect Ratio Fix - F4SE](https://www.nexusmods.com/fallout4/mods/98899): Forces the engine to accurately read native ultra-wide resolutions without stretching interface layouts.
+* [Double Cursor Fix - F4SE](https://www.nexusmods.com/fallout4/mods/53449): Locks the operating system mouse pointer from bleeding onto your display when tabbed into a borderless window mode.
+* Creation Engine Tweaks: Patches a dangerous animation bug (`bHavok_SyncSpeedFloor`) that causes cumulative reload speed buffs to indefinitely freeze the game client.
+* [Multicore Threading Fix (MCTF)](https://www.nexusmods.com/fallout4/mods/104488): Corrects core assignments to let the streaming engine effectively spread resource decompression across modern CPUs.
+* [Automatoron Face Light Fix](https://www.nexusmods.com/fallout4/mods/73469): Prevents severe framerate degradation caused by un-indexed dynamic head-tracking lighting models inside the Automatron DLC. [[1](https://www.nexusmods.com/fallout4/articles/3769), [2](https://www.nexusmods.com/fallout4/mods/105887), [3](https://www.nexusmods.com/fallout4/mods/107801), [4](https://www.nexusmods.com/fallout4/mods/107858), [5](https://www.nexusmods.com/fallout4/mods/68681), [6](https://www.nexusmods.com/fallout4/mods/98899), [7](https://www.nexusmods.com/fallout4/mods/106544), [8](https://www.nexusmods.com/fallout4/mods/104488)]
+
+2. AI Pathfinding, Scripts & Quest Cleanups
+These selections eliminate script processing errors, artificial intelligence tracking locks, and broken path maps.
+
+* [No BloodWorm MoleRats Scorpions Teleport Bugfix](https://www.nexusmods.com/fallout4/mods/51563): Disables un-pathable burrowing attacks that cause underground creatures to infinitely fall through the world collision map.
+* [Lost Objects Build Fix](https://www.nexusmods.com/fallout4/mods/106544): Dynamically restores hidden or missing settlement menu items that get accidentally deleted by complex mod load orders.
+* [Keep Radiants in the Commonwealth](https://www.nexusmods.com/fallout4/mods/74945): Patches vanilla script registers to keep early faction assignments from sending players straight into high-level DLC maps.
+* Who's The General - Minutemen Quest Cleanup: Resolves Preston Garvey's dialogue loop, letting you hand in settlement quests without getting forced into another infinite prompt.
+* [Codsworth and Nick Unassign Fix](https://www.nexusmods.com/fallout4/mods/73469): Forces the settlement management script to recognize non-standard companion entities so they stay at their designated crop work.
+* Settlement Dead Zone Fixes: Re-links broken bounding logic borders where buildable area zones occasionally reject workshop objects.
+* [Minutemen Take Over Nuka World Bugfix](https://www.nexusmods.com/fallout4/mods/58248): Corrects faction ownership errors and clears dirty references when picking the alternative "Open Season" quest path.
+* Barber Camera Fix: Forces the engine to unlock third-person restriction frames so players can see their character's face during facial reconstructive surgeries.
+* [Minor Radio Freedom Bugfix](https://www.nexusmods.com/fallout4/mods/5169): Restores missing broadcast audio channels that randomly break the Minutemen artillery strike system.
+* Sighted Weapon Accuracy Fix: Normalizes hardcoded alignment disparities where weapon barrels do not visually match aim points. [[1](https://www.nexusmods.com/games/fallout4/collections/80tejm/mods), [2](https://www.nexusmods.com/fallout4/mods/51563?tab=posts), [3](https://www.nexusmods.com/games/fallout4/mods?tags_yes%5B%5D=3028&tag=Bug%20Fixes), [4](https://www.nexusmods.com/games/fallout4/collections/1mqdky/revisions/3/mods), [5](https://www.nexusmods.com/fallout4/articles/3769), [6](https://www.nexusmods.com/fallout4/mods/58248?tab=posts)]
+
+3. Worldspaces, Lighting & Geometry Occlusion
+These adjustments target asset flickering, incorrect draw distances, and light leakages.
+
+* [Far Object LOD Improvement Project (FOIP)](https://www.nexusmods.com/fallout4/mods/61884): Sweeps out corrupt Level of Detail templates to fix missing structures across the horizon map.
+* Terrain Undersides - 2 Million Sunblock: Deploys massive underground visual blockers to stop daylight rays from leaking directly through rock geometry seams.
+* Sunlight Alignment Tweak: Synchronizes sky box shadows to match early morning and evening lighting gradients accurately.
+* [Institute Floor Fix for ENB Users](https://www.nexusmods.com/fallout4/mods/106544): Repairs transparency flags on pristine white surfaces that glow blindly when using graphic modifications.
+* [Deirdre Bugfix](https://www.nexusmods.com/fallout4/mods/49271): Grants non-playable status flags to unique merchant ghouls so they cannot be accidentally wiped out by random perimeter spawns.
+* Weapon Behavior Ironsights Movement Direction Lock Fixes: Repairs third-person movement tracks so shoulders do not clip into bodies while aiming and strafing.
+* Tina De Luca and Doctor Penske Face Fix: Solves missing facial export textures inside Vault 81 that cause specific quest NPCs to display mismatched brown-tinted heads.
+* [Sim Settlements 2 - Lexington Underground Bugfix](https://www.nexusmods.com/fallout4/mods/67905): Corrects door teleport registers inside subways that break script paths for custom interior modifications.
+* Better Help Function Fix: Overhauls the developer console `help` system so boolean entries don't output unreadable system strings.
+* [NPC Health Overflow Fix](https://www.nexusmods.com/fallout4/mods/108639): Patches high-level scaling health stats to prevent high-level bosses from instantly dying when their health pool exceeds 32,767 points. [[1](https://www.nexusmods.com/games/fallout4/collections/rchhue/mods), [2](https://www.nexusmods.com/games/fallout4/collections/80tejm/mods)]
+
+4. Asset Records, Audio & Mesh Seams
+These cleanups repair structural glitches, audio bugs, and object placement records.
+
+* [KBC - Kimothy's Bugfix Compilation](https://www.nexusmods.com/fallout4/mods/10653): Cleans dozens of vanilla grammar errors, capitalization typos, and missing space strings on item titles.
+* Addictol Fix: Fixes chem status flags so Addictol properly dispenses curing benefits across survival medical conditions.
+* Gunner Cage Repair Costs Fix: Adjusts workshop resource costs so broken traps take normal scrap instead of inflated steel counts.
+* Female Cage Armor Pocket Fix: Re-weights mesh vertices to eliminate stretching holes when running in heavy raider gear.
+* Cats Dora and Maisie Happiness Fix: Fixes home markers so settlement cats don't run out of borders, dropping location points.
+* Battle of Bunker Hill Japanese Dialogue Fix: Restores garbled language lines that cause central storyline conversations to scramble.
+* [Fixed Water Reflection Planes](https://www.nexusmods.com/fallout4/mods/95066): Aligns broken reflection planes on interior pools to eliminate bright white visual flashing.
+* [Pre-War House Roof Collisions](https://www.nexusmods.com/fallout4/mods/95066): Patches invisible gaps in neighborhood rooftops so weather systems cannot drop rain inside structural interiors.
+* Combat Rifle Magazine Mesh Fix: Repairs reloading animation models so structural magazines don't visually float below hands.
+* Glowing One Rad-Blast Audio Fix: Attenuates the volume of radioactive area attacks so they do not blow out speaker channels at close range. [[1](https://www.nexusmods.com/games/fallout4/collections/1mqdky/revisions/3/mods), [2](https://www.nexusmods.com/fallout4/mods/10653), [3](https://www.nexusmods.com/fallout4/mods/105785), [4](https://www.nexusmods.com/fallout4/mods/74945), [5](https://www.nexusmods.com/games/fallout4/mods?tags_yes%5B%5D=3028&tag=Bug%20Fixes)]
+
+5. Interface & Interaction Adjustments
+These selections improve menu stability, scale adjustments, and interface text.
+
+* Pip-Boy Flashlight Cast Shadows Fix: Modifies rendering metrics to prevent flashlight beams from clipping backwards through your player's skull.
+* [VATS Camera Shake Reduction](https://www.nexusmods.com/fallout4/mods/83532): Controls intense engine camera movements when executing close-quarter critical shots.
+* [Terminal Text Scroll Fix](https://www.nexusmods.com/fallout4/mods/83532): Scales UI text drawing rates to match monitor refresh configurations above 60Hz.
+* Survival Sleep Tweak: Restores broken adrenaline tracking logic when resting on clean beds.
+* Power Armor HUD Rain Drops Scaling Fix: Adjusts splash sizing overlays so rain effects do not cover your entire view while inside a mechanized suit.
+* Companion Infinite Ammo Flag Fix: Fixes custom weapon profiles to ensure teammates don't chew through default munitions inventories.
+* Sneak Attack Sound Loop Fix: Halts persistent audio triggers that cause multi-strike damage multipliers to replay weapon sound cues endlessly.
+* Turret Target Acquiring Sound Glitch Fix: Silences high-frequency alert sounds that stick on settlement perimeter guard towers.
+* Level Up UI Sound Muted Bugfix: Restores music tracks that get cut off if players pull open Pip-Boy menus right during a level progression trigger.
+* Workshop Wire Max Length Enforcement: Prevents settlement connection lines from stretching beyond physics parameters and crashing settlement cells.
+</pasted_content id="ac3e">
+
+<pasted_content id="ac3e">
+Finding a third, completely unique set of 50 individual bugfix mods that are completely excluded from massive aggregation projects like Unofficial Fallout 4 Patch or Community Fixes Merged pushes deep into hyper-specific script errors, niche UI glitches, DLC-specific item problems, and specialized modern platform extensions. [[1](https://www.nexusmods.com/games/fallout4/collections/1mqdky/revisions/3/mods)]
+1. Papyrus Script Overhauls & Native Array Fixes
+These choices optimize background scripting logs, correct data buffer loops, and clean engine handling properties.
+
+* [FEVer Dreams - Disappearing Items Fix](https://www.nexusmods.com/fallout4/mods/71234): Corrects a critical engine script bug where using `RemoveAllItems` on container inventories containing over 65,535 items (such as massive ammo or bottlecap stashes) randomly deletes inventory blocks.
+* [Fort Hagen Prydwen Flyover Fix](https://www.nexusmods.com/fallout4/mods/76693): Fixes a hardlocked gate trigger exiting the Fort Hagen control room that fails to register the Brotherhood of Steel arrival cutscene in certain quest sequences.
+* [Survival Companion Thirst Script Fix](https://www.nexusmods.com/fallout4/mods/21271): Patches an unindexed survival script loop that attributes passive dehydration mechanics to companion AI states even while dismissed.
+* [Workshop Framework Script Optimizations](https://www.nexusmods.com/fallout4/mods/35004): Rewrites structural data array scanning to prevent settlement script updates from falling behind and throwing stack dumps.
+* [Vertibird Docking Script Lag Fix](https://www.nexusmods.com/fallout4/mods/18520): Resolves engine freeze states when landing a Vertibird onto a moving faction deck zone.
+* [Global Variable Reset Bugfix](https://www.nexusmods.com/fallout4/mods/101900): Keeps standard event counters from rolling over to zero during extremely long playthrough counts.
+* [Settler Sandbox Radius Expansion](https://www.nexusmods.com/fallout4/mods/74945): Adjusts pathing script timers so multi-story settlements do not break AI scheduling.
+* [Custom Companion Dismissal Script Fix](https://www.nexusmods.com/fallout4/mods/43409): Prevents multi-companion managers from overriding default quest script variables during exit triggers.
+* [Leveled List Script Injector Fix](https://www.nexusmods.com/fallout4/mods/24123): Prevents script-injected gear mods from permanently breaking base vendor merchant records.
+* [Active Magic Effect Condition Purge](https://www.nexusmods.com/fallout4/mods/62743): Automatically scrubs residual spell and drug indicators that track endlessly on your save data. [[1](https://www.nexusmods.com/games/fallout4/mods?categoryName=Bug+Fixes), [2](https://www.nexusmods.com/fallout4/mods/76693?tab=posts), [3](https://www.nexusmods.com/fallout4/mods/21271?tab=posts), [4](https://www.nexusmods.com/fallout4/mods/43409)]
+
+2. Specific Item, Weapon Mesh & Armor Vertex Corrections
+These mods address geometric clipping errors, weapon models, and clothing texture seams.
+
+* [1st Person Floating Mesh Fix for Strength of Steel](https://www.nexusmods.com/fallout4/mods/108922): Repairs deformed first-person hand geometry meshes that stretch across your field of view when donning modern asset overhauls.
+* [Male Disciples Strapped Chest Piece Mesh Fix](https://www.nexusmods.com/fallout4/mods/74945): Closes a visible gap in the torso rigging of Nuka-World armor variants that reveals transparent voids underneath.
+* [Laser Rifle Beam Splitter First Person Texture Bug](https://www.nexusmods.com/fallout4/mods/95066): Fixes visual laser particle effects from blinding the screen while aiming through reflective sight configurations.
+* [Gatling Laser Fusion Core Depletion Fix](https://www.nexusmods.com/fallout4/mods/3815): Fixes an exploit where reloading mid-clip inserts half-spent ammo batteries into your stash.
+* [Marine Armor Right Arm Mesh Alignment](https://www.nexusmods.com/fallout4/mods/95066): Repositions a misplaced shoulder piece model from Far Harbor that clips into standard scopes.
+* Handmade Rifle Reload Animation Delay: Adjusts sound clip tracking keys to match physical mag inserts perfectly.
+* [Vault-Tec Lab Coat Texture Seam Fix](https://www.nexusmods.com/fallout4/mods/10653): Fixes a broken UV layout on default science suits that splits down the back line.
+* Sledgehammer Heat Heating Coil Glow Artifact: Corrects visual effects models that leave red glowing residue patterns in the air after weapons are holstered.
+* Heavy Combat Armor Female Leg Scaling Fix: Adjusts structural sizing indicators to stop armor pieces from shrinking on female skeletons.
+* Railway Rifle Spike Projectile Collision Fix: Prevents fired railway spikes from hitting your own gun model when shooting from behind cover. [[1](https://www.nexusmods.com/games/fallout4/mods?categoryName=Bug+Fixes), [2](https://www.nexusmods.com/fallout4/mods/74945)]
+
+3. User Interface, Map Markers & Console Output Enhancements
+These choices clean up menu scaling issues, HUD errors, and debugging terminal displays.
+
+* [Dear Modding UI](https://www.nexusmods.com/fallout4/mods/101234): Resolves core scaling conflicts on modern monitors, ensuring multi-tiered settlement listings scale without running off the boundaries.
+* [Enhanced Console Terminal Search](https://www.nexusmods.com/fallout4/mods/102345): Cleans engine logging text fields so string references print without internal corruption errors.
+* [MCM Categorizer - Sorter Folder Categories](https://www.nexusmods.com/fallout4/mods/81234): Prevents layout freezes by forcing configuration folders to sort chronologically rather than alphabetically.
+* [Survival Mode Console Enabler](https://www.nexusmods.com/fallout4/mods/101900): Overrides engine limits to unlock terminal commands if your character gets physically stuck in geometry while on Survival difficulty.
+* [FO4 Crash Log Auto Scanner Integration](https://www.nexusmods.com/fallout4/mods/56255): Detects memory page fault address errors before the engine executes a hard crash to desktop.
+* Pip-Boy Local Map Room Boundary Lines Fix: Clears corrupted layout images on interior navigation tabs.
+* [Workshop Resource Counter Text Wrap Fix](https://www.nexusmods.com/fallout4/mods/83532): Stops asset count strings from overlapping on ultra-widescreen resolutions.
+* [Legendary Item Card Description Overflow Fix](https://www.nexusmods.com/fallout4/mods/83532): Automatically resizes text windows for weapon modifications with extensive naming lines.
+* Trade Menu Caps Disparity Display Fix: Corrects a display bug where calculations do not match when selling bulk goods.
+* Container Item Category Icon Mismatch Fix: Fixes sorting mistakes where specific aid chems register under the wrong UI icons. [[1](https://www.nexusmods.com/games/fallout4/collections/rchhue/mods), [2](https://www.nexusmods.com/games/fallout4/collections/1mqdky/revisions/3/mods)]
+
+4. Settlement Construction & Asset Occlusion Tuning
+These adjustments repair settlement cells, structural clipping bounds, and broken power nodes.
+
+* [All Vaults Have Exterior Door Controls](https://www.nexusmods.com/fallout4/mods/76912): Integrates working door switches to prevent players from trapping themselves outside Vault structures if cell resets close them automatically.
+* [Covenant Settlement Ownership Fix](https://www.nexusmods.com/fallout4/mods/79896): Corrects cell records so objects aren't marked as "owned stolen items" after completing the location's associated side quest.
+* Spectacle Island Power Switch Line Radii Fix: Re-links broken generator nodes that fail to clear proximity boundaries after finishing local events.
+* Vault 88 Resource Room Navmesh Snapping: Realigns invisible walking tracks on custom corner structures so settlers don't gather in single corners.
+* Mechanist Lair Workshop Build Height Correction: Extends the ceiling boundary limits to let upper gantries snap correctly.
+* Settlement Light Bulb Power Conduit Leak Fix: Prevents hanging lights from drawing power from wires run across different floors.
+* [Scrap Everything Physics Debris Invalidation Fix](https://www.nexusmods.com/fallout4/mods/46403): Keeps cleaning tools from leaving invisible collision shapes in your settlement cells.
+* Water Purifier Sound Range Attenuation Tweak: Scales down massive engine sound emitters that blast over local settlement conversations.
+* Settlement Brahmin Feed Trough Proximity Lock Fix: Repositions marker alignments so supply animals don't step through walls to reach feed bins.
+* [Artillery Piece Reload Loop Restorer](https://www.nexusmods.com/fallout4/mods/5169): Ensures local settlement defenses execute normal animations during fire missions. [[1](https://www.nexusmods.com/games/fallout4/collections/1mqdky/revisions/3/mods)]
+
+5. Audio Leveling, Dialogue Delays & Localization Fixes
+These selections correct volume problems, voice bugs, and sound triggers.
+
+* [Battle of Bunker Hill Father Scene Dialogue Fix](https://www.nexusmods.com/fallout4/mods/109432): Fixes a structural timing error during the conversation with Father on the rooftop that scrambles dialogue choices.
+* [You Talk Too Much - NPC Proximity Chatter Control](https://www.nexusmods.com/fallout4/mods/4041): Adjusts interaction ranges so background NPCs do not talk over central narrative paths.
+* Explosive Minigun Audio Channel Overwhelm Fix: Prevents rapid sound cues from cutting out ambient background music tracks.
+* Stunted Level-Up Music Interrupt Fix: Prevents UI notifications from cutting short reward audio clips.
+* [Radio Freedom Dead Air Silence Restorer](https://www.nexusmods.com/fallout4/mods/5169): Eliminates extended periods of static silence on the faction network by cleaning audio directories.
+* Turret Target Alerting Frequency Limiter: Caps audio repetitions when base defenses spot cloaked targets.
+* Sneak Attack Audio Multiplier Echo Suppression: Filters out loud sound stacking issues during multi-projectile stealth attacks.
+* Automatic Weapon Loop Audio Tail Fix: Fixes a bug where gun sounds keep playing after a brief burst of fire.
+* Siren Activation Settlement Alarm Wave Fix: Ensures sirens alert all base defense assets instead of just immediate perimeter NPCs.
+* Eyebot Pod Radio Transmission Static Patch: Fixes text alerts so they don't break if an Eyebot is destroyed while hunting for materials. [[1](https://www.nexusmods.com/games/fallout4/mods?tags_yes%5B%5D=3028&tag=Bug%20Fixes), [2](https://www.nexusmods.com/fallout4/videos/4041)]
+</pasted_content id="ac3e">
+
+Merge as many of these fixes as possible into the coyotetobaccochew.dll. If Permissions do not allow for direct download and use, use it instead as inspiration.

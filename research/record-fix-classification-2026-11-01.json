@@ -1,0 +1,899 @@
+[
+ {
+  "plugin": "Assaultron Melee Impact Fix\\Assaultron melee impact fix.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "IPCT": 1
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "DNAM": 1
+  },
+  "overlap": {
+   "Necessity": 1,
+   "NecessityAE": 1
+  },
+  "overrides": 1
+ },
+ {
+  "plugin": "Bashing killmoves enabled\\Data\\Bashing killmoves enabled.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "IDLE": 4
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "CTDA": 16
+  },
+  "overlap": {
+   "CFM": 4
+  },
+  "overrides": 4
+ },
+ {
+  "plugin": "Bug Fix - Bradlee\\BugFix-Bradlee.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "NPC_": 1
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "ACBS": 1,
+   "FMRI": 28,
+   "FMRS": 28,
+   "FULL": 1,
+   "NAM7": 1,
+   "PNAM": 12,
+   "SHRT": 1,
+   "TEND": 4,
+   "TETI": 4
+  },
+  "overlap": {
+   "Necessity": 1,
+   "NecessityAE": 1
+  },
+  "overrides": 1
+ },
+ {
+  "plugin": "Bug Fix - Bunker Hill Bed\\BugFixBunkerHillBed.esp",
+  "verdict": "placed refs/cells",
+  "new": {},
+  "types": {
+   "WRLD": 1,
+   "CELL": 1,
+   "REFR": 1
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "CLSZ": 1,
+   "FULL": 1,
+   "OFST": 1,
+   "RNAM": 7111,
+   "XCLC": 1,
+   "NAME": 1,
+   "XLKR": 1
+  },
+  "overlap": {
+   "UFO4P": 2,
+   "CFM": 1,
+   "Necessity": 2,
+   "NecessityAE": 2
+  },
+  "overrides": 3
+ },
+ {
+  "plugin": "Bug Fix - Caravan Guard Under Armor\\BugFixCaravanGuardUnderArmor.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "OTFT": 1
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "INAM": 1
+  },
+  "overlap": {
+   "Necessity": 1,
+   "NecessityAE": 1
+  },
+  "overrides": 1
+ },
+ {
+  "plugin": "Bug Fix - Hired Gun\\BugFixHiredGun.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "NPC_": 1
+  },
+  "masters": [
+   "DLCNukaWorld.esm"
+  ],
+  "fields": {
+   "ATKR": 1,
+   "CNAM": 1,
+   "CNTO": 3,
+   "FULL": 1,
+   "MWGT": 1,
+   "NAM7": 1,
+   "OBND": 1,
+   "RNAM": 1,
+   "SHRT": 1,
+   "SNAM": 3,
+   "TPTA": 1
+  },
+  "overlap": {},
+  "overrides": 1
+ },
+ {
+  "plugin": "Bug Fix - Kye\\BugFixKye.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "NPC_": 1
+  },
+  "masters": [
+   "DLCCoast.esm"
+  ],
+  "fields": {
+   "FMRI": 28,
+   "FMRS": 28,
+   "FULL": 1,
+   "NAM7": 1,
+   "PNAM": 13,
+   "SHRT": 1,
+   "SNAM": 2,
+   "TEND": 4,
+   "TETI": 4
+  },
+  "overlap": {},
+  "overrides": 1
+ },
+ {
+  "plugin": "Bug Fix - Trapper Under Armor\\BugFixTrapperUnderArmor.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "LVLI": 2
+  },
+  "masters": [
+   "DLCCoast.esm"
+  ],
+  "fields": {
+   "LLCT": 2,
+   "LVLF": 2,
+   "LVLO": 7
+  },
+  "overlap": {
+   "UFO4P": 1
+  },
+  "overrides": 2
+ },
+ {
+  "plugin": "Bug Swarm Crash Fix\\BugSwarmCrashFix.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "BPTD": 1
+  },
+  "masters": [
+   "DLCNukaWorld.esm"
+  ],
+  "fields": {
+   "BPND": 6,
+   "BPNN": 6,
+   "BPNT": 6,
+   "BPTN": 7,
+   "DNAM": 2,
+   "ENAM": 4,
+   "FNAM": 4,
+   "NAM1": 6,
+   "NAM4": 6,
+   "NAM5": 4
+  },
+  "overlap": {
+   "UFO4P": 1,
+   "Necessity": 1,
+   "NecessityAE": 1
+  },
+  "overrides": 1
+ },
+ {
+  "plugin": "Bunker Hill Utility Basement Fix\\Utility Basement Fix.esp",
+  "verdict": "placed refs/cells",
+  "new": {},
+  "types": {
+   "CELL": 1,
+   "REFR": 1
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "FULL": 1,
+   "XCLL": 1,
+   "XPRI": 1,
+   "DATA": 1,
+   "XESP": 1,
+   "XPRM": 1
+  },
+  "overlap": {
+   "UFO4P": 1,
+   "Necessity": 2,
+   "NecessityAE": 2
+  },
+  "overrides": 2
+ },
+ {
+  "plugin": "Bunker Hill Vendors Fix - Kay and Joe Savoldi Actually Sell Things-68536-v1\\BHKayVendorFix.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "CONT": 2
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "CNTO": 14,
+   "COCT": 2
+  },
+  "overlap": {},
+  "overrides": 2
+ },
+ {
+  "plugin": "Buoyancy Fixes\\Leah's Buoyancy Fixes.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "MATT": 33
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "BNAM": 33,
+   "CNAM": 3,
+   "MODT": 1
+  },
+  "overlap": {
+   "Necessity": 33,
+   "NecessityAE": 33
+  },
+  "overrides": 33
+ },
+ {
+  "plugin": "Chameleon and Stealth Fixes\\ChameleonAndStealthFixes.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "MGEF": 3,
+   "ENCH": 2
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "DATA": 2,
+   "DNAM": 3,
+   "FULL": 4,
+   "VMAD": 3,
+   "CTDA": 8
+  },
+  "overlap": {
+   "UFO4P": 1
+  },
+  "overrides": 5
+ },
+ {
+  "plugin": "Creature Cowardly Fix v1.0\\Data\\G231_CreatureUnarmedReachIncrease.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "WEAP": 7
+  },
+  "masters": [
+   "DLCCoast.esm",
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "DESC": 7,
+   "DNAM": 7,
+   "FULL": 7
+  },
+  "overlap": {},
+  "overrides": 7
+ },
+ {
+  "plugin": "CriticalFXOnDeath\\CritFXOnDeath.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "WEAP": 1,
+   "OMOD": 2
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "CRDT": 1,
+   "DESC": 3,
+   "DNAM": 1,
+   "EAMT": 1,
+   "EITM": 1,
+   "FNAM": 1,
+   "FULL": 4,
+   "KWDA": 1,
+   "DATA": 2
+  },
+  "overlap": {
+   "Necessity": 3,
+   "NecessityAE": 3,
+   "UFO4P": 1
+  },
+  "overrides": 3
+ },
+ {
+  "plugin": "DLCCoast_WorkshopDialogue_Doctor\\DLCCoast_WorkshopDialogue_Doctor.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "QUST": 1,
+   "DIAL": 2,
+   "INFO": 2
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "CTDA": 10,
+   "DNAM": 1,
+   "FULL": 1,
+   "VMAD": 1,
+   "DATA": 1,
+   "TIFC": 1,
+   "PNAM": 2
+  },
+  "overlap": {
+   "UFO4P": 3
+  },
+  "overrides": 5
+ },
+ {
+  "plugin": "Drink Up\\DrinkUp_PrewarCoffeeFix.esp",
+  "verdict": "adds new forms",
+  "new": {
+   "STAT": 2,
+   "QUST": 1
+  },
+  "types": {},
+  "masters": [],
+  "fields": {},
+  "overlap": {},
+  "overrides": 0
+ },
+ {
+  "plugin": "Electrical Hobbyist's Club Fast Travel Fix\\EHC_FastTravelFix.esp",
+  "verdict": "placed refs/cells",
+  "new": {},
+  "types": {
+   "WRLD": 1,
+   "CELL": 1,
+   "REFR": 1
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "CLSZ": 1,
+   "FULL": 1,
+   "OFST": 1,
+   "RNAM": 7111,
+   "record_flags": 1,
+   "XCLC": 1,
+   "DATA": 1
+  },
+  "overlap": {
+   "UFO4P": 2,
+   "CFM": 2,
+   "Necessity": 3,
+   "NecessityAE": 3
+  },
+  "overrides": 3
+ },
+ {
+  "plugin": "Fat Man Radiation Hazard - Standard\\FatManRadiation.esp",
+  "verdict": "adds new forms",
+  "new": {
+   "SPEL": 1,
+   "HAZD": 1,
+   "EXPL": 1
+  },
+  "types": {
+   "EXPL": 2
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "DATA": 2
+  },
+  "overlap": {},
+  "overrides": 2
+ },
+ {
+  "plugin": "FixedPlasmaAndPulseExplosives\\FixedPlasmaAndPulseExplosives.esp",
+  "verdict": "adds new forms",
+  "new": {
+   "MGEF": 1,
+   "SPEL": 1,
+   "QUST": 1,
+   "FLST": 2,
+   "PERK": 1
+  },
+  "types": {},
+  "masters": [],
+  "fields": {},
+  "overlap": {},
+  "overrides": 0
+ },
+ {
+  "plugin": "Gas Mask Hat Fix\\Gasmask Fix.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "ARMO": 2
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "BOD2": 2,
+   "DESC": 2,
+   "FULL": 2,
+   "KWDA": 2
+  },
+  "overlap": {},
+  "overrides": 2
+ },
+ {
+  "plugin": "Immersion Fix - Settler Underarmor\\Immersion Fix - Settler Underarmor.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "LVLI": 1
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "LVLO": 3
+  },
+  "overlap": {},
+  "overrides": 1
+ },
+ {
+  "plugin": "Knight Varham Is Not a Vault Dweller\\Varham_NoVaultSuit.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "NPC_": 1
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "AIDT": 1,
+   "CNTO": 3,
+   "FULL": 1,
+   "NAM7": 1,
+   "SHRT": 1,
+   "SNAM": 2,
+   "WNAM": 1
+  },
+  "overlap": {},
+  "overrides": 1
+ },
+ {
+  "plugin": "Legendary Mutation Messages Fix - Cut Content Restored\\Legendary Mutation Messages Fix.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "MGEF": 4,
+   "MESG": 4
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "DATA": 2,
+   "DNAM": 4,
+   "FULL": 4,
+   "VMAD": 4,
+   "DESC": 4
+  },
+  "overlap": {
+   "Necessity": 8,
+   "NecessityAE": 8
+  },
+  "overrides": 8
+ },
+ {
+  "plugin": "Leveled Relay Synths\\Leveled Relay Synths\\Levelled Relay Synths.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "NPC_": 1
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "ACBS": 1,
+   "CNTO": 3,
+   "MWGT": 1,
+   "NAM7": 1
+  },
+  "overlap": {},
+  "overrides": 1
+ },
+ {
+  "plugin": "Magazine Issue Numbers (All-In-One)\\Magazine Issue Numbers (All-In-One).esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "BOOK": 130,
+   "PERK": 10
+  },
+  "masters": [
+   "DLCCoast.esm",
+   "DLCNukaWorld.esm",
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "CNAM": 130,
+   "DESC": 140,
+   "FULL": 140,
+   "VMAD": 30,
+   "DNAM": 5,
+   "FIMD": 5,
+   "INAM": 5,
+   "MODS": 5,
+   "CTDA": 1,
+   "DATA": 1
+  },
+  "overlap": {
+   "UFO4P": 15,
+   "CFM": 10
+  },
+  "overrides": 140
+ },
+ {
+  "plugin": "MapMarkerFixes-1.0\\Data\\MapMarkerFixes.esp",
+  "verdict": "adds new forms",
+  "new": {
+   "QUST": 1
+  },
+  "types": {},
+  "masters": [],
+  "fields": {},
+  "overlap": {},
+  "overrides": 0
+ },
+ {
+  "plugin": "Medford Memorial Tutorial Stimpak Fix\\MedfordMemorialTutorialStimpakFix.esp",
+  "verdict": "placed refs/cells",
+  "new": {},
+  "types": {
+   "CELL": 1,
+   "REFR": 1
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "FULL": 1,
+   "XCLL": 1,
+   "XCRI": 1,
+   "XPRI": 1,
+   "DATA": 1,
+   "VMAD": 1,
+   "XLRL": 1
+  },
+  "overlap": {
+   "UFO4P": 2,
+   "Necessity": 2,
+   "NecessityAE": 2
+  },
+  "overrides": 2
+ },
+ {
+  "plugin": "Midnight Cult Fix 85746 1.03 2026\\MidnightCultFix.esp",
+  "verdict": "adds new forms",
+  "new": {
+   "KYWD": 1,
+   "FLST": 1
+  },
+  "types": {
+   "PACK": 1
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "CITC": 1,
+   "CTDA": 13,
+   "PKC2": 24
+  },
+  "overlap": {
+   "Necessity": 1,
+   "NecessityAE": 1
+  },
+  "overrides": 1
+ },
+ {
+  "plugin": "Minutemen Ending Dialogue Fix\\data\\HaylenMMDialogueFix.esl",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "QUST": 2,
+   "DIAL": 5,
+   "INFO": 5
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "FULL": 2,
+   "VMAD": 3,
+   "DATA": 3,
+   "CTDA": 20,
+   "NAM1": 8,
+   "RNAM": 4,
+   "CNAM": 5,
+   "DNAM": 1,
+   "NNAM": 7
+  },
+  "overlap": {
+   "UFO4P": 4
+  },
+  "overrides": 12
+ },
+ {
+  "plugin": "No Brotherhood of Steel Loot From the Forged\\NoBOSLootFromTheForged.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "LVLI": 1
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "LLCT": 1,
+   "LVLO": 6
+  },
+  "overlap": {
+   "UFO4P": 1
+  },
+  "overrides": 1
+ },
+ {
+  "plugin": "No Combat Music Looping\\NoCombatMusicLoop.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "MUST": 21
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "CTDA": 150,
+   "LNAM": 21,
+   "ANAM": 2,
+   "BNAM": 1
+  },
+  "overlap": {
+   "UFO4P": 2
+  },
+  "overrides": 21
+ },
+ {
+  "plugin": "No Fast Travel From Red Death Island\\NoFastTravelFromRedDeathIsland.esp",
+  "verdict": "adds new forms",
+  "new": {
+   "ACTI": 1,
+   "REFR": 1
+  },
+  "types": {
+   "WRLD": 1,
+   "CELL": 1
+  },
+  "masters": [
+   "DLCCoast.esm"
+  ],
+  "fields": {
+   "CLSZ": 1,
+   "FULL": 1,
+   "OFST": 1,
+   "RNAM": 2170,
+   "record_flags": 1,
+   "XCLC": 1
+  },
+  "overlap": {
+   "UFO4P": 2,
+   "CFM": 2,
+   "Necessity": 2,
+   "NecessityAE": 2
+  },
+  "overrides": 2
+ },
+ {
+  "plugin": "NPCs use Junk Jet Fix\\NPCs use Junk Jet Fix.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "WEAP": 1
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "DESC": 1,
+   "DNAM": 1,
+   "FNAM": 1,
+   "FULL": 3,
+   "KWDA": 1
+  },
+  "overlap": {
+   "Necessity": 1,
+   "NecessityAE": 1
+  },
+  "overrides": 1
+ },
+ {
+  "plugin": "Robco Patcher - Weaves - No Railroad\\weavesnorailroad.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "GLOB": 1
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "FLTV": 1,
+   "FNAM": 1
+  },
+  "overlap": {},
+  "overrides": 1
+ },
+ {
+  "plugin": "Robes of Atom's Devoted Hidden Perk Fix\\Robes of Atom's Devoted Hidden Perk Fix.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "PERK": 1
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "CTDA": 1,
+   "DESC": 1,
+   "FNAM": 1,
+   "FULL": 1,
+   "SNAM": 1
+  },
+  "overlap": {
+   "UFO4P": 1,
+   "CFM": 1
+  },
+  "overrides": 1
+ },
+ {
+  "plugin": "Technical Documents from the beginning\\Technical Documents from the beginning.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "LVLI": 1
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "LVLD": 1,
+   "LVLG": 1
+  },
+  "overlap": {
+   "Necessity": 1,
+   "NecessityAE": 1
+  },
+  "overrides": 1
+ },
+ {
+  "plugin": "Un-Randomized Workshop Turrets\\Un-Randomized Workshop Turrets.esp",
+  "verdict": "convertible",
+  "new": {},
+  "types": {
+   "LVLN": 2
+  },
+  "masters": [
+   "Fallout4.esm"
+  ],
+  "fields": {
+   "LVLF": 2
+  },
+  "overlap": {
+   "Necessity": 2,
+   "NecessityAE": 2
+  },
+  "overrides": 2
+ },
+ {
+  "plugin": "Vault 88 Front Spawn - ESL\\Vault88_Front_Spawn_ESL.esl",
+  "verdict": "placed refs/cells",
+  "new": {},
+  "types": {
+   "CELL": 1,
+   "REFR": 2
+  },
+  "masters": [
+   "DLCworkshop03.esm"
+  ],
+  "fields": {
+   "FULL": 1,
+   "XCRI": 1,
+   "XPRI": 1,
+   "DATA": 2,
+   "XLRL": 2
+  },
+  "overlap": {
+   "UFO4P": 1,
+   "Necessity": 1,
+   "NecessityAE": 1
+  },
+  "overrides": 3
+ },
+ {
+  "plugin": "Vault-88 Sandbox Fix\\OCsVault88Fixes.esp",
+  "verdict": "adds new forms",
+  "new": {
+   "REFR": 1
+  },
+  "types": {
+   "CELL": 1,
+   "REFR": 1
+  },
+  "masters": [
+   "DLCworkshop03.esm"
+  ],
+  "fields": {
+   "FULL": 1,
+   "XCRI": 1,
+   "XPRI": 1,
+   "DATA": 1,
+   "VMAD": 1,
+   "XLKR": 1
+  },
+  "overlap": {
+   "UFO4P": 1,
+   "Necessity": 2,
+   "NecessityAE": 2
+  },
+  "overrides": 2
+ }
+]

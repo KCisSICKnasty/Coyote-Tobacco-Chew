@@ -1,0 +1,135 @@
+{
+ "previs/combined-ref index (CELL XCRI/XPRI)": {
+  "errors": 2488,
+  "groups": 2,
+  "examples": [
+   "CELL XCRI - Combined Reference Index \\ References \\ Reference | [CELL:0000D886] (in Commonwealth \"Commonwealth\" [WRLD:0000003C] at 24,",
+   "CELL XPRI - PreVis Reference Index \\ Reference | DLC04WWMineCart01OLD [CELL:04052898]"
+  ]
+ },
+ "face morph index (FaceGen data)": {
+  "errors": 997,
+  "groups": 3,
+  "examples": [
+   "NPC_ Face Morphs \\ Face Morph \\ FMRI - Index | DN088_JacquelineSpencer \"Jacqueline Spencer\" [NPC_:0008C408]",
+   "NPC_ Face Morphs \\ Face Morph \\ FMRI - Index | Deirdre \"Deirdre\" [NPC_:0003F23B]",
+   "NPC_ Face Morphs \\ Face Morph \\ FMRI - Index | PetePembroke \"Pete Pembroke\" [NPC_:00002F15]"
+  ]
+ },
+ "navmesh precut / door link": {
+  "errors": 301,
+  "groups": 94,
+  "examples": [
+   "NAVM MNAM - PreCut Map Entries \\ PreCut Map Entry \\ Reference | [NAVM:00248DB8] (in BunkerHillExt02 [CELL:0000DBA1] (in Commonwealth \"",
+   "REFR XNDP - Navmesh Door Link \\ Triangle | [REFR:000C4486] (Places LoadElevatorDoorPublic [DOOR:000E8DC7] in [CEL",
+   "REFR XNDP - Navmesh Door Link \\ Triangle | [REFR:000F18E0] (Places IndMetalDoorLoad01 \"Door\" [DOOR:00018C8B] in ["
+  ]
+ },
+ "reference group links (XRFG/RFGP)": {
+  "errors": 372,
+  "groups": 5,
+  "examples": [
+   "REFR XRFG - Reference Group | [REFR:001A325C] (Places Meathook01 [STAT:0007C5D2] in COPY0281 [CELL:0",
+   "REFR XRFG - Reference Group | [REFR:04045718] (Places MacTrusswork04 [STAT:00135F44] in DLC04Bottlin",
+   "RFGP RNAM - Reference | [RFGP:0023AF80]"
+  ]
+ },
+ "script VMAD properties/aliases": {
+  "errors": 341,
+  "groups": 62,
+  "examples": [
+   "QUST VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script | 2Djam [QUST:0008BB60]",
+   "QUST VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script | MQ207 \"Institutionalized\" [QUST:000229EC]",
+   "TERM VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script | MQ206HolotapeTerminalEntry_RR \"*./admin.network_scan\" [TERM:0020B00D]"
+  ]
+ },
+ "condition: missing quest stage/alias": {
+  "errors": 171,
+  "groups": 42,
+  "examples": [
+   "INFO Conditions \\ Condition \\ CTDA - CTDA | [INFO:0100253A] (in [DIAL:01002513] (in DLC01MQ02 \"A New Threat\" [QUST",
+   "INFO Conditions \\ Condition \\ CTDA - CTDA | [INFO:0001E226] (''Yes, of course.'' in [DIAL:0001E217] (in CabotHouse",
+   "INFO Conditions \\ Condition \\ CTDA - CTDA | DLC04_KK_Oswald_GenericTheaterSceneGreet [INFO:04042436] (''Right. Whe"
+  ]
+ },
+ "condition: NULL or unresolved parameter": {
+  "errors": 142,
+  "groups": 11,
+  "examples": [
+   "SNDR Conditions \\ Condition \\ CTDA - CTDA | NPCDogmeatBarkStandardLAYERC [SNDR:001ACFBF]",
+   "QUST Story Manager Conditions \\ Conditions \\ Condition | DN121 \"Out of the Fire\" [QUST:00026340]",
+   "SPEL Effects \\ Effect \\ Conditions | AbPerkMadScientist \"Mad Scientist\" [SPEL:0004D875]"
+  ]
+ },
+ "condition: FLST with invalid entry": {
+  "errors": 7,
+  "groups": 1,
+  "examples": [
+   "INFO Conditions \\ Condition \\ CTDA - CTDA | [INFO:00195489] (in [DIAL:0019542A] (in DialogueGenericUniqueVoiceType"
+  ]
+ },
+ "scene/package alias or dialogue refs": {
+  "errors": 64,
+  "groups": 10,
+  "examples": [
+   "SCEN Actions \\ Action \\ Player Dialogue | DLC06WorkshopBarberScene [SCEN:03005451] (in DLC06WorkshopParent [QUST",
+   "PACK Package Data \\ Data Input Values \\ Value | V81_Conv_Entry_02_CitizenMalePackage [PACK:000AD482]",
+   "SCEN Actions \\ Action \\ Dialogue | DLC06MQ03_700_Clem [SCEN:03004940] (in DLC06MQ03 \"A Model Citizen\" [QU"
+  ]
+ },
+ "quest alias links": {
+  "errors": 29,
+  "groups": 22,
+  "examples": [
+   "QUST Aliases \\ Reference Alias \\ ALLA - Linked Aliases | DLC01MQPostQuestRadiantScene01 \"Rogue Robot\" [QUST:01003E8F]",
+   "QUST Aliases \\ Reference Alias \\ ALLA - Linked Aliases | RETreasureHuntSC05 \"TEMPLATE - Duplicate for new Treasure Hunt events.",
+   "QUST Aliases \\ Reference Alias \\ ALLA - Linked Aliases | RETravelCT08 \"Travel - Eyebot Adverts\" [QUST:00188CF3]"
+  ]
+ },
+ "unknown enum bytes (AIDT, XBSD, etc.)": {
+  "errors": 70,
+  "groups": 18,
+  "examples": [
+   "REFR XBSD - Spline \\ Wind - Detached End | [REFR:0020A663] (Places RopeSpline01 [BNDS:00021F34] in CambridgeKenda",
+   "NPC_ AIDT - AI Data \\ No Slow Approach | RECheckpoint_LvlRaider_PowerArmor [NPC_:000AF881]",
+   "NPC_ AIDT - AI Data \\ No Slow Approach | LvlGunnerSniper [NPC_:0007050B]"
+  ]
+ },
+ "NULL sound in actor/record sounds": {
+  "errors": 8,
+  "groups": 1,
+  "examples": [
+   "NPC_ Actor Sounds \\ Sounds \\ Sound | DLC04LvlNukatron_Hostile [NPC_:04056190]"
+  ]
+ },
+ "static collection NULL part (SCOL ONAM)": {
+  "errors": 22,
+  "groups": 1,
+  "examples": [
+   "SCOL Parts \\ Part \\ ONAM - Static | SCConsoleB06 [SCOL:000537C1]"
+  ]
+ },
+ "location removed refs (LCTN RCSR)": {
+  "errors": 8,
+  "groups": 1,
+  "examples": [
+   "LCTN RCSR - Removed Special References \\ Reference | DLC03REHoldingCellLocation [LCTN:0204B68F]"
+  ]
+ },
+ "partial-form flag notes": {
+  "errors": 6,
+  "groups": 1,
+  "examples": [
+   "QUST  | COMCodsworth [QUST:000BBD94]"
+  ]
+ },
+ "other": {
+  "errors": 39,
+  "groups": 22,
+  "examples": [
+   "REGN WNAM - Worldspace | Region91 [REGN:00200046]",
+   "REFR XMSP - Material Swap | [REFR:002308BF] (Places CampFireMed01_Off_Blocks_NoSkirt \"Camp Fire\" [",
+   "SCCO Scene Layout \\ Scene \\ SNAM - Scene | DN079_TheoCollection1 [SCCO:000E9890]"
+  ]
+ }
+}

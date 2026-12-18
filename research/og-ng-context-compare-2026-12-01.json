@@ -1,0 +1,99 @@
+{
+ "water": {
+  "Fallout4_163.exe.unpacked.exe@0xD960C2": {
+   "differing_offsets": [
+    -2,
+    -1,
+    30,
+    31,
+    32,
+    33,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89
+   ],
+   "count": 13
+  },
+  "Fallout4_984.exe.unpacked.exe@0xBFB082": {
+   "differing_offsets": [
+    31,
+    32
+   ],
+   "count": 2
+  },
+  "Fallout4_AE.exe@0xC80CC2": {
+   "differing_offsets": [
+    31
+   ],
+   "count": 1
+  }
+ },
+ "laser": {
+  "Fallout4_984.exe.unpacked.exe@0xC4887D": {
+   "differing_offsets": [
+    -84,
+    -83,
+    -82,
+    63
+   ],
+   "count": 4
+  },
+  "Fallout4_AE.exe@0xCCE4BD": {
+   "differing_offsets": [
+    -84,
+    -83
+   ],
+   "count": 2
+  }
+ },
+ "qml0": {
+  "Fallout4_984.exe.unpacked.exe@0x97CCB3": {
+   "differing_offsets": [
+    -45,
+    -44,
+    -43,
+    20,
+    21,
+    43,
+    44,
+    45
+   ],
+   "count": 8
+  },
+  "Fallout4_AE.exe@0x9D0453": {
+   "differing_offsets": [
+    -45,
+    -44,
+    -43,
+    19,
+    43,
+    44
+   ],
+   "count": 6
+  }
+ },
+ "qml1": {
+  "Fallout4_984.exe.unpacked.exe@0x97CE89": {
+   "differing_offsets": [
+    -7,
+    -6,
+    -5,
+    10,
+    11
+   ],
+   "count": 5
+  },
+  "Fallout4_AE.exe@0x9D0629": {
+   "differing_offsets": [
+    -7,
+    -6,
+    10
+   ],
+   "count": 3
+  }
+ }
+}

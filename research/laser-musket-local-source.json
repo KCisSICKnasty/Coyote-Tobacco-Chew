@@ -1,0 +1,17 @@
+{
+  "source": "/mnt/f/Claude/Sources/Source Code & Scripts/LaserMusketNeverEndingFix",
+  "destination": "/mnt/d/Claude/coyote tobacco chew/source-mods/87257/local-source",
+  "sha256": {
+    "Exports.def": "13366fa43c473a5a28073f0bc2cb4bbcc45cce98baa405d35fbd7a3bb0488c60",
+    "Global.h": "e6d81d768711bd3e90f40a0556ec8a97a75557dbae26aef22a9c16f461f59abd",
+    "InterReloc.cpp": "c4383fa30131357eb2a8b2def2aa158987268f7faaa4ac9282dcf534c9727de5",
+    "InterReloc.h": "84ed10cb6c7a18845522e4a3b09bdd2b1a09ef4d949d65349df27092e554b07c",
+    "LaserMusketNeverEndingFix.user": "c06a75b13f855a94d46616796e024c52b499f8f92cf00ccb571ddbc6ff574676",
+    "LaserMusketNeverEndingFix.vcxproj": "f476b49d89944280cd53514b5981c5378b853e0a905bfa281234699df0cb0015",
+    "LaserMusketNeverEndingFix.vcxproj.user": "c06a75b13f855a94d46616796e024c52b499f8f92cf00ccb571ddbc6ff574676",
+    "Main.cpp": "21a617e1bf59aab594500f96166a763e680b7f17329b35226976710092ef74c8"
+  },
+  "credit": "psydel; F4SE Team; Nukem9",
+  "permission": "Nexus87257: modify/assets/upload with credit; no sale; DP allowed",
+  "state": "Reference source only; not built or integrated"
+}

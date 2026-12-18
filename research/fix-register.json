@@ -1,0 +1,233 @@
+{
+  "author": "kcissicknasty",
+  "checked_date": "2026-10-19",
+  "implemented_fix_count": 0,
+  "built_dll": true,
+  "scope_note": "Two compiled default-off development modules; no game-validated or released fixes. CommonLib draft uncompiled.",
+  "fixes": [
+    {
+      "id": "pa_water_radiation",
+      "title": "PA water-radiation engine correction",
+      "status": "queued_native_port",
+      "credit": "LlamaEnjoyer",
+      "primary_source": "https://www.nexusmods.com/fallout4/mods/101504",
+      "permission": "Modify/assets with credit; no sale; DP allowed",
+      "remaining_work": "Existing Necessity workaround detected; trace engine math and prevent double compensation"
+    },
+    {
+      "id": "poison_attribute_restore",
+      "title": "Poison attribute apply/remove symmetry",
+      "status": "queued_native_port",
+      "credit": "dphile",
+      "primary_source": "https://www.nexusmods.com/fallout4/mods/35376",
+      "permission": "Modify/assets with credit; no sale; DP allowed",
+      "remaining_work": "UFO4P 2.1.8 already fixes vanilla poison records; prove native benefit and preserve corrected records",
+      "source_draft": "native/src/plugin.cpp: optional poison data correction; disabled by default; uncompiled and unvalidated"
+    },
+    {
+      "id": "bash_unarmed_coverage",
+      "title": "Bash and unarmed bonus coverage",
+      "status": "queued_native_port",
+      "credit": "bigEZchad",
+      "primary_source": "https://www.nexusmods.com/fallout4/mods/68962",
+      "permission": "Modify/assets with credit; no sale; DP allowed",
+      "remaining_work": "LEXIRULE inherited Far Harbor edits need separate permission review; classify balance choices"
+    },
+    {
+      "id": "loose_mod_infinite",
+      "title": "Infinite X+ generated loose weapon mods",
+      "status": "research_candidate",
+      "credit": "Original implementation planned",
+      "primary_source": "https://afktrack.afkmods.com/index.php?a=issues&i=24535",
+      "permission": "Bug report only; no third-party code selected",
+      "remaining_work": "Reproduce current runtimes; audit Addictol inventory/crafting code"
+    },
+    {
+      "id": "refattach_restore",
+      "title": "RefAttach transform persistence",
+      "status": "research_candidate",
+      "credit": "Original implementation planned",
+      "primary_source": "https://www.nexusmods.com/fallout4/mods/52224?tab=posts",
+      "permission": "No framework code selected or copied",
+      "remaining_work": "Verify author workaround permissions and generic native competitors; reproduce lifecycle"
+    },
+    {
+      "id": "translate_unload",
+      "title": "TranslateTo interrupted by cell unload",
+      "status": "research_candidate",
+      "credit": "Original implementation planned",
+      "primary_source": "https://www.nexusmods.com/fallout4/mods/52224?tab=posts",
+      "permission": "No framework code selected or copied",
+      "remaining_work": "Separate from serialization problem; verify cell detach and reference lifetime"
+    },
+    {
+      "id": "ammo_physics",
+      "title": "Single dropped 5.56 round physics",
+      "status": "research_candidate",
+      "credit": "Original implementation planned",
+      "primary_source": "https://afktrack.afkmods.com/index.php?a=issues&i=23501",
+      "permission": "Bug report only",
+      "remaining_work": "Check newer mesh fixes first; reproduce before accepting native scope"
+    },
+    {
+      "id": "weapon_rack_loss",
+      "title": "Weapon rack lost-item/locked state",
+      "status": "research_candidate",
+      "credit": "Original implementation planned",
+      "primary_source": "https://www.reddit.com/r/Fallout/comments/132xfws/",
+      "permission": "User report only",
+      "remaining_work": "Locate source scripts, reproduce and distinguish modded rack failures from vanilla"
+    },
+    {
+      "id": "esp_namespace",
+      "title": "Full-plugin limit expansion",
+      "status": "experimental_feasibility",
+      "credit": "kcissicknasty",
+      "primary_source": "https://github.com/libxse/commonlibf4",
+      "permission": "Local SDK inspection; no third-party patch selected",
+      "remaining_work": "FormID namespace collision demonstrated; no safe loader redesign or uncap implemented"
+    },
+    {
+      "id": "jet_script",
+      "title": "NPC Jet causing player thirst",
+      "status": "excluded_permissions",
+      "credit": "Existing author",
+      "primary_source": "https://www.nexusmods.com/fallout4/mods/48770",
+      "permission": "Permission required; no grant established in this pass",
+      "remaining_work": "Do not reuse without grant"
+    },
+    {
+      "id": "laser_musket_neverending",
+      "title": "Laser Musket NeverEnding consumes uncranked ammo",
+      "primary_source": "https://www.nexusmods.com/fallout4/mods/87257",
+      "status": "compiled_development_default_off",
+      "permission": "Open Nexus reuse with credit; no sale; DP allowed",
+      "remaining_work": "Isolated game validation and Addictol hook/behavior review; other runtime sites not admitted",
+      "credit": "psydel; F4SE Team; Nukem9",
+      "runtimes": [
+        "1.11.240.0"
+      ],
+      "evidence": "native/build/ae240-development/test-results.json; research/laser-trampoline-test.json; research/laser-memory-test.json"
+    },
+    {
+      "id": "dialogue_focus",
+      "title": "Dialogue input focus stolen by overlays",
+      "primary_source": "https://www.nexusmods.com/fallout4/mods/105887",
+      "status": "independent_research_only",
+      "permission": "Restricted source/assets; no reuse grant",
+      "remaining_work": "See EXPANSION-2026-10-18.md; no implementation claimed"
+    },
+    {
+      "id": "moon_motion",
+      "title": "Moon motion and camera rotation",
+      "primary_source": "https://www.nexusmods.com/fallout4/mods/108653",
+      "status": "existing_dll_restricted",
+      "permission": "Restricted reuse; DP forbidden",
+      "remaining_work": "See EXPANSION-2026-10-18.md; no implementation claimed"
+    },
+    {
+      "id": "terrain_smoothing",
+      "title": "Terrain smoothing",
+      "primary_source": "https://www.nexusmods.com/fallout4/mods/107705",
+      "status": "deferred_non_bugfix",
+      "permission": "Original author licence needs verification",
+      "remaining_work": "See EXPANSION-2026-10-18.md; no implementation claimed"
+    },
+    {
+      "id": "in_water_pickup",
+      "title": "In Water Pickup Fix",
+      "primary_source": "https://www.nexusmods.com/fallout4/mods/95150",
+      "credit": "psydel; F4SE Team; Nukem9",
+      "status": "compiled_development_default_off",
+      "permission": "Modify/assets/upload with credit; no sale; DP allowed",
+      "source_draft": "native/src/water_pickup.h",
+      "runtime_coverage": "Exact AE221/AE240 sites statically verified; unsupported runtimes reject/skip",
+      "remaining_work": "Live F4SE/game validation on each runtime and current Addictol compatibility testing; OG/NG sites not admitted",
+      "runtimes": [
+        "1.11.221.0",
+        "1.11.240.0"
+      ],
+      "evidence": "research/ae221-water-verification.json; research/installed-runtime-bytes.json; native/build/ae240-development/test-results.json"
+    },
+    {
+      "id": "companion_revive_3p",
+      "title": "Third-person companion revive lock",
+      "status": "independent_research_candidate",
+      "primary_source": "https://afktrack.afkmods.com/index.php?a=issues&i=26199",
+      "permission": "Bug report only; no third-party implementation selected",
+      "remaining_work": "See VANILLA-BUG-LEADS.md; current-runtime reproduction and Addictol/native competitor audit required"
+    },
+    {
+      "id": "vertibird_caution",
+      "title": "Stale detection/caution after Vertibird",
+      "status": "independent_research_candidate",
+      "primary_source": "https://afktrack.afkmods.com/index.php?a=issues&i=31763",
+      "permission": "Bug report only; no third-party implementation selected",
+      "remaining_work": "See VANILLA-BUG-LEADS.md; current-runtime reproduction and Addictol/native competitor audit required"
+    },
+    {
+      "id": "wire_spark_lifetime",
+      "title": "Workshop wire spark lifetime",
+      "status": "independent_research_candidate",
+      "primary_source": "https://afktrack.afkmods.com/index.php?a=issues&i=20446",
+      "permission": "Bug report only; no third-party implementation selected",
+      "remaining_work": "See VANILLA-BUG-LEADS.md; current-runtime reproduction and Addictol/native competitor audit required"
+    },
+    {
+      "id": "automatron_reset",
+      "title": "Automatron name/reset ownership",
+      "status": "independent_research_candidate",
+      "primary_source": "https://afktrack.afkmods.com/index.php?a=issues&i=23423",
+      "permission": "Bug report only; no third-party implementation selected",
+      "remaining_work": "See VANILLA-BUG-LEADS.md; current-runtime reproduction and Addictol/native competitor audit required"
+    },
+    {
+      "id": "modal_focus_ae",
+      "title": "AE modal/tutorial focus lock",
+      "status": "independent_research_candidate",
+      "primary_source": "https://afktrack.afkmods.com/index.php?a=issues&i=36664",
+      "permission": "Bug report only; no third-party implementation selected",
+      "remaining_work": "See VANILLA-BUG-LEADS.md; current-runtime reproduction and Addictol/native competitor audit required"
+    },
+    {
+      "id": "piper_diamond_city_gate",
+      "title": "Piper missing at Diamond City gate",
+      "status": "kc_priority_research_candidate",
+      "primary_source": "https://steamcommunity.com/app/377160/discussions/0/1457328392100287190/",
+      "permission": "Independent implementation planned; existing38769/68319 assets restricted",
+      "remaining_work": "PIPER-GATE.md: current vanilla reproduction, alias/package/scene root cause and story-preserving recovery"
+    },
+    {
+      "id": "two_shot_vats_accuracy_lead",
+      "title": "Two Shot VATS accuracy discrepancy",
+      "status": "research_existing_restricted_workaround",
+      "primary_source": "https://www.nexusmods.com/fallout4/mods/89231",
+      "permission": "Restricted modify/assets; no DP; no reuse",
+      "remaining_work": "Independent reproduction separating VATS math from spread/recoil balance changes; do not copy source or auto-remove legendary penalties."
+    },
+    {
+      "id": "danse_bos100_recovery_lead",
+      "title": "Danse BOS100 fight-state recovery",
+      "status": "research_existing_restricted_script_fix",
+      "primary_source": "https://www.nexusmods.com/fallout4/mods/87593",
+      "permission": "SKK scripts/code cannot be packaged or distributed; plugin patches separately allowed",
+      "remaining_work": "Inspect vanilla Cambridge PD fight aliases and clean reproduction; preserve active combat and progression; no stage forcing or source copying."
+    },
+    {
+      "id": "plasma_penetrator_prior_fix",
+      "title": "Plasma Gun Penetrator prior fix coverage",
+      "status": "existing_ufo4p_fix_do_not_duplicate",
+      "primary_source": "https://afktrack.afkmods.com/index.php?a=issues&i=34002",
+      "permission": "Tracker is evidence, not a code/asset grant",
+      "remaining_work": "Tracker marked fixedUFO4P2.1.8; distinguish other Penetrator/cover cases before proposing a module."
+    }
+  ],
+  "uncompiled_source_drafts": 2,
+  "approved_downloads": 6,
+  "approved_download_manifest": "authorized-downloads.json",
+  "compiled_fix_count": 1,
+  "development_build": "native/build/ae240-development/coyotetobaccochew.dll",
+  "game_tested": false,
+  "compiled_development_module_count": 2,
+  "current_dll_sha256": "c9f2b00dc107aa796c6ac8275e2bbc615c412cbc7adcd4d00208d3cad6643a0a"
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2026-10-19",
+  "scope": "KC latest symptom priorities; research and acceptance definitions, not compiled fixes",
+  "priorities": [
+    {
+      "id": "pipboy_input_latch",
+      "symptom": "TAB intermittently fails to open Pip-Boy; rebinding away and back restores it",
+      "evidence": "KC report, persists across different computers/years",
+      "hypotheses": [
+        "Stale UserEvents/ControlMap mapping or input-handler latch",
+        "Legitimate menu/control suppression vs stale UI ownership"
+      ],
+      "existing_coverage": "Addictol InputSwitch and PipBoyCursorConstraints exist in pinned source tree, but neither module name proves this symptom is fixed",
+      "required_tests": [
+        "Record affected binding/context and UI stack before reset",
+        "Preserve dialogue, terminals, PA entry/exit and holotape control locks",
+        "Gamepad/keyboard transitions and rebind lifecycle",
+        "No unconditional EnablePlayerControls, forced equip or reset of user keys"
+      ],
+      "status": "priority_independent_root_cause_research"
+    },
+    {
+      "id": "interior_loading_delay",
+      "symptom": "SSD interior transitions take too long; higher frame rate improves loads but disturbs gameplay",
+      "existing_coverage": "High FPS Physics Fix44798 advertises separate loading/physics corrections; Faster Loadscreens102233 and Addictol LoadScreen are additional overlap targets",
+      "required_tests": [
+        "Fixed destination/save and measured cold/warm loads",
+        "Separate loading-only frame pacing from simulation",
+        "Restore original display/present state on completion, failed load and menu transitions",
+        "Preserve ENB/Reshade/VRR and existing presentation hooks; no fake loading measurements"
+      ],
+      "status": "priority_performance_gap_research"
+    },
+    {
+      "id": "dialogue_turn_away",
+      "symptom": "Player faces the wrong direction on dialogue response turns",
+      "existing_fix": "https://www.nexusmods.com/fallout4/mods/73722",
+      "permission": "LarannKiar: modification/assets require permission, DP forbidden; no reuse",
+      "implementation_basis": "Independent engine/script examination only; symptom descriptions are not source licenses",
+      "required_tests": [
+        "Entering vs advancing dialogue, mouse vs keyboard, seated vs standing, first vs third person",
+        "Compare actual actor heading and camera heading; preserve intentional scripted scene motion",
+        "Do not globally disable dialogue camera or alter every conversation as a shortcut"
+      ],
+      "status": "priority_independent_research_restricted_competitor"
+    },
+    {
+      "id": "shutdown_delay",
+      "symptom": "Exiting Fallout4 takes minutes",
+      "existing_coverage": "Addictol SafeExit module is present in pinned source tree; exact overlap unresolved. Source web reads failed, not fetched through shell.",
+      "required_tests": [
+        "Distinguish exit-save write, F4SE serialization callbacks, teardown and DLL detach delay",
+        "Record phase timings before replacing shutdown code",
+        "Preserve completion of save/serialization and required cleanup",
+        "No forced process termination or raw bypass represented as a correctness fix"
+      ],
+      "status": "priority_performance_gap_research"
+    }
+  ],
+  "new_compiled_modules": 0,
+  "game_tested": false,
+  "installed_evidence": {
+    "config_intake": "installed-symptom-config-intake.json",
+    "dll_metadata": "installed-symptom-dll-metadata.json",
+    "finding": "Installed HFPF metadata explicitly lists AE240; LoadingScreenFPS350 is an explicit folder config setting. Relevant Addictol keys are commented docs, not explicit overrides. Neither inspection resolves effective MO2 winners or proves plugins ran."
+  }
+}

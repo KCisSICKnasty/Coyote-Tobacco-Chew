@@ -1,0 +1,31 @@
+{
+  "scope": "Compiled F4SE ABI/callback prototype tests with synthetic pool addresses. Not actual F4SE allocation or game validation. Capture must run during Load; never call GetPluginHandle later. Pool memory still requires real Windows validation before Commit. Failed F4SE allocations are not freed by the plugin.",
+  "cases": [
+    "load capture queries interface7 and captures handle once",
+    "allocation uses cached handle and exact F4SE pool sizes",
+    "unsupported runtime capture rejected without changing output",
+    "editor capture rejected without changing output",
+    "null query capture rejected without changing output",
+    "missing interface capture rejected without changing output",
+    "future interface capture rejected without changing output",
+    "invalid handle capture rejected without changing output",
+    "missing branch API capture rejected without changing output",
+    "branch allocation failure rejected with cached handle and unchanged output",
+    "local allocation failure rejected with cached handle and unchanged output",
+    "overlapping pools rejected with cached handle and unchanged output",
+    "pool overlaps image rejected with cached handle and unchanged output",
+    "unreachable branch slot rejected with cached handle and unchanged output",
+    "conflicting signature rejected before pool allocation",
+    "production cached-handle capture never calls GetPluginHandle",
+    "invalid cached handle rejected with unchanged output",
+    "unsupported cached runtime rejected with unchanged output",
+    "cached editor rejected with unchanged output",
+    "cached null query rejected with unchanged output",
+    "cached missing interface rejected with unchanged output",
+    "cached future interface rejected with unchanged output",
+    "cached missing local API rejected with unchanged output"
+  ],
+  "passed": 23,
+  "dll_sha256": "073e88b9700336ade75f2788d69b37ba79e590f2a60637bc53f58227c3dddfff",
+  "production_dll_changed": false
+}

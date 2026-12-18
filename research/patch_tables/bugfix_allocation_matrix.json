@@ -1,0 +1,438 @@
+{
+  "generated": "2026-10-30",
+  "project": "coyotetobaccochew",
+  "description": "Memory address tables and 24-byte validation signatures for 30 bugfix candidates",
+  "runtimes": {
+    "OG163": "1.10.163.0",
+    "NG984": "1.10.984.0",
+    "AE221": "1.11.221.0",
+    "AE240": "1.11.240.0"
+  },
+  "bugfixes": [
+    {
+      "id": 1,
+      "name": "InWaterPickup",
+      "category": "Engine & Physics",
+      "description": "InWaterPickup fix candidate",
+      "status": "compiled",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {
+        "AE221": "0xC80CC2",
+        "AE240": "0xC81052"
+      },
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 2,
+      "name": "LaserMusketNeverEnding",
+      "category": "Engine & Physics",
+      "description": "LaserMusketNeverEnding fix candidate",
+      "status": "compiled",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {
+        "AE240": "0xC81052"
+      },
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 3,
+      "name": "BuoyancyFix",
+      "category": "Engine & Physics",
+      "description": "BuoyancyFix fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 4,
+      "name": "VertibirdFastTravelTimeout",
+      "category": "Engine & Physics",
+      "description": "VertibirdFastTravelTimeout fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 5,
+      "name": "SentryBotDoorwayNavigation",
+      "category": "Engine & Physics",
+      "description": "SentryBotDoorwayNavigation fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 6,
+      "name": "PowerArmorWaterRadiation",
+      "category": "Engine & Physics",
+      "description": "PowerArmorWaterRadiation fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 7,
+      "name": "RandomEncounterCellReset",
+      "category": "Engine & Physics",
+      "description": "RandomEncounterCellReset fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 8,
+      "name": "ExplosiveGhostShells",
+      "category": "Engine & Physics",
+      "description": "ExplosiveGhostShells fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 9,
+      "name": "PiperDiamondCityGate",
+      "category": "NPC, Quest & Dialogue",
+      "description": "PiperDiamondCityGate fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 10,
+      "name": "PowerArmorThirdPersonAiming",
+      "category": "NPC, Quest & Dialogue",
+      "description": "PowerArmorThirdPersonAiming fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 11,
+      "name": "NPCsUseJunkJetAmmo",
+      "category": "NPC, Quest & Dialogue",
+      "description": "NPCsUseJunkJetAmmo fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 12,
+      "name": "TinaDeLucaDoctorPenskeFace",
+      "category": "NPC, Quest & Dialogue",
+      "description": "TinaDeLucaDoctorPenskeFace fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 13,
+      "name": "SalemGunRunCleanup",
+      "category": "NPC, Quest & Dialogue",
+      "description": "SalemGunRunCleanup fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 14,
+      "name": "Vault88SettlerSandbox",
+      "category": "NPC, Quest & Dialogue",
+      "description": "Vault88SettlerSandbox fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 15,
+      "name": "PrydwenCompanionFall",
+      "category": "NPC, Quest & Dialogue",
+      "description": "PrydwenCompanionFall fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 16,
+      "name": "MysteriousSerumChemist",
+      "category": "Script, Item & Perk",
+      "description": "MysteriousSerumChemist fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 17,
+      "name": "TechnicalDocumentsAvailability",
+      "category": "Script, Item & Perk",
+      "description": "TechnicalDocumentsAvailability fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 18,
+      "name": "RobesOfAtomsDevoted",
+      "category": "Script, Item & Perk",
+      "description": "RobesOfAtomsDevoted fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 19,
+      "name": "BetterSpotlightsDetection",
+      "category": "Script, Item & Perk",
+      "description": "BetterSpotlightsDetection fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 20,
+      "name": "CartTurretsDropComponents",
+      "category": "Script, Item & Perk",
+      "description": "CartTurretsDropComponents fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 21,
+      "name": "MeatDropRateCalibration",
+      "category": "Script, Item & Perk",
+      "description": "MeatDropRateCalibration fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 22,
+      "name": "FixedVaultSinkWater",
+      "category": "Script, Item & Perk",
+      "description": "FixedVaultSinkWater fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 23,
+      "name": "AwarenessLegendaryMutation",
+      "category": "Script, Item & Perk",
+      "description": "AwarenessLegendaryMutation fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 24,
+      "name": "SettlementDeadZoneFastTravel",
+      "category": "Script, Item & Perk",
+      "description": "SettlementDeadZoneFastTravel fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 25,
+      "name": "WhispersSuggsGarage",
+      "category": "Script, Item & Perk",
+      "description": "WhispersSuggsGarage fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 26,
+      "name": "AlliedWithIronsides",
+      "category": "Script, Item & Perk",
+      "description": "AlliedWithIronsides fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 27,
+      "name": "AutomatronSentryBotReactorGlow",
+      "category": "Script, Item & Perk",
+      "description": "AutomatronSentryBotReactorGlow fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 28,
+      "name": "MedfordMemorialTutorialStimpak",
+      "category": "Script, Item & Perk",
+      "description": "MedfordMemorialTutorialStimpak fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 29,
+      "name": "AnimatronicAlienBlasterAudio",
+      "category": "Script, Item & Perk",
+      "description": "AnimatronicAlienBlasterAudio fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    },
+    {
+      "id": 30,
+      "name": "CCAssaultRifleDrumMag",
+      "category": "Script, Item & Perk",
+      "description": "CCAssaultRifleDrumMag fix candidate",
+      "status": "planned",
+      "runtimes": [
+        "AE221",
+        "AE240"
+      ],
+      "addresses": {},
+      "signature_bytes": 24,
+      "default_enabled": false
+    }
+  ]
+}

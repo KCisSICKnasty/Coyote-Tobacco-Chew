@@ -1,0 +1,75 @@
+{
+  "scope": "Static source-selected AE240 instruction audit only; no compiled module, live writes or ABI/game validation. Not a relocation database for other runtimes.",
+  "permission": "Approved local source93057: psydel, F4SE Team, Nukem9; modify/assets with credit, no sale, DP allowed",
+  "source": "/mnt/d/claude/coyote tobacco chew/source-mods/93057/source/FixRadioSubtitle/InterReloc.cpp",
+  "source_sha256": "c4383fa30131357eb2a8b2def2aa158987268f7faaa4ac9282dcf534c9727de5",
+  "exe": "/mnt/d/SteamLibrary/steamapps/common/Fallout 4/Fallout4.exe",
+  "exe_sha256": "fdcef37ac1230af6d0b0050eb2142b139ef3a867b37b9211fb6edfcc646072f8",
+  "sites": [
+    {
+      "name": "GetDistanceSquared_Dest",
+      "source_rva_ae240": "0x107e9c8",
+      "section": ".text",
+      "signature32": "e893a742ffeb030f28c6f30f11471c4883c7204885db0f84c0feffff488d4b20",
+      "signature_occurrences": 1,
+      "disassembly": "\n/mnt/d/SteamLibrary/steamapps/common/Fallout 4/Fallout4.exe:     file format pei-x86-64\n\n\nDisassembly of section .text:\n\n000000014107e9c8 <.text+0x107d9c8>:\n   14107e9c8:\te8 93 a7 42 ff       \tcall   0x1404a9160\n   14107e9cd:\teb 03                \tjmp    0x14107e9d2\n   14107e9cf:\t0f 28 c6             \tmovaps xmm0,xmm6\n   14107e9d2:\tf3 0f 11 47 1c       \tmovss  DWORD PTR [rdi+0x1c],xmm0\n   14107e9d7:\t48 83 c7 20          \tadd    rdi,0x20\n   14107e9db:\t48 85 db             \ttest   rbx,rbx\n   14107e9de:\t0f 84 c0 fe ff ff    \tje     0x14107e8a4\n   14107e9e4:\t48 8d 4b 20          \tlea    rcx,[rbx+0x20]\n   14107e9e8:\tb8 ff ff ff ff       \tmov    eax,0xffffffff\n   14107e9ed:\tf0 0f c1 41 08       \tlock xadd DWORD PTR [rcx+0x8],eax\n   14107e9f2:\tff c8                \tdec    eax\n   14107e9f4:\ta9 ff 03 00 00       \ttest   eax,0x3ff\n   14107e9f9:\t0f 85 a5 fe ff ff    \tjne    0x14107e8a4\n   14107e9ff:\t48 8b 01             \tmov    rax,QWORD PTR [rcx]\n   14107ea02:\tff 50 08             \tcall   QWORD PTR [rax+0x8]\n   14107ea05:\te9                   \t.byte 0xe9\n   14107ea06:\t9a                   \t(bad)\n   14107ea07:\tfe                   \t.byte 0xfe\n",
+      "hook_kind": "direct call5",
+      "original_call_target_rva": "0x4a9160",
+      "original_target_section": ".text",
+      "original_target_signature24": "488b4210483941107409f30f1005d2d2fb01c3f30f1012f3",
+      "target_executable": true
+    },
+    {
+      "name": "HasRadioData_Dest",
+      "source_rva_ae240": "0x4f4e04",
+      "section": ".text",
+      "signature32": "ff90e00200004885c0751b4c8b4424604d8bcc488b0dea3cbf02488bd6885c24",
+      "signature_occurrences": 1,
+      "disassembly": "\n/mnt/d/SteamLibrary/steamapps/common/Fallout 4/Fallout4.exe:     file format pei-x86-64\n\n\nDisassembly of section .text:\n\n00000001404f4e04 <.text+0x4f3e04>:\n   1404f4e04:\tff 90 e0 02 00 00    \tcall   QWORD PTR [rax+0x2e0]\n   1404f4e0a:\t48 85 c0             \ttest   rax,rax\n   1404f4e0d:\t75 1b                \tjne    0x1404f4e2a\n   1404f4e0f:\t4c 8b 44 24 60       \tmov    r8,QWORD PTR [rsp+0x60]\n   1404f4e14:\t4d 8b cc             \tmov    r9,r12\n   1404f4e17:\t48 8b 0d ea 3c bf 02 \tmov    rcx,QWORD PTR [rip+0x2bf3cea]        # 0x1430e8b08\n   1404f4e1e:\t48 8b d6             \tmov    rdx,rsi\n   1404f4e21:\t88 5c 24 20          \tmov    BYTE PTR [rsp+0x20],bl\n   1404f4e25:\te8 56 90 b8 00       \tcall   0x14107de80\n   1404f4e2a:\t49 8b cd             \tmov    rcx,r13\n   1404f4e2d:\te8 4e 8f 6b 00       \tcall   0x140badd80\n   1404f4e32:\t44 0f b6 74 24 40    \tmovzx  r14d,BYTE PTR [rsp+0x40]\n   1404f4e38:\t4c 8b a4 24 f8 01 00 \tmov    r12,QWORD PTR [rsp+0x1f8]\n   1404f4e3f:\t00 \n   1404f4e40:\t45 84 f6             \ttest   r14b,r14b\n   1404f4e43:\t0f                   \t.byte 0xf\n",
+      "hook_kind": "virtual call6"
+    },
+    {
+      "name": "SubtitleLongCheck_Dest",
+      "source_rva_ae240": "0xa308c6",
+      "section": ".text",
+      "signature32": "e8e50d00008b47108d48ff85c9750f4489670c0faef0f0440fb16710eb04f0ff",
+      "signature_occurrences": 1,
+      "disassembly": "\n/mnt/d/SteamLibrary/steamapps/common/Fallout 4/Fallout4.exe:     file format pei-x86-64\n\n\nDisassembly of section .text:\n\n0000000140a308c6 <.text+0xa2f8c6>:\n   140a308c6:\te8 e5 0d 00 00       \tcall   0x140a316b0\n   140a308cb:\t8b 47 10             \tmov    eax,DWORD PTR [rdi+0x10]\n   140a308ce:\t8d 48 ff             \tlea    ecx,[rax-0x1]\n   140a308d1:\t85 c9                \ttest   ecx,ecx\n   140a308d3:\t75 0f                \tjne    0x140a308e4\n   140a308d5:\t44 89 67 0c          \tmov    DWORD PTR [rdi+0xc],r12d\n   140a308d9:\t0f ae f0             \tmfence\n   140a308dc:\tf0 44 0f b1 67 10    \tlock cmpxchg DWORD PTR [rdi+0x10],r12d\n   140a308e2:\teb 04                \tjmp    0x140a308e8\n   140a308e4:\tf0 ff 4f 10          \tlock dec DWORD PTR [rdi+0x10]\n   140a308e8:\t44 38 a6 c9 02 00 00 \tcmp    BYTE PTR [rsi+0x2c9],r12b\n   140a308ef:\t74 13                \tje     0x140a30904\n   140a308f1:\t48 8b 06             \tmov    rax,QWORD PTR [rsi]\n   140a308f4:\t48 8b ce             \tmov    rcx,rsi\n   140a308f7:\tff 50 40             \tcall   QWORD PTR [rax+0x40]\n   140a308fa:\t84 c0                \ttest   al,al\n   140a308fc:\t74 06                \tje     0x140a30904\n   140a308fe:\t45 0f b6 f5          \tmovzx  r14d,r13b\n   140a30902:\teb 03                \tjmp    0x140a30907\n   140a30904:\t45                   \trex.RB\n   140a30905:\t32                   \t.byte 0x32\n",
+      "hook_kind": "direct call5",
+      "original_call_target_rva": "0xa316b0",
+      "original_target_section": ".text",
+      "original_target_signature24": "405741564883ec284889742420488bf9ff15e2eba0014533",
+      "target_executable": true
+    },
+    {
+      "name": "SubtitleWideCheck_Dest",
+      "source_rva_ae240": "0xa3098d",
+      "section": ".text",
+      "signature32": "e8ee0d00008b47104c8bb424c80100008d48ff85c9750f4489670c0faef0f044",
+      "signature_occurrences": 1,
+      "disassembly": "\n/mnt/d/SteamLibrary/steamapps/common/Fallout 4/Fallout4.exe:     file format pei-x86-64\n\n\nDisassembly of section .text:\n\n0000000140a3098d <.text+0xa2f98d>:\n   140a3098d:\te8 ee 0d 00 00       \tcall   0x140a31780\n   140a30992:\t8b 47 10             \tmov    eax,DWORD PTR [rdi+0x10]\n   140a30995:\t4c 8b b4 24 c8 01 00 \tmov    r14,QWORD PTR [rsp+0x1c8]\n   140a3099c:\t00 \n   140a3099d:\t8d 48 ff             \tlea    ecx,[rax-0x1]\n   140a309a0:\t85 c9                \ttest   ecx,ecx\n   140a309a2:\t75 0f                \tjne    0x140a309b3\n   140a309a4:\t44 89 67 0c          \tmov    DWORD PTR [rdi+0xc],r12d\n   140a309a8:\t0f ae f0             \tmfence\n   140a309ab:\tf0 44 0f b1 67 10    \tlock cmpxchg DWORD PTR [rdi+0x10],r12d\n   140a309b1:\teb 04                \tjmp    0x140a309b7\n   140a309b3:\tf0 ff 4f 10          \tlock dec DWORD PTR [rdi+0x10]\n   140a309b7:\t48 8b ce             \tmov    rcx,rsi\n   140a309ba:\te8 91 bb f8 ff       \tcall   0x1409bc550\n   140a309bf:\t80 7d c0 00          \tcmp    BYTE PTR [rbp-0x40],0x0\n   140a309c3:\t4c 8b a4 24 d8 01 00 \tmov    r12,QWORD PTR [rsp+0x1d8]\n   140a309ca:\t00 \n   140a309cb:\t48                   \trex.W\n   140a309cc:\t8b                   \t.byte 0x8b\n",
+      "hook_kind": "direct call5",
+      "original_call_target_rva": "0xa31780",
+      "original_target_section": ".text",
+      "original_target_signature24": "405741564883ec284889742420488bf9ff1512eba0014533",
+      "target_executable": true
+    },
+    {
+      "name": "IsPlayerListening",
+      "source_rva_ae240": "0xbdad90",
+      "section": ".text",
+      "signature32": "40534883ec300f29742420488d0d66666c020f28f032dbe854e6a700488b053d",
+      "signature_occurrences": 1,
+      "disassembly": "\n/mnt/d/SteamLibrary/steamapps/common/Fallout 4/Fallout4.exe:     file format pei-x86-64\n\n\nDisassembly of section .text:\n\n0000000140bdad90 <.text+0xbd9d90>:\n   140bdad90:\t40 53                \trex push rbx\n   140bdad92:\t48 83 ec 30          \tsub    rsp,0x30\n   140bdad96:\t0f 29 74 24 20       \tmovaps XMMWORD PTR [rsp+0x20],xmm6\n   140bdad9b:\t48 8d 0d 66 66 6c 02 \tlea    rcx,[rip+0x26c6666]        # 0x1432a1408\n   140bdada2:\t0f 28 f0             \tmovaps xmm6,xmm0\n   140bdada5:\t32 db                \txor    bl,bl\n   140bdada7:\te8 54 e6 a7 00       \tcall   0x141659400\n   140bdadac:\t48 8b 05 3d 66 6c 02 \tmov    rax,QWORD PTR [rip+0x26c663d]        # 0x1432a13f0\n   140bdadb3:\t48 85 c0             \ttest   rax,rax\n   140bdadb6:\t74 27                \tje     0x140bdaddf\n   140bdadb8:\t38 58 5c             \tcmp    BYTE PTR [rax+0x5c],bl\n   140bdadbb:\t74 22                \tje     0x140bdaddf\n   140bdadbd:\tf3 0f 10 50 48       \tmovss  xmm2,DWORD PTR [rax+0x48]\n   140bdadc2:\t0f 57 c9             \txorps  xmm1,xmm1\n   140bdadc5:\t0f 2e d1             \tucomiss xmm2,xmm1\n   140bdadc8:\t74 15                \tje     0x140bdaddf\n   140bdadca:\tf3 0f 5c d6          \tsubss  xmm2,xmm6\n   140bdadce:\t0f                   \t.byte 0xf\n   140bdadcf:\t54                   \tpush   rsp\n",
+      "hook_kind": "function entry"
+    }
+  ],
+  "remaining_gates": [
+    "Exact radio/world-location/subtitle object ABI on AE240",
+    "Full Addictol and active-plugin hook/behavior compatibility",
+    "Current-source null/config/lifecycle review",
+    "All four hooks must install as a checked transaction with original-call preservation",
+    "Isolated radio/ambient/dialogue subtitle and HUD testing"
+  ],
+  "compiled_module": false
+}

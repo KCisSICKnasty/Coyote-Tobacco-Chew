@@ -1,0 +1,196 @@
+[
+ {
+  "exe": "F:\\Claude\\Sources\\Tools\\D root intake 2026-10-23\\F4SE-Vibe\\game-exe\\OG executable\\Fallout4_OG.exe",
+  "sha256": "55f57947db9e05575122fae1088f0b0247442f11e566b56036caa0ac93329c36",
+  "sections": [
+   ".text",
+   ".interpr",
+   ".rdata",
+   ".data",
+   ".pdata",
+   ".tls",
+   ".rsrc",
+   ".reloc",
+   ".bind"
+  ],
+  "hits": {
+   "water_exact": [],
+   "water_masked": [],
+   "water_tail": [],
+   "laser_exact": [],
+   "laser_masked": [],
+   "qml_site0": [],
+   "qml_site0_loose": [],
+   "qml_site1": [],
+   "qml_site1_loose": []
+  }
+ },
+ {
+  "exe": "E:\\Claude\\backup\\Local Test Environments\\Fallout34 build 2026-11-29\\Fallout 4\\Fallout4.exe",
+  "sha256": "bcb8f9fe660ef4c33712b873fdc24e5ecbd6a77e629d6419f803c2c09c63eaf2",
+  "sections": [
+   ".text",
+   ".interpr",
+   ".rdata",
+   ".data",
+   ".pdata",
+   "_RDATA",
+   ".rsrc",
+   ".reloc",
+   ".bind"
+  ],
+  "hits": {
+   "water_exact": [],
+   "water_masked": [],
+   "water_tail": [],
+   "laser_exact": [],
+   "laser_masked": [],
+   "qml_site0": [],
+   "qml_site0_loose": [],
+   "qml_site1": [],
+   "qml_site1_loose": []
+  }
+ },
+ {
+  "exe": "F:\\Claude\\Sources\\Tools\\D root intake 2026-10-23\\F4SE-Vibe\\game-exe\\AE executable\\Fallout4_AE.exe",
+  "sha256": "428f9996cc4248e26c0f62f9fdd3eaf0e5eb305834b67ee5996538e593218b61",
+  "sections": [
+   ".text",
+   ".interpr",
+   ".rdata",
+   ".data",
+   ".pdata",
+   "_RDATA",
+   ".rsrc",
+   ".reloc",
+   ".bind"
+  ],
+  "hits": {
+   "water_exact": [
+    {
+     "rva": "0xC80CC2",
+     "bytes": "0f85bd0000008b4310c1e817a8010f85af000000d1e9f6c1"
+    }
+   ],
+   "water_masked": [
+    {
+     "rva": "0xC80CC2",
+     "bytes": "0f85bd0000008b4310c1e817a8010f85af000000d1e9f6c1"
+    }
+   ],
+   "water_tail": [
+    {
+     "rva": "0xC80CC8",
+     "bytes": "8b4310c1e817a8010f85"
+    }
+   ],
+   "laser_exact": [
+    {
+     "rva": "0xCCE4BD",
+     "bytes": "33c0448be0eb1d84c07506384424407413448be2b800000000442ba5e8000000"
+    }
+   ],
+   "laser_masked": [
+    {
+     "rva": "0xCCE4BD",
+     "bytes": "33c0448be0eb1d84c07506384424407413448be2b800000000442ba5e8000000"
+    }
+   ],
+   "qml_site0": [
+    {
+     "rva": "0x9D0453",
+     "bytes": "837930300f8384010000498d4b084989"
+    }
+   ],
+   "qml_site0_loose": [
+    {
+     "rva": "0x9D0453",
+     "bytes": "837930300f8384010000"
+    }
+   ],
+   "qml_site1": [
+    {
+     "rva": "0x9D0629",
+     "bytes": "837f3010733d498b0ee889a4c9ff84c0"
+    }
+   ],
+   "qml_site1_loose": [
+    {
+     "rva": "0x9D0629",
+     "bytes": "837f3010733d"
+    }
+   ]
+  }
+ },
+ {
+  "exe": "D:\\Claude\\previs81\\game\\Fallout4.exe",
+  "sha256": "fdcef37ac1230af6d0b0050eb2142b139ef3a867b37b9211fb6edfcc646072f8",
+  "sections": [
+   ".text",
+   ".interpr",
+   ".rdata",
+   ".data",
+   ".pdata",
+   "_RDATA",
+   ".rsrc",
+   ".reloc",
+   ".bind"
+  ],
+  "hits": {
+   "water_exact": [
+    {
+     "rva": "0xC81052",
+     "bytes": "0f85bd0000008b4310c1e817a8010f85af000000d1e9f6c1"
+    }
+   ],
+   "water_masked": [
+    {
+     "rva": "0xC81052",
+     "bytes": "0f85bd0000008b4310c1e817a8010f85af000000d1e9f6c1"
+    }
+   ],
+   "water_tail": [
+    {
+     "rva": "0xC81058",
+     "bytes": "8b4310c1e817a8010f85"
+    }
+   ],
+   "laser_exact": [
+    {
+     "rva": "0xCCE84D",
+     "bytes": "33c0448be0eb1d84c07506384424407413448be2b800000000442ba5e8000000"
+    }
+   ],
+   "laser_masked": [
+    {
+     "rva": "0xCCE84D",
+     "bytes": "33c0448be0eb1d84c07506384424407413448be2b800000000442ba5e8000000"
+    }
+   ],
+   "qml_site0": [
+    {
+     "rva": "0x9D0763",
+     "bytes": "837930300f8384010000498d4b084989"
+    }
+   ],
+   "qml_site0_loose": [
+    {
+     "rva": "0x9D0763",
+     "bytes": "837930300f8384010000"
+    }
+   ],
+   "qml_site1": [
+    {
+     "rva": "0x9D0939",
+     "bytes": "837f3010733d498b0ee899a4c9ff84c0"
+    }
+   ],
+   "qml_site1_loose": [
+    {
+     "rva": "0x9D0939",
+     "bytes": "837f3010733d"
+    }
+   ]
+  }
+ }
+]

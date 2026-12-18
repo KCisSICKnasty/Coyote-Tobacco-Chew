@@ -1,0 +1,13 @@
+{
+  "rows": 170,
+  "status": {
+    "parsed": 155,
+    "source_path_unresolved": 15
+  },
+  "project": {
+    "Necessity": 92,
+    "CCCCC": 78
+  },
+  "admitted_new_native_modules": 0,
+  "scope": "Read-only structural audit; not proof of runtime port feasibility or reuse permission"
+}

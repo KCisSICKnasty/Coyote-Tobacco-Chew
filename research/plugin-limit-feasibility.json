@@ -1,0 +1,28 @@
+{
+  "author": "kcissicknasty",
+  "status": "Static feasibility probe; no executable or save changes",
+  "evidence": [
+    "/mnt/d/Claude/F4SE-Vibe/BethesdaGhidraScripts/extern/CommonLibF4/include/RE/T/TESFile.h",
+    "/mnt/d/Claude/F4SE-Vibe/BethesdaGhidraScripts/extern/CommonLibF4/include/RE/T/TESDataHandler.h"
+  ],
+  "observed_full_index_storage": "uint8_t",
+  "observed_form_id_encoding": "compileIndex << 24; light index << 12",
+  "full_namespaces_below_FE": 254,
+  "FE_collision_example": {
+    "full_FE_local_001234": "FE001234",
+    "light_001_local_234": "FE001234"
+  },
+  "overflow_collision_example": {
+    "attempted_full_100_local_800": "00000800",
+    "full_00_local_800": "00000800"
+  },
+  "conclusion": "Changing only a plugin-count check cannot safely extend the observed identifier scheme. This does not prove that a redesigned loader or stable virtual namespace is impossible.",
+  "unverified": [
+    "Actual loader and save code on every target runtime",
+    "Possible virtual plugin identities and stable FormID mapping",
+    "F4SE/Papyrus external API compatibility",
+    "Unknown plugin-local IDs embedded in third-party DLLs",
+    "Serialization and save migration",
+    "Cross-plugin masters, VMAD, CTDA, OMOD and fragment-script references"
+  ]
+}

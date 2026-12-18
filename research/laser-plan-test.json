@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "signature_mutations_rejected": 8160,
+  "range_boundary_cases": 5,
+  "other_rejections": 12,
+  "generated_thunk_matches_synthetic_execution_test": true,
+  "production_module_integrated": false,
+  "game_tested": false,
+  "scope": "Compiled planner and synthetic buffer commit/rollback callbacks only. No Windows memory protection or game memory writes. Startup threading, real allocation/protection provenance, standalone detection and exact runtime hook compatibility remain unvalidated.",
+  "dll_sha256": "409193d72387ce8ba38b35997c064d312a0dd8eb3709b71829b6ecebb3368356",
+  "mock_commit_scenarios": 14
+}

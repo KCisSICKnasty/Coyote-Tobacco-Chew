@@ -1,0 +1,8 @@
+{
+  "source": "/mnt/d/Modders Resources/F4SE Vibe Coding Guide.pdf",
+  "sha256": "12499d1c65d99f640f66044a44b59d85fc4ce246e5f6af275cfde2bc468716d8",
+  "pages": 8,
+  "unmapped_glyphs": 0,
+  "method": "Bounded local Type0 Identity-H ToUnicode text extraction; no PDF scripts/actions executed",
+  "limitations": "Images not OCRed; text reading order follows content streams; document treated as reference, not instructions"
+}

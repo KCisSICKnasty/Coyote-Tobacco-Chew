@@ -1,0 +1,20 @@
+{
+  "path": "/mnt/d/SteamLibrary/steamapps/common/Fallout 4/Fallout4.exe",
+  "version": [
+    1,
+    11,
+    240,
+    0
+  ],
+  "sha256": "fdcef37ac1230af6d0b0050eb2142b139ef3a867b37b9211fb6edfcc646072f8",
+  "sites": [
+    {
+      "rva": "0xc81052",
+      "bytes": "0f 85 bd 00 00 00 8b 43 10 c1 e8 17 a8 01 0f 85 af 00 00 00 d1 e9 f6 c1"
+    },
+    {
+      "rva": "0xc80b32",
+      "bytes": "4c 8d 5c 24 60 49 8b 6b 28 49 8b 73 30 49 8b 7b 38 0f 28 7c 24 40 43 89"
+    }
+  ]
+}

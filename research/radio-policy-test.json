@@ -1,0 +1,25 @@
+{
+  "scope": "Compiled native Linux C++ policy test only; no Windows ABI, pointer access, hooks, live game, or production DLL changes",
+  "cases_passed": 162,
+  "compiler": "g++ C++20 -Wall -Wextra -Werror -O2",
+  "source_behavior_reference": "coyote tobacco chew/source-mods/93057/source/FixRadioSubtitle/main.cpp",
+  "credits": [
+    "kcissicknasty",
+    "psydel (upstream Fix Radio Subtitle behavior reference)",
+    "F4SE Team",
+    "Nukem9"
+  ],
+  "verified_changes": [
+    "Reject priority values above 4 without changing priority or distance",
+    "Fall back to original distance for negative, NaN, infinite or overflowing maximum distance",
+    "Require valid subtitle item before returning mutations",
+    "PreventHide requires module enabled, user setting and valid event"
+  ],
+  "source_files": {
+    "radio_policy.h": "2bf474dfc0acac3fa4abf10c697f536c7993cb66970eaef8304158b969ab2b7f",
+    "test_radio_policy.cpp": "714cffbe778f33af74553ff76714e315c052beac408b1cf242da9dfb5bddd5c6"
+  },
+  "production_dll_sha256": "c9f2b00dc107aa796c6ac8275e2bbc615c412cbc7adcd4d00208d3cad6643a0a",
+  "integrated": false,
+  "game_tested": false
+}

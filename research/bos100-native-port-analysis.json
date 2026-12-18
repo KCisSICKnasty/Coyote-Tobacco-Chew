@@ -1,0 +1,46 @@
+{
+  "candidate": "danse_bos100_recovery_lead",
+  "source": "/mnt/f/Claude/Fallout 4/Data/Scripts/Source/Base/_extracted_by_claude/BoS100FightMonitor.psc",
+  "sha256": "06df12582f3948952b016082380d19b818f926abd98edf9ecaf23da42eb31feb",
+  "version_proven_current_winner": false,
+  "anchors": {
+    "Event ObjectReference.OnUnload": [
+      221
+    ],
+    "Event ObjectReference.OnLoad": [
+      229
+    ],
+    "Event OnTimer": [
+      302
+    ],
+    "GetCountOfLivingGhouls": [
+      333,
+      440,
+      444,
+      450
+    ],
+    "StartTimer(0.5)": [
+      232,
+      313,
+      322,
+      370,
+      372,
+      428
+    ]
+  },
+  "observations": [
+    "OnUnload sets timerRunning false and cancels main timer.",
+    "OnTimer timer0 handler has no timerRunning or completed-quest guard before its phase logic.",
+    "Phase2 scans tracked living actors and can reschedule every0.5s.",
+    "Vanilla intentionally force-kills certain hidden remaining ghouls; replacing that behavior changes quest semantics."
+  ],
+  "hypothesis": "A queued or resumed timer callback may reschedule after unload/completion; not reproduced and not established as the Danse dialogue-lock root cause.",
+  "native_port_gate": [
+    "Compare owned current compiled vanilla and winning overrides to this extracted source.",
+    "Reproduce unload/completion/callback ordering and measure actual event rates.",
+    "Demonstrate a fix preserves boss spawn, resurrection, force-kill pacing, aliases and save/load recovery.",
+    "Check exact Addictol quest/VM coverage before native hook design."
+  ],
+  "implementation": "None; no force stages, perk resets or kill-all repair admitted",
+  "third_party_code_copied": false
+}

@@ -1,0 +1,19 @@
+{
+  "path": "F4SE-Vibe/BethesdaGhidraScripts-git/exes/f4/221/Fallout4.exe",
+  "sha256": "428f9996cc4248e26c0f62f9fdd3eaf0e5eb305834b67ee5996538e593218b61",
+  "version": [
+    1,
+    11,
+    221,
+    0
+  ],
+  "packed_runtime": "0x010B0DD0",
+  "rva": "0xc80cc2",
+  "section": ".text",
+  "signature": "0f85bd0000008b4310c1e817a8010f85af000000d1e9f6c1",
+  "unique_signature": true,
+  "original_branch_target": "0xc80d85",
+  "patched_branch_target": "0xc80cc8",
+  "admitted_runtime": "development only; exact site and signature required",
+  "game_tested": false
+}

@@ -1,0 +1,18 @@
+{
+  "scope": "Pinned local OG F4SE source evidence; not AE240 executable-layout verification",
+  "files": [
+    {
+      "path": "/mnt/d/claude/F4SE-Vibe/game-exe/OG executable/F4SELoader/OG/src/f4se/f4se/GameData.h",
+      "sha256": "7873420914adb04843499d6e7dea0fec1ccec09d6859e88106ffe68b8e24ca04"
+    },
+    {
+      "path": "/mnt/d/claude/F4SE-Vibe/game-exe/OG executable/F4SELoader/OG/src/f4se/f4se/Serialization.cpp",
+      "sha256": "dd013e95494efd5d512974b22927ca009477843a410d0cd9e106d6667a2d9f7b"
+    }
+  ],
+  "primary_urls": [
+    "https://github.com/ianpatt/f4se/blob/master/f4se/GameData.h",
+    "https://github.com/ianpatt/f4se/blob/master/f4se/Serialization.cpp"
+  ],
+  "production_dll_unchanged": true
+}

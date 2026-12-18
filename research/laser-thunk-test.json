@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "synthetic_cases": 4108,
+  "thunk_bytes": 35,
+  "thunk_prefix_sha256": "2cdd1d072c1c55ed61a676818a7251cca2c6a8026e42ce587870d93a6e93e8f4",
+  "checks": [
+    "Two bounded synthetic frame fields receive supplied ammo",
+    "EDX is cleared",
+    "EFLAGS preserved",
+    "Absolute continuation reached",
+    "All other synthetic frame bytes preserved"
+  ],
+  "scope": "Windows x64 synthetic thunk execution only. Not an F4SE plugin, not injected into Fallout 4, not a game test or full function/register liveness proof.",
+  "credit": "Original fix psydel; F4SE Team; Nukem9. Synthetic test kcissicknasty.",
+  "game_tested": false,
+  "integrated": false
+}

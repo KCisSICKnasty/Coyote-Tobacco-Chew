@@ -1,0 +1,221 @@
+{
+  "scope": "Lexical inventory of local OG F4SE source only; candidates need semantic review and AE240 binary mapping. Not a complete engine or third-party inventory.",
+  "files": [
+    {
+      "file": "F4SE-Vibe/game-exe/OG executable/F4SELoader/OG/src/f4se/f4se/GameData.cpp",
+      "sha256": "530450f9917e120d78209c89a8f62b3adae23a93bcc364190cb4c0160bc213ef",
+      "matches": [
+        {
+          "line": 67,
+          "source": "return modInfo->modIndex;"
+        }
+      ]
+    },
+    {
+      "file": "F4SE-Vibe/game-exe/OG executable/F4SELoader/OG/src/f4se/f4se/GameData.h",
+      "sha256": "7873420914adb04843499d6e7dea0fec1ccec09d6859e88106ffe68b8e24ca04",
+      "matches": [
+        {
+          "line": 68,
+          "source": "UInt8\t\t\t\t\t\t\t\tmodIndex;\t\t\t// 370"
+        },
+        {
+          "line": 77,
+          "source": "bool IsFormInMod(UInt32 formID) const"
+        },
+        {
+          "line": 79,
+          "source": "if (!IsLight() && (formID >> 24) == modIndex)"
+        },
+        {
+          "line": 81,
+          "source": "if (IsLight() && (formID >> 24) == 0xFE && ((formID & 0x00FFF000) >> 12) == lightIndex)"
+        },
+        {
+          "line": 86,
+          "source": "// Returns either a modIndex or a modIndex|lightIndex pair"
+        },
+        {
+          "line": 87,
+          "source": "UInt32 GetPartialIndex() const"
+        },
+        {
+          "line": 89,
+          "source": "return !IsLight() ? modIndex : (0xFE000 | lightIndex);"
+        },
+        {
+          "line": 93,
+          "source": "UInt32 GetFormID(UInt32 formLower) const"
+        },
+        {
+          "line": 95,
+          "source": "return !IsLight() ? UInt32(modIndex) << 24 | (formLower & 0xFFFFFF) : 0xFE000000 | (UInt32(lightIndex) << 12) | (formLower & 0xFFF);"
+        },
+        {
+          "line": 98,
+          "source": "bool IsActive() const { return modIndex != 0xFF; }"
+        }
+      ]
+    },
+    {
+      "file": "F4SE-Vibe/game-exe/OG executable/F4SELoader/OG/src/f4se/f4se/InternalSerialization.cpp",
+      "sha256": "082916cd99eafe60d847a8260ad95d017f60aaf5a83d801b78d419b6b8e80bd9",
+      "matches": [
+        {
+          "line": 37,
+          "source": "UInt32 newIndex = modInfo->GetPartialIndex();"
+        },
+        {
+          "line": 76,
+          "source": "UInt32 newIndex = modInfo->GetPartialIndex();"
+        },
+        {
+          "line": 77,
+          "source": "s_savedModIndexMap[0xFE000 | i] = newIndex;"
+        },
+        {
+          "line": 81,
+          "source": "s_savedModIndexMap[0xFE000 | i] = 0xFF;"
+        },
+        {
+          "line": 119,
+          "source": "intfc->WriteRecordData(&modInfo->modIndex, sizeof(modInfo->modIndex));"
+        },
+        {
+          "line": 120,
+          "source": "if (modInfo->modIndex == 0xFE) {"
+        },
+        {
+          "line": 127,
+          "source": "if (modInfo->modIndex != 0xFE)"
+        },
+        {
+          "line": 129,
+          "source": "_MESSAGE(\"\\t[%d]\\t%s\", modInfo->modIndex, &modInfo->name);"
+        },
+        {
+          "line": 153,
+          "source": "UInt8 modIndex = 0xFF;"
+        },
+        {
+          "line": 155,
+          "source": "intfc->ReadRecordData(&modIndex, sizeof(modIndex));"
+        },
+        {
+          "line": 156,
+          "source": "if (modIndex == 0xFE) {"
+        },
+        {
+          "line": 165,
+          "source": "UInt32 oldIndex = modIndex == 0xFE ? (0xFE000 | lightModIndex) : modIndex;"
+        },
+        {
+          "line": 169,
+          "source": "newIndex = modInfo->GetPartialIndex();"
+        },
+        {
+          "line": 178,
+          "source": "UInt32 ResolveModIndex(UInt32 modIndex)"
+        },
+        {
+          "line": 180,
+          "source": "auto it = s_savedModIndexMap.find(modIndex);"
+        }
+      ]
+    },
+    {
+      "file": "F4SE-Vibe/game-exe/OG executable/F4SELoader/OG/src/f4se/f4se/InternalSerialization.h",
+      "sha256": "7e31800ceb826c091ebb82a10e913ea1f0add0d6df77528e9d8c92a95455a73c",
+      "matches": [
+        {
+          "line": 3,
+          "source": "UInt32 ResolveModIndex(UInt32 modIndex);"
+        }
+      ]
+    },
+    {
+      "file": "F4SE-Vibe/game-exe/OG executable/F4SELoader/OG/src/f4se/f4se/PapyrusEvents.h",
+      "sha256": "9f0a95cac220be3232c7532beb47314897da26cca060ca62ae7ff160c979e92c",
+      "matches": [
+        {
+          "line": 172,
+          "source": "if (!intfc->ResolveFormId(oldformId, &newformId))"
+        },
+        {
+          "line": 380,
+          "source": "if (! intfc->ResolveHandle(reg.handle, &newHandle))"
+        },
+        {
+          "line": 531,
+          "source": "if (! intfc->ResolveHandle(reg.handle, &newHandle))"
+        }
+      ]
+    },
+    {
+      "file": "F4SE-Vibe/game-exe/OG executable/F4SELoader/OG/src/f4se/f4se/PapyrusGame.cpp",
+      "sha256": "b111a7012837ab8836f5cedf3af125d3fcd83211b3f53937f7585cf7cd09dfbf",
+      "matches": [
+        {
+          "line": 39,
+          "source": "info.Set<UInt32>(\"index\", modInfo->modIndex);"
+        },
+        {
+          "line": 58,
+          "source": "info.Set<UInt32>(\"index\", modInfo->modIndex);"
+        }
+      ]
+    },
+    {
+      "file": "F4SE-Vibe/game-exe/OG executable/F4SELoader/OG/src/f4se/f4se/PapyrusSerialization.cpp",
+      "sha256": "dd61b997fdecf869fb6c696b3c37821c9d018c8ebc6ef55081b44420c90edba2",
+      "matches": [
+        {
+          "line": 259,
+          "source": "if(intfc->ResolveHandle(handle, &handle)) {"
+        },
+        {
+          "line": 381,
+          "source": "if(intfc->ResolveHandle(handle, &handle) && data) {"
+        }
+      ]
+    },
+    {
+      "file": "F4SE-Vibe/game-exe/OG executable/F4SELoader/OG/src/f4se/f4se/Serialization.cpp",
+      "sha256": "dd013e95494efd5d512974b22927ca009477843a410d0cd9e106d6667a2d9f7b",
+      "matches": [
+        {
+          "line": 277,
+          "source": "bool ResolveFormId(UInt32 formId, UInt32 * formIdOut)"
+        },
+        {
+          "line": 279,
+          "source": "UInt32\tmodID = formId >> 24;"
+        },
+        {
+          "line": 306,
+          "source": "bool ResolveHandle(UInt64 handle, UInt64 * handleOut)"
+        },
+        {
+          "line": 308,
+          "source": "UInt32\tmodID = (handle & 0xFF000000) >> 24;"
+        }
+      ]
+    },
+    {
+      "file": "F4SE-Vibe/game-exe/OG executable/F4SELoader/OG/src/f4se/f4se/Serialization.h",
+      "sha256": "f1801729b0efffafa2b8c8cc00d5dd019419bba084ab662ac40b8303632b6828",
+      "matches": [
+        {
+          "line": 49,
+          "source": "bool\tResolveFormId(UInt32 formId, UInt32 * formIdOut);"
+        },
+        {
+          "line": 50,
+          "source": "bool\tResolveHandle(UInt64 handle, UInt64 * handleOut);"
+        }
+      ]
+    }
+  ],
+  "matching_files": 9,
+  "matching_lines": 40
+}
