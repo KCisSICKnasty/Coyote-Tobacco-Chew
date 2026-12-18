@@ -1,45 +1,45 @@
-﻿{
-    "$schema":  "https://opencode.ai/config.json",
-    "references":  {
-                       "commonlibf4":  {
-                                           "path":  "F:/Claude/Sources/Reference/CommonLibF4",
-                                           "description":  "FO4 struct layouts and runtime offsets (reference only, never link)"
-                                       },
-                       "commonlibf4-ng":  {
-                                              "path":  "F:/Claude/Sources/Reference/CommonLibF4-shad0w",
-                                              "description":  "Alternative FO4 NG/AE struct definitions and offsets (reference only)"
-                                          },
-                       "addictol":  {
-                                        "path":  "F:/Claude/Sources/Reference/Addictol",
-                                        "description":  "Hook overlap and MemoryManager allocator compatibility checks"
-                                    },
-                       "f4se-dev":  {
-                                        "path":  "F:/Claude/Sources/Reference/F4SE-dev",
-                                        "description":  "Lightweight x64 trampoline hooks and multi-runtime F4SE examples"
-                                    },
-                       "gc-bug-fix":  {
-                                          "path":  "F:/Claude/Sources/Reference/fallout4-gc-bug-fix",
-                                          "description":  "Low-overhead Papyrus VM hooking reference"
-                                      },
-                       "openfallout4":  {
-                                            "path":  "F:/Claude/Sources/Reference/OpenFallout4",
-                                            "description":  "MIT-licensed Fallout 4 reverse-engineering patterns"
-                                        },
-                       "clibutil":  {
-                                        "path":  "F:/Claude/Sources/Reference/CLibUtil",
-                                        "description":  "MIT-licensed pattern scanning and hashing header utilities"
-                                    },
-                       "xedit-defs":  {
-                                          "path":  "F:/Claude/Sources/Reference/TES5Edit",
-                                          "description":  "Canonical wbDefinitionsFO4.pas record and subrecord layouts"
-                                      },
-                       "champollion":  {
-                                           "path":  "F:/Claude/Sources/Reference/Champollion",
-                                           "description":  "PEX Papyrus bytecode structure and decompiler reference"
-                                       },
-                       "nifxml":  {
-                                      "path":  "F:/Claude/Sources/Reference/nifxml",
-                                      "description":  "NIF mesh binary layout specifications"
-                                  }
-                   }
+{
+    "$schema": "https://opencode.ai/config.json",
+    "references": {
+        "commonlibf4": {
+            "path": "F:/Claude/Sources/Reference/CommonLibF4",
+            "description": "FO4 struct layouts and runtime offsets (reference only, never link)"
+        },
+        "commonlibf4-ng": {
+            "path": "F:/Claude/Sources/Reference/CommonLibF4-shad0w",
+            "description": "Alternative FO4 NG/AE struct definitions and offsets (reference only)"
+        },
+        "addictol": {
+            "path": "F:/Claude/Sources/Reference/Addictol",
+            "description": "Hook overlap and MemoryManager allocator compatibility checks"
+        },
+        "f4se-dev": {
+            "path": "F:/Claude/Sources/Reference/F4SE-dev",
+            "description": "Lightweight x64 trampoline hooks and multi-runtime F4SE examples"
+        },
+        "gc-bug-fix": {
+            "path": "F:/Claude/Sources/Reference/fallout4-gc-bug-fix",
+            "description": "Low-overhead Papyrus VM hooking reference"
+        },
+        "openfallout4": {
+            "path": "F:/Claude/Sources/Reference/OpenFallout4",
+            "description": "MIT-licensed Fallout 4 reverse-engineering patterns"
+        },
+        "clibutil": {
+            "path": "F:/Claude/Sources/Reference/CLibUtil",
+            "description": "MIT-licensed pattern scanning and hashing header utilities"
+        },
+        "xedit-defs": {
+            "path": "F:/Claude/Sources/Reference/TES5Edit",
+            "description": "Canonical wbDefinitionsFO4.pas record and subrecord layouts"
+        },
+        "champollion": {
+            "path": "F:/Claude/Sources/Reference/Champollion",
+            "description": "PEX Papyrus bytecode structure and decompiler reference"
+        },
+        "nifxml": {
+            "path": "F:/Claude/Sources/Reference/nifxml",
+            "description": "NIF mesh binary layout specifications"
+        }
+    }
 }
