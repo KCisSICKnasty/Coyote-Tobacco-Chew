@@ -162,6 +162,11 @@ U64 rvaDataHandler;
 U64 rvaMemorySingleton;
 U64 rvaMemoryAllocate;
 wchar_t rdbPath[32768];
+constexpr CoyoteRdb::Symbol hudCtorSymbol{1088722,{2224929,0}};
+constexpr CoyoteRdb::Symbol hudClearSymbol{973227,{2222460,0}};
+U64 rvaHudCtor;
+U64 rvaHudClear;
+bool hudResolved;
 void LoadRuntimeDatabase() {
     if (!Path(rdbPath, L"f4rd-runtime.bin")) { Log("Runtime Database: path unavailable\r\n"); return; }
     const auto file = CreateFileW(rdbPath, 0x80000000u, 1, nullptr, 3, 128, nullptr);
@@ -191,6 +196,8 @@ void LoadRuntimeDatabase() {
             Log("Runtime Database: game allocator not resolved; container additions will be skipped\r\n");
         }
     }
+    if (db.db) hudResolved = CoyoteRdb::Resolve(db, runtime, hudCtorSymbol, image.size, &rvaHudCtor) &&
+                             CoyoteRdb::Resolve(db, runtime, hudClearSymbol, image.size, &rvaHudClear);
     if (view) UnmapViewOfFile(view);
     if (mapping) CloseHandle(mapping);
     CloseHandle(file);
@@ -391,6 +398,72 @@ void QuestMarkerLimitFix() {
     Append(line, at, "; cap 48/16 -> 127; adapted from Nexus 110916 (Copyright (c) 2026 StEdmundCool, MIT)\r\n");
     Log(line);
 }
+void HUDMessagesFix() {
+    if (GetPrivateProfileIntW(L"General", L"Enabled", 1, config) != 1 ||
+        GetPrivateProfileIntW(L"Fixes", L"HUDMessages", 0, config) != 1) {
+        return;
+    }
+    if (GetModuleHandleW(L"HUDMessagesFix.dll")) {
+        Log("HUDMessages: skipped; standalone HUDMessagesFix.dll present\r\n"); return;
+    }
+    if (!hudResolved) {
+        Log("HUDMessages: skipped; ID resolution failed (WorkbenchMenuBase ctor or ClearMessages not in Runtime Database for this game version)\r\n"); return;
+    }
+    auto* module = static_cast<U8*>(GetModuleHandleW(nullptr));
+    ModuleInfo image{};
+    if (!module || !K32GetModuleInformation(GetCurrentProcess(), module, &image, sizeof(image)) || image.base != module ||
+        rvaHudCtor + 0x300 > image.size) {
+        Log("HUDMessages: skipped; invalid executable image\r\n"); return;
+    }
+    U8* ctor = module + rvaHudCtor;
+    const U64 target = reinterpret_cast<U64>(module + rvaHudClear);
+    MemoryRegion memory{};
+    if (VirtualQuery(ctor, &memory, sizeof(memory)) != sizeof(memory) || memory.state != 0x1000 ||
+        memory.type != 0x1000000 || memory.allocationBase != module || (memory.protection & 0x101) || !(memory.protection & 0xF0) ||
+        reinterpret_cast<U64>(ctor) + 0x300 > reinterpret_cast<U64>(memory.base) + memory.size) {
+        Log("HUDMessages: skipped; invalid executable memory\r\n"); return;
+    }
+    U32 matches = 0;
+    U32 site = 0;
+    for (U32 i = 0; i + 5 <= 0x300; ++i) {
+        if (ctor[i] != 0xE8) continue;
+        const int rel = static_cast<int>(CoyoteRdb::R32(ctor + i + 1));
+        if (reinterpret_cast<U64>(ctor) + i + 5 + static_cast<S64>(rel) == target) { ++matches; site = i; }
+    }
+    char line[512];
+    U32 at = 0;
+    line[0] = 0;
+    if (matches != 1) {
+        Append(line, at, "HUDMessages: skipped; match-count mismatch, ClearMessages calls found: ");
+        AppendNumber(line, at, matches);
+        Append(line, at, " (need exactly 1)\r\n");
+        Log(line); return;
+    }
+    constexpr U8 nop[5] = {0x0F, 0x1F, 0x44, 0x00, 0x00};
+    U8 saved[5];
+    for (U32 k = 0; k < 5; ++k) saved[k] = ctor[site + k];
+    U32 old{};
+    if (!VirtualProtect(ctor + site, 5, 0x40, &old)) { Log("HUDMessages: skipped; cannot change memory protection\r\n"); return; }
+    auto* write = reinterpret_cast<volatile U8*>(ctor + site);
+    for (U32 k = 0; k < 5; ++k) write[k] = nop[k];
+    const auto flushed = FlushInstructionCache(GetCurrentProcess(), ctor + site, 5);
+    U32 ignored{};
+    const auto restored = VirtualProtect(ctor + site, 5, old, &ignored) != 0;
+    bool written = true;
+    for (U32 k = 0; k < 5; ++k) if (ctor[site + k] != nop[k]) written = false;
+    if (!flushed || !restored || !written) {
+        U32 p{};
+        VirtualProtect(ctor + site, 5, 0x40, &p);
+        for (U32 k = 0; k < 5; ++k) write[k] = saved[k];
+        FlushInstructionCache(GetCurrentProcess(), ctor + site, 5);
+        VirtualProtect(ctor + site, 5, old, &ignored);
+        Log("HUDMessages: ERROR patch transaction failed; rollback attempted\r\n"); return;
+    }
+    Append(line, at, "HUDMessages: applied; workbench menus no longer clear HUD messages (WorkbenchMenuBase + ");
+    AppendNumber(line, at, site);
+    Append(line, at, "); adapted from victor-ai-mods/fo4-hud-messages-fix (Unlicense)\r\n");
+    Log(line);
+}
 void OnMessage(Message* message) {
     if (!message) return;
     if (message->type == 10 && message->data) { RecordFixes(); return; }
@@ -399,6 +472,7 @@ void OnMessage(Message* message) {
     WaterPickup();
     LaserMusket();
     QuestMarkerLimitFix();
+    HUDMessagesFix();
 }
 }
 extern "C" __declspec(dllexport) const VersionData F4SEPlugin_Version = {
