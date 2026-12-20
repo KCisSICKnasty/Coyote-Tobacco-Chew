@@ -1,6 +1,6 @@
 # MediumMasters Staging Notes (Coyote Tobacco Chew)
 
-- **Branch**: `feat/medium-masters` (do **not** merge to `main` or push until Jaymach confirms `GPL-3.0-or-later` / attribution for `LICENSE_LEDGER.csv`).
+- **Branch**: `feat/medium-masters` — Jaymach confirmed `"More than happy to contribute"` (2026-12-20); cleared to push and merge when ready.
 - **Source provenance**: Standalone C++17 (`MediumMasters.cpp`, F4SE `0.6.23` minimal ABI, 23 byte-verified OG `1.10.163` patch sites + 4 helper/global VAs: `0x1458cf080`, `0x140152c90`, `0x140153690`, `0x140133390`). Zero decompiled code pasted.
 
 ## Fixes Applied While Staging
